@@ -9,7 +9,7 @@
       "title": "Animal families",
       "description": "Babies, males and females: calf, foal, ewe, drake…",
       "icon": "🐣",
-      "color": "#2bb673",
+      "color": "#1f8353",
       "cefr": "A2",
       "wordsOnly": true,
       "words": [
@@ -43,7 +43,7 @@
         },
         {
           "word": "chick",
-          "clue": "A baby chicken."
+          "clue": "A baby hen or rooster: small, yellow and fluffy."
         },
         {
           "word": "puppy",
@@ -122,7 +122,7 @@
       "title": "Animal bodies",
       "description": "Hooves, mane, snout, udder, fleece…",
       "icon": "🐴",
-      "color": "#c2683a",
+      "color": "#b36035",
       "cefr": "B1",
       "wordsOnly": true,
       "words": [
@@ -176,7 +176,7 @@
         },
         {
           "word": "webbed feet",
-          "clue": "Feet with skin between the toes, like a duck's."
+          "clue": "Toes joined by skin, like a duck's, for swimming."
         },
         {
           "word": "claws",
@@ -227,7 +227,7 @@
       "title": "Groups of animals",
       "description": "Collective nouns: a herd, a flock, a litter, a swarm…",
       "icon": "🐑",
-      "color": "#6a994e",
+      "color": "#567d40",
       "cefr": "B1",
       "wordsOnly": true,
       "words": [
@@ -546,7 +546,7 @@
         },
         {
           "word": "as busy as a bee",
-          "clue": "Very, very busy."
+          "clue": "Having lots and lots to do."
         },
         {
           "word": "when pigs fly",
@@ -566,7 +566,7 @@
         },
         {
           "word": "the early bird catches the worm",
-          "clue": "If you start early, you get good things."
+          "clue": "If you start before everyone else, you get good things."
         },
         {
           "word": "a bull in a china shop",

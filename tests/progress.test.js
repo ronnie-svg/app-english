@@ -8,7 +8,7 @@ import {
   rankOf,
   nextUp,
 } from "../src/core/progress.js";
-import { LEVELS, worldById } from "../src/core/content.js";
+import { LEVELS, worldById, playableWorlds, cefrOf } from "../src/core/content.js";
 
 const player = () => newProfile({ id: "x", nick: "Rayo", ava: "🦊", level: "p5" });
 const world = LEVELS.p5.worlds[0];
@@ -93,5 +93,21 @@ describe("player rank", () => {
   it("starts as Tiny Spark and levels up with XP", () => {
     expect(rankOf(0)).toMatchObject({ n: 1, rank: "Tiny Spark" });
     expect(rankOf(50).n).toBe(2);
+  });
+});
+
+describe("level-appropriate missions", () => {
+  it("never sends an A1 player to B1 or harder extra worlds", () => {
+    const p = player();
+    const levels = new Set(playableWorlds(p).map(cefrOf));
+    expect([...levels].every((l) => l === "A1" || l === "A2")).toBe(true);
+  });
+
+  it("gives a C2 player only their own school worlds plus fitting extras", () => {
+    const p = { ...player(), level: "c2" };
+    expect(
+      playableWorlds(p).every((w) => ["B2", "C1", "C2"].includes(cefrOf(w)) || LEVELS.c2.worlds.includes(w)),
+    ).toBe(true);
+    expect(missions(p, "2026-12-01")).toHaveLength(3);
   });
 });

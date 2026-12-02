@@ -14,7 +14,7 @@
       "title": "My day",
       "description": "Daily routines, telling the time, always / usually / never",
       "icon": "⏰",
-      "color": "#3a86ff",
+      "color": "#3172d9",
       "wordsOnly": false,
       "words": [
         {
@@ -29,7 +29,7 @@
         },
         {
           "word": "brush my teeth",
-          "clue": "I clean my teeth with a toothbrush.",
+          "clue": "I clean my mouth with a toothbrush and toothpaste.",
           "picture": "🪥"
         },
         {
@@ -107,7 +107,7 @@
       "title": "My town",
       "description": "Places in town, directions, there is / there are",
       "icon": "🏙️",
-      "color": "#ff7a45",
+      "color": "#b85832",
       "wordsOnly": false,
       "words": [
         {
@@ -147,7 +147,7 @@
         },
         {
           "word": "train station",
-          "clue": "You get on and off trains here.",
+          "clue": "You wait on the platform here to catch a ride on the railway.",
           "picture": "🚉"
         },
         {
@@ -215,7 +215,7 @@
       "title": "Food",
       "description": "Food, some / any, how many / how much",
       "icon": "🍎",
-      "color": "#2bb673",
+      "color": "#1f8353",
       "wordsOnly": false,
       "words": [
         {
@@ -328,7 +328,7 @@
       "words": [
         {
           "word": "Christmas tree",
-          "clue": "A green tree with lights and decorations.",
+          "clue": "A green plant with lights and decorations in the living room in December.",
           "picture": "🎄"
         },
         {

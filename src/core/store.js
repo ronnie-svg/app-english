@@ -1,12 +1,15 @@
 // Single source of truth for saved data.
 // Everything a player owns lives in `store.data.profiles[id]`.
 // Only a nickname, an avatar and game progress are stored (no personal data).
+// Data read from outside (localStorage, remote copy) is always cleaned by schema.js.
+
+import { sanitizeData, SCHEMA_VERSION } from "./schema.js";
 
 const STORAGE_KEY = "txinparta-v2";
 
 export const store = {
   /** @type {{updated:number, sound?:boolean, profiles:Record<string, any>}} */
-  data: { updated: 0, profiles: {} },
+  data: { v: SCHEMA_VERSION, updated: 0, sound: true, profiles: {} },
   /** id of the player who is currently playing */
   currentId: null,
 };
@@ -20,10 +23,7 @@ export const setRemote = (r) => {
 export function loadLocal() {
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
-    if (raw) {
-      const d = JSON.parse(raw);
-      if (d && d.profiles) store.data = d;
-    }
+    if (raw) store.data = sanitizeData(JSON.parse(raw));
   } catch {}
 }
 
@@ -37,9 +37,9 @@ export function save() {
 
 /** Replace all data with a newer copy (from the remote store). */
 export function replaceData(d) {
-  store.data = d;
+  store.data = sanitizeData(d);
   try {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(d));
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(store.data));
   } catch {}
 }
 

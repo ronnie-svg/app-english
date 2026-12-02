@@ -8,6 +8,7 @@ import { importCode } from "../../core/profileCode.js";
 import { band, flame } from "../components.js";
 import { renderHome } from "./home.js";
 import { renderCreate } from "./create.js";
+import { renderFamilies } from "./families.js";
 
 export function renderWho() {
   const profiles = Object.entries(store.data.profiles);
@@ -29,7 +30,7 @@ export function renderWho() {
       <p class="note">Paste your profile code here. You can find it in "Settings" on the other device.</p>
       <textarea id="code" aria-label="Profile code"></textarea>
       <p class="row"><button class="btn" id="imp">Bring my profile</button><span class="msg" id="impMsg"></span></p></details>
-    <p class="note">We only save a nickname, a picture and your points. No real names, ages or emails.</p></div>`;
+    <p class="note">We only save a nickname, a picture and your points. No real names, ages or emails. <button class="link" id="fam">For families (privacy)</button></p></div>`;
 
   $$("[data-p]").forEach((b) => {
     b.onclick = () => {
@@ -38,6 +39,7 @@ export function renderWho() {
     };
   });
   $("#new").onclick = () => renderCreate();
+  $("#fam").onclick = () => renderFamilies(renderWho);
   $("#imp").onclick = () => {
     try {
       const p = importCode($("#code").value);

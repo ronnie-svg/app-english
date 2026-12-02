@@ -14,7 +14,7 @@
       "title": "Health & lifestyle",
       "description": "Second conditional, should, phrasal verbs",
       "icon": "🩺",
-      "color": "#e76f51",
+      "color": "#b5573f",
       "wordsOnly": true,
       "words": [
         {
@@ -123,7 +123,7 @@
         },
         {
           "word": "fake news",
-          "clue": "False stories that look like real news."
+          "clue": "False stories that pretend to be true reports."
         },
         {
           "word": "reliable",

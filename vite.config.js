@@ -14,6 +14,8 @@ export default defineConfig(({ mode }) => {
       outDir: artifact ? "dist-artifact" : "dist",
       emptyOutDir: true,
       target: "es2020",
+      // The artifact must be one file: inline fonts and other assets too.
+      assetsInlineLimit: artifact ? 100_000_000 : 4096,
     },
     test: {
       environment: "node",

@@ -11,6 +11,7 @@ import {
   playableWorlds,
   worldById,
   cefrOf,
+  levelGap,
 } from "../../core/content.js";
 import { GAMES, gameById, MAZE_SPEEDS } from "../../core/catalog.js";
 import { liveStreak, missions, nextUp, badges, rankOf, stat, worldStars } from "../../core/progress.js";
@@ -20,6 +21,7 @@ import { band, flame, mascotMini } from "../components.js";
 import { play } from "../../games/registry.js";
 import { renderWho } from "./who.js";
 import { renderWorld } from "./world.js";
+import { renderFamilies } from "./families.js";
 
 const WEEKDAYS = ["M", "T", "W", "T", "F", "S", "S"];
 
@@ -77,13 +79,22 @@ const missionList = (p) =>
     })
     .join("")}</div>`;
 
+const gapTag = (gap) =>
+  gap >= 2
+    ? `<span class="wtag">big challenge</span>`
+    : gap === 1
+      ? `<span class="wtag">challenge</span>`
+      : gap <= -2
+        ? `<span class="wtag">review</span>`
+        : "";
+
 const worldTile = (p, w, i) => {
   const stars = worldStars(p, w);
   const max = GAMES.length * 3;
   const tried = GAMES.filter((g) => stat(p, w.id, g.id).plays).length;
   return `<button class="unit" data-u="${i}" style="--c:${w.color}"><span class="em">${w.icon}</span><span>
     <h3>${esc(w.title)}</h3>
-    <span class="row" style="gap:6px;margin:2px 0 4px"><span class="cefr">${cefrOf(w)}</span>${w.wordsOnly ? `<span class="wtag">words only</span>` : ""}</span>
+    <span class="row" style="gap:6px;margin:2px 0 4px"><span class="cefr">${cefrOf(w)}</span>${w.wordsOnly ? `<span class="wtag">words only</span>` : ""}${gapTag(levelGap(p, w))}</span>
     <small>${esc(w.description)}</small>
     <small><b>${stars} / ${max} stars</b> · ${tried} of ${GAMES.length} games tried</small>
     <span class="prog"><b style="width:${Math.round((100 * stars) / max)}%"></b></span></span><span class="go">Play</span></button>`;
@@ -152,10 +163,11 @@ export function renderHome() {
   $("#app").innerHTML =
     header(p) +
     `<div class="wrap">${nextUpCard(p)}${statsTiles(p)}${missionList(p)}${worldsSection(p)}${badgesSection(p)}${parentReport(p)}${settings(p)}
-    <p class="note">A1, A2 and B1 are CEFR levels (Common European Framework). A1 = beginner, A2 = elementary, B1 = intermediate, B2 = upper intermediate, C1 = advanced, C2 = proficiency. School worlds follow what is usually taught in the first term at your level.</p></div>`;
+    <p class="note">A1, A2 and B1 are CEFR levels (Common European Framework). A1 = beginner, A2 = elementary, B1 = intermediate, B2 = upper intermediate, C1 = advanced, C2 = proficiency. School worlds follow what is usually taught in the first term at your level. <button class="link" id="fam">For families (privacy)</button></p></div>`;
   if (p.mis !== before) save(); // new daily missions were created
 
   $("#back").onclick = renderWho;
+  $("#fam").onclick = () => renderFamilies(renderHome);
   $$("[data-u]").forEach((b) => {
     b.onclick = () => {
       sfx("tap");

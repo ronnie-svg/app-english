@@ -53,7 +53,8 @@ export function startMaze(world) {
     msg: "",
     msgOk: null,
   };
-  $("#app").innerHTML = `<div class="wrap game" style="--c:${world.color}">
+  $("#app").innerHTML =
+    `<div class="wrap game" style="--c:${world.color}"><h1 class="sr-only">Maze · ${esc(world.title)}</h1>
     <div class="hud"><button class="back" id="quit">← Exit</button><span class="pill" id="prog"></span><span class="pill" id="pts"></span><span class="hearts" id="hearts" aria-label="Lives"></span>
       <span class="row" style="gap:6px"><button class="iconb" id="pz" aria-label="Pause">❚❚</button><button class="iconb" id="hp" aria-label="How to play">?</button></span></div>
     <div class="q" id="q" aria-live="polite"></div>
@@ -67,8 +68,10 @@ export function startMaze(world) {
   };
   $("#pz").onclick = togglePause;
   $("#hp").onclick = () => {
-    if (G.state === "play" || G.state === "count") togglePause();
-    howTo("maze", () => {}, true);
+    if (document.querySelector(".modal")) return;
+    const wasRunning = G.state === "play" || G.state === "count";
+    if (wasRunning) togglePause();
+    howTo("maze", () => wasRunning && G.state === "hold" && togglePause(), true);
   };
   bindPointerControls();
   sizeCanvas();

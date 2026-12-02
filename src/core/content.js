@@ -44,8 +44,24 @@ export function trackWorlds(profile, trackId) {
   return levelOf(profile).worlds;
 }
 
-/** Every world this player can play (their school level + extra tracks). */
-export const playableWorlds = (profile) => [...levelOf(profile).worlds, ...EVERYDAY, ...DEEP];
+const CEFR_ORDER = ["A1", "A2", "B1", "B2", "C1", "C2"];
+const rankOf = (cefr) => CEFR_ORDER.indexOf(cefr);
+
+/** How many CEFR levels a world is above (+) or below (−) the player. */
+export const levelGap = (profile, world) => rankOf(cefrOf(world)) - rankOf(levelOf(profile).cefr);
+
+/** True if an extra world fits the player: up to one level above theirs, and not far below. */
+export const fitsLevel = (profile, world) => {
+  const mine = rankOf(levelOf(profile).cefr);
+  const its = rankOf(world.cefr);
+  return its <= mine + 1 && its >= mine - 2;
+};
+
+/** Worlds used for missions and suggestions: their school level + extra worlds that fit them. */
+export const playableWorlds = (profile) => [
+  ...levelOf(profile).worlds,
+  ...[...EVERYDAY, ...DEEP].filter((w) => fitsLevel(profile, w)),
+];
 
 export const worldById = (id) => ALL_WORLDS.find((w) => w.id === id);
 export const allWorlds = () => ALL_WORLDS;

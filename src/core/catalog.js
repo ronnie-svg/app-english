@@ -4,7 +4,7 @@
 export const GAMES = [
   {
     id: "maze",
-    color: "#ff5a36",
+    color: "#c8462a",
     icon: "🔥",
     title: "Maze",
     description: "Guide Txinpi and eat the right answer.",
@@ -12,7 +12,7 @@ export const GAMES = [
   },
   {
     id: "mem",
-    color: "#3a86ff",
+    color: "#3172d9",
     icon: "🃏",
     title: "Pairs",
     description: "Match each picture with its English word.",
@@ -20,7 +20,7 @@ export const GAMES = [
   },
   {
     id: "spell",
-    color: "#2a9d8f",
+    color: "#228075",
     icon: "⌨️",
     title: "Spelling",
     description: "Look, listen and write the word.",
@@ -36,7 +36,7 @@ export const GAMES = [
   },
   {
     id: "rush",
-    color: "#f08c00",
+    color: "#ad6500",
     icon: "⏱️",
     title: "Speed run",
     description: "60 seconds: do the picture and the word match?",

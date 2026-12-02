@@ -8,10 +8,11 @@ import { renderWorld } from "../ui/screens/world.js";
  * @param {object} world
  * @param {{id:string,title:string}} game
  * @param {string} body HTML for the game area
- * @param {{onQuit?:Function}} [opts]
+ * @param {{onQuit?:Function, onHelpOpen?:Function, onHelpClose?:Function}} [opts]
  */
 export function gameShell(world, game, body, opts = {}) {
-  $("#app").innerHTML = `<div class="wrap game" style="--c:${world.color}">
+  $("#app").innerHTML =
+    `<div class="wrap game" style="--c:${world.color}"><h1 class="sr-only">${esc(game.title)} · ${esc(world.title)}</h1>
     <div class="hud"><button class="back" id="quit">← Exit</button>
       <span class="pill strong">${world.icon} ${esc(game.title)}</span><span class="pill" id="info"></span>
       <button class="iconb" id="hp" aria-label="How to play">?</button></div>${body}</div>`;
@@ -19,5 +20,9 @@ export function gameShell(world, game, body, opts = {}) {
     opts.onQuit?.();
     renderWorld(world);
   };
-  $("#hp").onclick = () => howTo(game.id, () => {}, true);
+  $("#hp").onclick = () => {
+    if (document.querySelector(".modal")) return;
+    opts.onHelpOpen?.();
+    howTo(game.id, () => opts.onHelpClose?.(), true);
+  };
 }

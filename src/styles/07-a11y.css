@@ -1,0 +1,85 @@
+/* Accessibility pass (audit 2): WCAG AA contrast, screen-reader helpers.
+   Colours used behind white text are at least 4.5:1 (see scripts/check-contrast.mjs). */
+:root {
+  --tomStrong: #c8462a;
+  --okText: light-dark(#198651, #4cd38a);
+  --badText: light-dark(#d73229, #ff8a80);
+  --statText: light-dark(#c8462a, #ff8a65);
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+h2.h3 {
+  font-size: 21px;
+}
+.btn.tom {
+  background: var(--tomStrong);
+}
+.stat b {
+  color: var(--statText);
+}
+.msg.ok,
+.rfb.ok,
+.rs.ok {
+  color: var(--okText);
+}
+.msg.bad,
+.rfb.bad,
+.rs.bad {
+  color: var(--badText);
+}
+.tf #yes {
+  background: #198651 !important;
+}
+.tf #no {
+  background: #d73229 !important;
+}
+.wtag {
+  background: rgba(0, 0, 0, 0.25);
+  color: #fff;
+}
+.unit small {
+  color: #fff;
+}
+/* Coloured text on cards: the world/game colour in light mode, plain ink in dark mode. */
+:root[data-theme="dark"] .gcard .lvl {
+  color: var(--ink);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .gcard .lvl {
+    color: var(--ink);
+  }
+}
+.prose {
+  max-width: 70ch;
+  padding-bottom: 40px;
+}
+.prose h2 {
+  font-size: 22px;
+  margin-top: 24px !important;
+}
+.prose li {
+  margin: 4px 0;
+}
+.note .link {
+  min-height: 0;
+  font-size: inherit;
+}
+.mi .arrow {
+  background: var(--c);
+  color: #fff;
+  border-radius: 999px;
+  padding: 4px 12px;
+}
+.mi.done .arrow {
+  background: #198651;
+  color: #fff;
+}

@@ -55,7 +55,18 @@ export function playSpeedRun(world) {
     <div class="rpanel" id="rp"><div class="qbar"><b id="qb"></b></div><div class="pic" id="pic"></div><p class="rword" id="wd"></p><div class="stamp" id="stamp" aria-hidden="true"></div><p class="rfb" id="m" aria-live="assertive"></p></div>
     <div class="tf"><button id="no" style="background:var(--bad)">✘ No <small>←</small></button><button id="yes" style="background:var(--ok)">✔ Yes <small>→</small></button></div>
     <p class="note" style="text-align:center">Be fast! Each answer gives more points the quicker you are. The more you get right in a row, the less time you have. A mistake costs 3 seconds.</p>`,
-    { onQuit: () => (run = null) },
+    {
+      onQuit: () => (run = null),
+      onHelpOpen: () => {
+        T.pausedAt = Date.now();
+      },
+      onHelpClose: () => {
+        const d = Date.now() - T.pausedAt;
+        T.end += d;
+        T.qEnd += d;
+        T.pausedAt = 0;
+      },
+    },
   );
 
   const nextQuestion = () => {
@@ -92,7 +103,7 @@ export function playSpeedRun(world) {
 
   /** @param {boolean|null} yes null = time ran out */
   const answer = (yes) => {
-    if (run !== T || !T.cur || T.lock) return;
+    if (run !== T || !T.cur || T.lock || T.pausedAt) return;
     T.lock = true;
     T.total++;
     const right = yes === T.cur.match;
@@ -151,6 +162,7 @@ export function playSpeedRun(world) {
 
   const tick = () => {
     if (run !== T) return;
+    if (T.pausedAt) return requestAnimationFrame(tick); // instructions open: time stops
     const now = Date.now();
     const left = T.end - now;
     if (left <= 0) {

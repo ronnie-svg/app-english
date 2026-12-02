@@ -18,11 +18,11 @@ export function renderCreate() {
       "Back",
     ) +
     `<div class="wrap">
-    <h3 style="margin-top:22px">1. Your picture</h3>
+    <h2 class="h3" style="margin-top:22px">1. Your picture</h2>
     <div class="avas">${AVATARS.map((a) => `<button data-a="${a}" class="${a === ava ? "sel" : ""}" aria-label="Avatar ${a}">${a}</button>`).join("")}</div>
-    <h3>2. Your nickname</h3><p class="note">Make up a nickname. Don't use your real name.</p>
+    <h2 class="h3">2. Your nickname</h2><p class="note">Make up a nickname. Don't use your real name.</p>
     <input class="txt" id="nick" maxlength="12" placeholder="For example: Thunder" autocomplete="off">
-    <h3 style="margin-top:22px">3. Choose your level</h3>
+    <h2 class="h3" style="margin-top:22px">3. Choose your level</h2>
     <p class="note">Levels follow the CEFR (Common European Framework): A1 = beginner → C2 = near-native. Not sure? Start with the level of your school year. You can change it later.</p>
     <div class="grid">${Object.values(LEVELS)
       .map(

@@ -34,6 +34,25 @@ describe("content", () => {
       w.words.forEach((x) => expect(x.clue, x.word).toBeTruthy());
     });
 
+    it("has clues that do not give the answer away", () => {
+      const STOP = new Set(["have", "from", "don't", "while", "your", "with", "that", "this", "make"]);
+      const stem = (t) => t.replace(/(ing|es|s|ed)$/, "");
+      w.words.forEach((x) => {
+        const answer = x.word
+          .toLowerCase()
+          .replace(/[^a-z' ]/g, "")
+          .split(" ")
+          .filter((t) => t.length >= 4 && !STOP.has(t))
+          .map(stem);
+        const clue = x.clue
+          .toLowerCase()
+          .replace(/[^a-z' ]/g, " ")
+          .split(/\s+/);
+        const leaks = answer.filter((t) => clue.some((c) => c.startsWith(t)));
+        expect(leaks, `${x.word} → ${x.clue}`).toEqual([]);
+      });
+    });
+
     it("has a picture for every word unless it is words-only", () => {
       if (!w.wordsOnly) w.words.forEach((x) => expect(x.picture, x.word).toBeTruthy());
     });

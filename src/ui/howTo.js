@@ -8,6 +8,7 @@ export function howTo(gameId, onDone, force = false) {
   const p = me();
   p.seen = p.seen || {};
   if (p.seen[gameId] && !force) return onDone();
+  if (document.querySelector(".modal")) return; // already open
   const g = gameById(gameId);
   const d = document.createElement("div");
   d.className = "modal";

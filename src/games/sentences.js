@@ -64,7 +64,7 @@ export function playSentences(world) {
       $("#pn").innerHTML =
         `<div class="row" style="justify-content:space-between"><span class="kind note"><b>Put the words in order</b></span>${canSay() ? `<button class="speak" id="sp">${SPEAKER_ICON}Hint: listen</button>` : ""}</div>
         <p class="note" style="margin:6px 0 0">Tap a word to add it. <b>Drag</b> words to change the order. Tap a word in your sentence to send it back.</p>
-        <div class="built" id="bt" aria-label="Your sentence"></div>
+        <div class="built" id="bt" role="group" aria-label="Your sentence"></div>
         <div class="tiles" id="pool">${shuffle(words.map((w, k) => ({ w, k })))
           .map((t) => `<button class="tile" data-t="${t.k}">${esc(t.w)}</button>`)
           .join("")}</div>

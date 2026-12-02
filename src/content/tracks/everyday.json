@@ -9,7 +9,7 @@
       "title": "Around the house",
       "description": "Things you use at home every day",
       "icon": "🏠",
-      "color": "#0f8b8d",
+      "color": "#0e8082",
       "cefr": "A1",
       "wordsOnly": false,
       "words": [
@@ -55,7 +55,7 @@
         },
         {
           "word": "light bulb",
-          "clue": "It gives light when you turn on the lamp.",
+          "clue": "The glass part of a lamp that shines when you switch it on.",
           "picture": "💡"
         },
         {
@@ -128,7 +128,7 @@
       "title": "Chores & phrasal verbs",
       "description": "What we really say at home: tidy up, put away, take out…",
       "icon": "🧹",
-      "color": "#7a5cfa",
+      "color": "#7558f0",
       "cefr": "A2",
       "wordsOnly": true,
       "words": [
@@ -142,11 +142,11 @@
         },
         {
           "word": "set the table",
-          "clue": "Put plates, glasses and cutlery on the table before a meal."
+          "clue": "Put plates, glasses, knives and forks out before a meal."
         },
         {
           "word": "clear the table",
-          "clue": "Take everything off the table after a meal."
+          "clue": "Take the plates and glasses away after a meal."
         },
         {
           "word": "do the washing-up",
@@ -158,7 +158,7 @@
         },
         {
           "word": "hang up",
-          "clue": "Put clothes on a hanger or a hook."
+          "clue": "Put your coat on a hook so it is not on the floor."
         },
         {
           "word": "make the bed",
@@ -231,7 +231,7 @@
       "title": "Feelings in depth",
       "description": "From annoyed to furious, from pleased to over the moon",
       "icon": "🤩",
-      "color": "#e8467c",
+      "color": "#cd3e6e",
       "cefr": "A2",
       "wordsOnly": false,
       "words": [
@@ -340,7 +340,7 @@
       "title": "Weather & what to wear",
       "description": "Talk about the weather and choose the right clothes",
       "icon": "🌦️",
-      "color": "#3a86ff",
+      "color": "#3172d9",
       "cefr": "A1",
       "wordsOnly": false,
       "words": [
@@ -454,7 +454,7 @@
       "title": "Everyday phrases",
       "description": "Short phrases people use all the time",
       "icon": "💬",
-      "color": "#f08c00",
+      "color": "#ad6500",
       "cefr": "A2",
       "wordsOnly": true,
       "words": [

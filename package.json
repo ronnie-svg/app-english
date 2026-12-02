@@ -1,6 +1,6 @@
 {
   "name": "txinparta-english",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "description": "English learning games for kids (A1–C2): maze, pairs, spelling, sentences and speed run, with daily streaks and missions.",
   "type": "module",
@@ -13,18 +13,24 @@
     "test:watch": "vitest",
     "lint": "eslint .",
     "format": "prettier --write .",
-    "check": "npm run lint && npm run test && npm run build"
+    "check": "npm run lint && npm run check:contrast && npm run test && npm run build",
+    "check:contrast": "node scripts/check-contrast.mjs"
   },
   "engines": {
     "node": ">=20"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
+    "axe-core": "^4.14.1",
     "eslint": "^10.16.0",
     "globals": "^17.15.0",
     "prettier": "^3.10.1",
     "vite": "^6.4.6",
     "vite-plugin-singlefile": "^2.3.4",
     "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "@fontsource/baloo-2": "^5.3.0",
+    "@fontsource/nunito": "^5.3.0"
   }
 }

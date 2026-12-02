@@ -14,7 +14,7 @@
       "title": "School days",
       "description": "School subjects, present simple, always / never",
       "icon": "🎒",
-      "color": "#2a9d8f",
+      "color": "#228075",
       "wordsOnly": false,
       "words": [
         {
@@ -117,12 +117,12 @@
       "title": "Free time",
       "description": "Free time, present simple vs present continuous",
       "icon": "🎮",
-      "color": "#f08c00",
+      "color": "#ad6500",
       "wordsOnly": false,
       "words": [
         {
           "word": "play video games",
-          "clue": "You use a console or a computer to play.",
+          "clue": "You use a console or a computer and a controller to have fun.",
           "picture": "🎮"
         },
         {
@@ -215,7 +215,7 @@
       "title": "Feelings",
       "description": "Feelings, to be, have got",
       "icon": "😄",
-      "color": "#e8467c",
+      "color": "#cd3e6e",
       "wordsOnly": false,
       "words": [
         {
