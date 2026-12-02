@@ -1,0 +1,550 @@
+{
+  "id": "every",
+  "title": "Everyday English",
+  "icon": "💬",
+  "description": "Real English for real life",
+  "worlds": [
+    {
+      "id": "evhome",
+      "title": "Around the house",
+      "description": "Things you use at home every day",
+      "icon": "🏠",
+      "color": "#0f8b8d",
+      "cefr": "A1",
+      "wordsOnly": false,
+      "words": [
+        {
+          "word": "kettle",
+          "clue": "You boil water in it to make tea.",
+          "picture": "🫖"
+        },
+        {
+          "word": "tap",
+          "clue": "Water comes out of it in the kitchen or bathroom.",
+          "picture": "🚰"
+        },
+        {
+          "word": "sofa",
+          "clue": "A long soft seat for two or three people.",
+          "picture": "🛋️"
+        },
+        {
+          "word": "mirror",
+          "clue": "You look into it to see yourself.",
+          "picture": "🪞"
+        },
+        {
+          "word": "broom",
+          "clue": "You sweep the floor with it.",
+          "picture": "🧹"
+        },
+        {
+          "word": "sponge",
+          "clue": "Soft and full of holes. You wash dishes with it.",
+          "picture": "🧽"
+        },
+        {
+          "word": "bucket",
+          "clue": "A round container with a handle for water.",
+          "picture": "🪣"
+        },
+        {
+          "word": "plug",
+          "clue": "You put it in the wall to get electricity.",
+          "picture": "🔌"
+        },
+        {
+          "word": "light bulb",
+          "clue": "It gives light when you turn on the lamp.",
+          "picture": "💡"
+        },
+        {
+          "word": "key",
+          "clue": "You open and lock the door with it.",
+          "picture": "🔑"
+        },
+        {
+          "word": "bin",
+          "clue": "You throw rubbish into it.",
+          "picture": "🗑️"
+        },
+        {
+          "word": "laundry basket",
+          "clue": "You put dirty clothes in it.",
+          "picture": "🧺"
+        },
+        {
+          "word": "bath",
+          "clue": "You can lie down and wash in it.",
+          "picture": "🛁"
+        },
+        {
+          "word": "ladder",
+          "clue": "You climb it to reach high places.",
+          "picture": "🪜"
+        }
+      ],
+      "grammar": [
+        {
+          "sentence": "Can you turn ___ the light? It's dark.",
+          "answer": "on",
+          "distractors": ["off", "up"],
+          "tip": "Turn on = make it work."
+        },
+        {
+          "sentence": "Please put the dirty clothes ___ the laundry basket.",
+          "answer": "in",
+          "distractors": ["on", "at"],
+          "tip": "Inside a container: in."
+        },
+        {
+          "sentence": "The keys are ___ the table, next to the phone.",
+          "answer": "on",
+          "distractors": ["in", "under"],
+          "tip": "On the top of something: on."
+        },
+        {
+          "sentence": "Throw the paper ___ the bin.",
+          "answer": "in",
+          "distractors": ["at", "of"],
+          "tip": "Throw something in (into) a container."
+        },
+        {
+          "sentence": "The broom is ___ the door, you can't see it.",
+          "answer": "behind",
+          "distractors": ["between", "above"],
+          "tip": "Behind = at the back of."
+        }
+      ],
+      "sentences": [
+        "Can you fill the kettle, please?",
+        "Turn off the tap!",
+        "The keys are on the table.",
+        "Put the sponge next to the sink."
+      ]
+    },
+    {
+      "id": "evchores",
+      "title": "Chores & phrasal verbs",
+      "description": "What we really say at home: tidy up, put away, take out…",
+      "icon": "🧹",
+      "color": "#7a5cfa",
+      "cefr": "A2",
+      "wordsOnly": true,
+      "words": [
+        {
+          "word": "tidy up",
+          "clue": "Make a room neat and put things in order."
+        },
+        {
+          "word": "put away",
+          "clue": "Put something back in its place."
+        },
+        {
+          "word": "set the table",
+          "clue": "Put plates, glasses and cutlery on the table before a meal."
+        },
+        {
+          "word": "clear the table",
+          "clue": "Take everything off the table after a meal."
+        },
+        {
+          "word": "do the washing-up",
+          "clue": "Wash the dirty plates and pans."
+        },
+        {
+          "word": "take out the rubbish",
+          "clue": "Carry the bin bag outside."
+        },
+        {
+          "word": "hang up",
+          "clue": "Put clothes on a hanger or a hook."
+        },
+        {
+          "word": "make the bed",
+          "clue": "Put the duvet and pillow straight in the morning."
+        },
+        {
+          "word": "throw away",
+          "clue": "Put something you don't want in the bin."
+        },
+        {
+          "word": "pick up",
+          "clue": "Lift something from the floor."
+        },
+        {
+          "word": "switch off",
+          "clue": "Stop a light or a machine working."
+        },
+        {
+          "word": "run out of",
+          "clue": "Have none left."
+        }
+      ],
+      "grammar": [
+        {
+          "sentence": "Your room is a mess! Please tidy it ___.",
+          "answer": "up",
+          "distractors": ["off", "in"],
+          "tip": "Tidy up = make it neat."
+        },
+        {
+          "sentence": "Put your toys ___ before dinner.",
+          "answer": "away",
+          "distractors": ["out", "off"],
+          "tip": "Put away = back in its place."
+        },
+        {
+          "sentence": "Can you take ___ the rubbish, please?",
+          "answer": "out",
+          "distractors": ["up", "on"],
+          "tip": "Take out = carry outside."
+        },
+        {
+          "sentence": "We've run ___ of milk. Can you buy some?",
+          "answer": "out",
+          "distractors": ["off", "away"],
+          "tip": "Run out of = have none left."
+        },
+        {
+          "sentence": "Hang ___ your coat, don't leave it on the floor.",
+          "answer": "up",
+          "distractors": ["in", "down"],
+          "tip": "Hang up = on a hook."
+        },
+        {
+          "sentence": "Pick ___ your socks from the floor!",
+          "answer": "up",
+          "distractors": ["on", "off"],
+          "tip": "Pick up = lift from the floor."
+        }
+      ],
+      "sentences": [
+        "Please set the table for dinner.",
+        "Can you put your clothes away?",
+        "It's your turn to do the washing-up.",
+        "We have run out of bread."
+      ]
+    },
+    {
+      "id": "evfeel",
+      "title": "Feelings in depth",
+      "description": "From annoyed to furious, from pleased to over the moon",
+      "icon": "🤩",
+      "color": "#e8467c",
+      "cefr": "A2",
+      "wordsOnly": false,
+      "words": [
+        {
+          "word": "annoyed",
+          "clue": "A little bit angry.",
+          "picture": "😒"
+        },
+        {
+          "word": "furious",
+          "clue": "Very, very angry.",
+          "picture": "🤬"
+        },
+        {
+          "word": "worried",
+          "clue": "You keep thinking something bad might happen.",
+          "picture": "😟"
+        },
+        {
+          "word": "terrified",
+          "clue": "Very, very scared.",
+          "picture": "😱"
+        },
+        {
+          "word": "over the moon",
+          "clue": "Extremely happy.",
+          "picture": "🥳"
+        },
+        {
+          "word": "relieved",
+          "clue": "Happy because a problem has finished.",
+          "picture": "😌"
+        },
+        {
+          "word": "embarrassed",
+          "clue": "You feel silly in front of other people.",
+          "picture": "😳"
+        },
+        {
+          "word": "disappointed",
+          "clue": "Sad because something was not as good as you hoped.",
+          "picture": "😞"
+        },
+        {
+          "word": "proud",
+          "clue": "Happy because you did something well.",
+          "picture": "😊"
+        },
+        {
+          "word": "grumpy",
+          "clue": "In a bad mood and complaining.",
+          "picture": "😠"
+        },
+        {
+          "word": "nervous",
+          "clue": "Worried before something important.",
+          "picture": "😬"
+        },
+        {
+          "word": "exhausted",
+          "clue": "Very, very tired.",
+          "picture": "😩"
+        }
+      ],
+      "grammar": [
+        {
+          "sentence": "I got 10 in my exam! I'm over the ___!",
+          "answer": "moon",
+          "distractors": ["sun", "stars"],
+          "tip": "Over the moon = extremely happy."
+        },
+        {
+          "sentence": "Take a deep breath and calm ___.",
+          "answer": "down",
+          "distractors": ["up", "off"],
+          "tip": "Calm down = become quiet and relaxed."
+        },
+        {
+          "sentence": "She's sad. Let's tell a joke to cheer her ___.",
+          "answer": "up",
+          "distractors": ["down", "out"],
+          "tip": "Cheer up = become happier."
+        },
+        {
+          "sentence": "I fell in front of the whole class. I was so ___!",
+          "answer": "embarrassed",
+          "distractors": ["relieved", "proud"],
+          "tip": "You feel silly in front of others."
+        },
+        {
+          "sentence": "The exam was cancelled! I'm so ___.",
+          "answer": "relieved",
+          "distractors": ["furious", "grumpy"],
+          "tip": "The problem is over: relieved."
+        }
+      ],
+      "sentences": [
+        "I was over the moon when I won.",
+        "Calm down and take a deep breath.",
+        "She felt proud of her drawing.",
+        "Don't be grumpy, cheer up!"
+      ]
+    },
+    {
+      "id": "evweather",
+      "title": "Weather & what to wear",
+      "description": "Talk about the weather and choose the right clothes",
+      "icon": "🌦️",
+      "color": "#3a86ff",
+      "cefr": "A1",
+      "wordsOnly": false,
+      "words": [
+        {
+          "word": "sunny",
+          "clue": "The sun is shining.",
+          "picture": "☀️"
+        },
+        {
+          "word": "cloudy",
+          "clue": "There are lots of clouds in the sky.",
+          "picture": "☁️"
+        },
+        {
+          "word": "rainy",
+          "clue": "Water is falling from the sky.",
+          "picture": "🌧️"
+        },
+        {
+          "word": "windy",
+          "clue": "The air is moving fast.",
+          "picture": "🌬️"
+        },
+        {
+          "word": "foggy",
+          "clue": "There is a thick cloud near the ground and you can't see far.",
+          "picture": "🌫️"
+        },
+        {
+          "word": "stormy",
+          "clue": "Thunder, lightning and strong wind.",
+          "picture": "⛈️"
+        },
+        {
+          "word": "rainbow",
+          "clue": "Colours in the sky after rain.",
+          "picture": "🌈"
+        },
+        {
+          "word": "umbrella",
+          "clue": "You open it when it rains.",
+          "picture": "☂️"
+        },
+        {
+          "word": "scarf",
+          "clue": "You wear it around your neck when it's cold.",
+          "picture": "🧣"
+        },
+        {
+          "word": "gloves",
+          "clue": "You wear them on your hands.",
+          "picture": "🧤"
+        },
+        {
+          "word": "coat",
+          "clue": "A warm jacket for winter.",
+          "picture": "🧥"
+        },
+        {
+          "word": "sunglasses",
+          "clue": "They protect your eyes from the sun.",
+          "picture": "🕶️"
+        },
+        {
+          "word": "boots",
+          "clue": "Strong shoes that cover your ankles.",
+          "picture": "🥾"
+        }
+      ],
+      "grammar": [
+        {
+          "sentence": "It's raining. Don't forget your ___!",
+          "answer": "umbrella",
+          "distractors": ["sunglasses", "scarf"],
+          "tip": "Rain → umbrella."
+        },
+        {
+          "sentence": "What's the weather ___ today?",
+          "answer": "like",
+          "distractors": ["as", "is"],
+          "tip": "What's the weather like? = How is the weather?"
+        },
+        {
+          "sentence": "It's freezing! Put ___ your gloves.",
+          "answer": "on",
+          "distractors": ["off", "in"],
+          "tip": "Put on = start wearing."
+        },
+        {
+          "sentence": "It's hot. Take ___ your coat.",
+          "answer": "off",
+          "distractors": ["on", "up"],
+          "tip": "Take off = stop wearing."
+        },
+        {
+          "sentence": "It's raining cats and ___!",
+          "answer": "dogs",
+          "distractors": ["mice", "cows"],
+          "tip": "Raining cats and dogs = raining a lot."
+        }
+      ],
+      "sentences": [
+        "What's the weather like today?",
+        "It's raining cats and dogs!",
+        "Put on your scarf and gloves.",
+        "Take off your wet boots."
+      ]
+    },
+    {
+      "id": "evphrases",
+      "title": "Everyday phrases",
+      "description": "Short phrases people use all the time",
+      "icon": "💬",
+      "color": "#f08c00",
+      "cefr": "A2",
+      "wordsOnly": true,
+      "words": [
+        {
+          "word": "Hurry up!",
+          "clue": "Be quick, we are late."
+        },
+        {
+          "word": "Watch out!",
+          "clue": "Be careful, there is danger."
+        },
+        {
+          "word": "Never mind.",
+          "clue": "It's not important, don't worry."
+        },
+        {
+          "word": "No worries.",
+          "clue": "It's OK, it's not a problem."
+        },
+        {
+          "word": "It's up to you.",
+          "clue": "You can decide."
+        },
+        {
+          "word": "I'm starving!",
+          "clue": "I am very, very hungry."
+        },
+        {
+          "word": "See you later!",
+          "clue": "Goodbye, I will see you again soon."
+        },
+        {
+          "word": "Make yourself at home.",
+          "clue": "Relax, feel comfortable in my house."
+        },
+        {
+          "word": "Fair enough.",
+          "clue": "OK, that's reasonable."
+        },
+        {
+          "word": "Just a minute.",
+          "clue": "Wait a short time, please."
+        },
+        {
+          "word": "Fingers crossed!",
+          "clue": "I hope it goes well."
+        },
+        {
+          "word": "Bless you!",
+          "clue": "You say it when someone sneezes."
+        }
+      ],
+      "grammar": [
+        {
+          "sentence": "We're late! Hurry ___!",
+          "answer": "up",
+          "distractors": ["on", "off"],
+          "tip": "Hurry up = be quick."
+        },
+        {
+          "sentence": "Watch ___! There's a car!",
+          "answer": "out",
+          "distractors": ["up", "in"],
+          "tip": "Watch out = be careful."
+        },
+        {
+          "sentence": "Pizza or pasta? It's up ___ you.",
+          "answer": "to",
+          "distractors": ["for", "at"],
+          "tip": "It's up to you = you decide."
+        },
+        {
+          "sentence": "I've got an exam tomorrow. Fingers ___!",
+          "answer": "crossed",
+          "distractors": ["closed", "up"],
+          "tip": "Fingers crossed = I hope it goes well."
+        },
+        {
+          "sentence": "Atchoo! — Bless ___!",
+          "answer": "you",
+          "distractors": ["me", "us"],
+          "tip": "Bless you! after a sneeze."
+        }
+      ],
+      "sentences": [
+        "Hurry up, we are late!",
+        "It's up to you.",
+        "Make yourself at home.",
+        "See you later, alligator!"
+      ]
+    }
+  ]
+}

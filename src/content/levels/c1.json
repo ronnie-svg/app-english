@@ -1,0 +1,205 @@
+{
+  "id": "c1",
+  "order": 5,
+  "cefr": "C1",
+  "label": "Level 5 · C1",
+  "short": "C1 · Level 5",
+  "course": "Advanced (end of Bachillerato / university)",
+  "cambridge": "Cambridge C1 Advanced",
+  "books": "Complete Advanced (Cambridge), Gold C1 Advanced (Pearson)",
+  "canDo": "You express ideas fluently and precisely, understand long demanding texts and use English flexibly for study and work.",
+  "worlds": [
+    {
+      "id": "c1ideas",
+      "title": "Ideas & debate",
+      "description": "Linking words, inversion, arguing your point",
+      "icon": "💡",
+      "color": "#3d405b",
+      "wordsOnly": true,
+      "words": [
+        {
+          "word": "nevertheless",
+          "clue": "However; in spite of that."
+        },
+        {
+          "word": "whereas",
+          "clue": "Used to compare two different facts."
+        },
+        {
+          "word": "furthermore",
+          "clue": "In addition; also."
+        },
+        {
+          "word": "consequently",
+          "clue": "As a result."
+        },
+        {
+          "word": "evidence",
+          "clue": "Facts that show something is true."
+        },
+        {
+          "word": "assumption",
+          "clue": "Something you believe without proof."
+        },
+        {
+          "word": "controversial",
+          "clue": "Causing a lot of disagreement."
+        },
+        {
+          "word": "perspective",
+          "clue": "A way of looking at something."
+        },
+        {
+          "word": "compelling",
+          "clue": "Very convincing."
+        },
+        {
+          "word": "undermine",
+          "clue": "Make something weaker little by little."
+        },
+        {
+          "word": "acknowledge",
+          "clue": "Accept that something is true."
+        },
+        {
+          "word": "bias",
+          "clue": "An unfair preference for one side."
+        }
+      ],
+      "grammar": [
+        {
+          "sentence": "___ it was raining, we went for a walk.",
+          "answer": "Although",
+          "distractors": ["Despite", "However"],
+          "tip": "Although + subject + verb."
+        },
+        {
+          "sentence": "___ the rain, we went for a walk.",
+          "answer": "Despite",
+          "distractors": ["Although", "Even"],
+          "tip": "Despite + noun."
+        },
+        {
+          "sentence": "Not only ___ late, but he also forgot the tickets.",
+          "answer": "was he",
+          "distractors": ["he was", "did he"],
+          "tip": "Inversion after Not only: was he."
+        },
+        {
+          "sentence": "Hardly ___ arrived when it started to rain.",
+          "answer": "had I",
+          "distractors": ["I had", "did I"],
+          "tip": "Hardly had I … when…"
+        },
+        {
+          "sentence": "The evidence was ___: everyone agreed.",
+          "answer": "compelling",
+          "distractors": ["compelled", "compel"],
+          "tip": "Compelling = very convincing."
+        }
+      ],
+      "sentences": [
+        "Despite the rain, we enjoyed the trip.",
+        "Not only was he late, but he also forgot the tickets.",
+        "Her argument was very compelling.",
+        "We should acknowledge other perspectives."
+      ]
+    },
+    {
+      "id": "c1coll",
+      "title": "Collocations & society",
+      "description": "Natural word partners, mixed conditionals",
+      "icon": "🔗",
+      "color": "#81b29a",
+      "wordsOnly": true,
+      "words": [
+        {
+          "word": "make a decision",
+          "clue": "Choose what to do."
+        },
+        {
+          "word": "take responsibility",
+          "clue": "Accept that something is your job or your fault."
+        },
+        {
+          "word": "raise awareness",
+          "clue": "Help people know more about a problem."
+        },
+        {
+          "word": "reach an agreement",
+          "clue": "Finally agree after discussing."
+        },
+        {
+          "word": "bear in mind",
+          "clue": "Remember and think about something."
+        },
+        {
+          "word": "pay attention",
+          "clue": "Listen or watch carefully."
+        },
+        {
+          "word": "draw a conclusion",
+          "clue": "Decide what is true after thinking about the facts."
+        },
+        {
+          "word": "have an impact",
+          "clue": "Have a strong effect."
+        },
+        {
+          "word": "meet a deadline",
+          "clue": "Finish something on time."
+        },
+        {
+          "word": "break a record",
+          "clue": "Do better than anyone before."
+        },
+        {
+          "word": "keep a promise",
+          "clue": "Do what you said you would do."
+        },
+        {
+          "word": "catch someone's eye",
+          "clue": "Make someone notice you."
+        }
+      ],
+      "grammar": [
+        {
+          "sentence": "We need to ___ awareness about bullying.",
+          "answer": "raise",
+          "distractors": ["rise", "make"],
+          "tip": "Raise awareness (collocation)."
+        },
+        {
+          "sentence": "It's time to ___ a decision.",
+          "answer": "make",
+          "distractors": ["do", "give"],
+          "tip": "Make a decision."
+        },
+        {
+          "sentence": "You should take ___ for your actions.",
+          "answer": "responsibility",
+          "distractors": ["response", "responsible"],
+          "tip": "Take responsibility."
+        },
+        {
+          "sentence": "If I had studied harder, I ___ be at university now.",
+          "answer": "would",
+          "distractors": ["will", "had"],
+          "tip": "Mixed conditional: past condition, present result."
+        },
+        {
+          "sentence": "Bear ___ mind that the shop closes early.",
+          "answer": "in",
+          "distractors": ["on", "at"],
+          "tip": "Bear in mind = remember."
+        }
+      ],
+      "sentences": [
+        "We need to raise awareness about this problem.",
+        "Bear in mind that it closes early.",
+        "She always keeps her promises.",
+        "The campaign had a huge impact."
+      ]
+    }
+  ]
+}

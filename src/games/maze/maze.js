@@ -1,0 +1,366 @@
+// Maze game: Txinpi moves through the maze and must eat the right answer.
+// State machine: count → play ⇄ hold (paused) → pause (between questions) → off.
+
+import { $, $$, esc, shuffle } from "../../core/utils.js";
+import { me } from "../../core/store.js";
+import { MAZE_SPEEDS } from "../../core/catalog.js";
+import { sfx } from "../../services/audio.js";
+import { say, canSay } from "../../services/speech.js";
+import { confetti, shake } from "../../services/fx.js";
+import { SPEAKER_ICON } from "../../ui/components.js";
+import { howTo } from "../../ui/howTo.js";
+import { finish } from "../../ui/screens/result.js";
+import { renderWorld } from "../../ui/screens/world.js";
+import {
+  COLS,
+  START,
+  ENEMY_STARTS,
+  LETTERS,
+  LETTER_COLORS,
+  DIRS,
+  OPPOSITE,
+  isOpen,
+  OPEN_CELLS,
+} from "./map.js";
+import { makeQuestions } from "./questions.js";
+import { drawMaze, position } from "./render.js";
+
+/** Current game state (null when no maze is running). */
+let G = null;
+
+const speed = () => MAZE_SPEEDS[(me() || {}).speed || "normal"];
+const mover = (c, r, sp) => ({ c, r, tc: c, tr: r, t: 1, dir: null, next: null, sp });
+
+export function startMaze(world) {
+  G = {
+    world,
+    qs: makeQuestions(world, canSay()),
+    i: 0,
+    ok: 0,
+    hearts: 3,
+    score: 0,
+    state: "count",
+    cd: 3.2,
+    inv: 0,
+    raf: 0,
+    last: 0,
+    eatT: 0,
+    mouth: 0,
+    fx: [],
+    player: null,
+    enemies: null,
+    items: [],
+    msg: "",
+    msgOk: null,
+  };
+  $("#app").innerHTML = `<div class="wrap game" style="--c:${world.color}">
+    <div class="hud"><button class="back" id="quit">← Exit</button><span class="pill" id="prog"></span><span class="pill" id="pts"></span><span class="hearts" id="hearts" aria-label="Lives"></span>
+      <span class="row" style="gap:6px"><button class="iconb" id="pz" aria-label="Pause">❚❚</button><button class="iconb" id="hp" aria-label="How to play">?</button></span></div>
+    <div class="q" id="q" aria-live="polite"></div>
+    <div class="board" id="board"><canvas id="cv" aria-label="Maze. Use the arrow keys to move Txinpi."></canvas></div>
+    <div class="pad"><button class="u" data-d="u" aria-label="Up">▲</button><button class="l" data-d="l" aria-label="Left">◀</button><button class="d" data-d="d" aria-label="Down">▼</button><button class="r" data-d="r" aria-label="Right">▶</button></div>
+    <p class="note" style="text-align:center">Move with the arrow keys (or W A S D), click in the maze where you want to go, swipe, or use the buttons. Avoid the rain clouds!</p></div>`;
+
+  $("#quit").onclick = () => {
+    stop();
+    renderWorld(world);
+  };
+  $("#pz").onclick = togglePause;
+  $("#hp").onclick = () => {
+    if (G.state === "play" || G.state === "count") togglePause();
+    howTo("maze", () => {}, true);
+  };
+  bindPointerControls();
+  sizeCanvas();
+  G.ro = new ResizeObserver(sizeCanvas);
+  G.ro.observe($("#board"));
+  newRound();
+  G.raf = requestAnimationFrame(loop);
+}
+
+function bindPointerControls() {
+  const board = $("#board");
+  $$("[data-d]").forEach((b) => {
+    b.onpointerdown = (e) => {
+      e.preventDefault();
+      setDir(b.dataset.d);
+    };
+  });
+  // Click/tap in the maze: move towards that point.
+  board.onclick = (e) => {
+    const R = board.getBoundingClientRect();
+    const s = R.width / COLS;
+    const [px, py] = position(G.player);
+    const dx = (e.clientX - R.left) / s - (px + 0.5);
+    const dy = (e.clientY - R.top) / s - (py + 0.5);
+    if (Math.abs(dx) < 0.5 && Math.abs(dy) < 0.5) return;
+    setDir(Math.abs(dx) > Math.abs(dy) ? (dx > 0 ? "r" : "l") : dy > 0 ? "d" : "u");
+  };
+  // Swipe.
+  let sx = 0;
+  let sy = 0;
+  board.addEventListener(
+    "touchstart",
+    (e) => {
+      sx = e.touches[0].clientX;
+      sy = e.touches[0].clientY;
+    },
+    { passive: true },
+  );
+  board.addEventListener(
+    "touchmove",
+    (e) => {
+      const dx = e.touches[0].clientX - sx;
+      const dy = e.touches[0].clientY - sy;
+      if (Math.max(Math.abs(dx), Math.abs(dy)) > 18) {
+        setDir(Math.abs(dx) > Math.abs(dy) ? (dx > 0 ? "r" : "l") : dy > 0 ? "d" : "u");
+        sx = e.touches[0].clientX;
+        sy = e.touches[0].clientY;
+      }
+    },
+    { passive: true },
+  );
+}
+
+document.addEventListener("keydown", (e) => {
+  if (!G || G.state === "off") return;
+  const typing = e.target.tagName === "INPUT";
+  if ((e.key === " " || e.key === "p") && !typing && $("#pz")) {
+    e.preventDefault();
+    togglePause();
+    return;
+  }
+  if (G.state === "hold") return;
+  const k = { ArrowUp: "u", ArrowDown: "d", ArrowLeft: "l", ArrowRight: "r", w: "u", s: "d", a: "l", d: "r" }[
+    e.key
+  ];
+  if (k && !typing) {
+    e.preventDefault();
+    setDir(k);
+  }
+});
+
+function stop() {
+  if (!G) return;
+  cancelAnimationFrame(G.raf);
+  G.ro?.disconnect();
+  G.state = "off";
+}
+
+function sizeCanvas() {
+  const cv = $("#cv");
+  if (!cv) return;
+  const r = window.devicePixelRatio || 1;
+  cv.width = cv.clientWidth * r;
+  cv.height = cv.clientHeight * r;
+}
+
+/** Place the answers of the current question far from the player and from each other. */
+function newRound() {
+  const q = G.qs[G.i];
+  G.player = G.player || mover(...START, speed());
+  const far = shuffle(
+    OPEN_CELLS.filter(
+      ([c, r]) =>
+        Math.abs(c - G.player.c) + Math.abs(r - G.player.r) > 5 &&
+        !ENEMY_STARTS.some(([ec, er]) => ec === c && er === r),
+    ),
+  );
+  const cells = [];
+  for (const cell of far) {
+    if (cells.length === q.opts.length) break;
+    if (cells.every((u) => Math.abs(u[0] - cell[0]) + Math.abs(u[1] - cell[1]) > 3)) cells.push(cell);
+  }
+  for (const cell of far) {
+    if (cells.length >= q.opts.length) break;
+    if (!cells.includes(cell)) cells.push(cell);
+  }
+  G.items = q.opts.map((o, i) => ({ o, i, c: cells[i][0], r: cells[i][1], gone: false }));
+  G.enemies = G.enemies || ENEMY_STARTS.map(([c, r]) => mover(c, r, speed() * 0.48));
+  G.msg = "";
+  G.msgOk = null;
+  drawQuestion();
+  if (q.listen) setTimeout(() => say(q.say), 300);
+}
+
+function drawQuestion() {
+  const q = G.qs[G.i];
+  $("#prog").textContent = `Question ${Math.min(G.i + 1, G.qs.length)} of ${G.qs.length}`;
+  $("#pts").textContent = G.score + " points";
+  $("#hearts").textContent = "♥".repeat(G.hearts) + "♡".repeat(3 - G.hearts);
+  const letters = !q.opts[0].pic;
+  $("#q").innerHTML =
+    `<div class="row" style="justify-content:space-between"><span class="kind">${esc(q.kind)}</span>${canSay() ? `<button class="speak" id="sp">${SPEAKER_ICON}Listen</button>` : ""}</div>
+    ${q.pic ? `<div class="row"><span class="pic">${q.pic}</span><span style="font-weight:700">${esc(q.sub)}</span></div>` : ""}
+    ${q.show ? `<div class="prompt">${esc(q.show)}</div>` : ""}
+    ${letters ? `<div class="legend">${G.items.map((it) => `<span class="chip${it.gone ? " gone" : ""}"><b style="background:${LETTER_COLORS[it.i]}">${LETTERS[it.i]}</b>${esc(it.o.txt)}</span>`).join("")}</div>` : ""}
+    <p class="msg ${G.msgOk === true ? "ok" : G.msgOk === false ? "bad" : ""}">${esc(G.msg)}</p>`;
+  if ($("#sp")) $("#sp").onclick = () => say(q.say);
+}
+
+/** Queue a direction; reversing takes effect immediately. */
+function setDir(k) {
+  if (!G || !G.player) return;
+  const m = G.player;
+  m.next = k;
+  if (k === OPPOSITE[m.dir] && (m.tc !== m.c || m.tr !== m.r)) {
+    [m.c, m.tc] = [m.tc, m.c];
+    [m.r, m.tr] = [m.tr, m.r];
+    m.t = 1 - m.t;
+    m.dir = k;
+  }
+}
+
+function step(m, dt, isPlayer) {
+  m.t += dt * m.sp;
+  while (m.t >= 1) {
+    if (m.tc !== m.c || m.tr !== m.r) {
+      m.c = m.tc;
+      m.r = m.tr;
+      if (isPlayer) arrive();
+    }
+    if (G.state !== "play") return;
+    let d = null;
+    if (isPlayer) {
+      if (m.next && isOpen(m.c + DIRS[m.next][0], m.r + DIRS[m.next][1])) m.dir = m.next;
+      if (m.dir && isOpen(m.c + DIRS[m.dir][0], m.r + DIRS[m.dir][1])) d = m.dir;
+    } else {
+      // Clouds wander, and sometimes move towards the player.
+      let choices = Object.keys(DIRS).filter(
+        (k) => isOpen(m.c + DIRS[k][0], m.r + DIRS[k][1]) && k !== OPPOSITE[m.dir],
+      );
+      if (!choices.length) choices = [OPPOSITE[m.dir]];
+      const p = G.player;
+      const dist = (k) => Math.abs(m.c + DIRS[k][0] - p.c) + Math.abs(m.r + DIRS[k][1] - p.r);
+      d =
+        Math.random() < 0.35
+          ? choices.sort((a, b) => dist(a) - dist(b))[0]
+          : choices[Math.floor(Math.random() * choices.length)];
+      m.dir = d;
+    }
+    if (!d) {
+      m.t = 1;
+      return;
+    }
+    m.tc = m.c + DIRS[d][0];
+    m.tr = m.r + DIRS[d][1];
+    m.t -= 1;
+  }
+}
+
+function arrive() {
+  const it = G.items.find((x) => !x.gone && x.c === G.player.c && x.r === G.player.r);
+  if (!it) return;
+  const q = G.qs[G.i];
+  it.gone = true;
+  G.eatT = 0.35;
+  if (it.o.ok) {
+    G.ok += q.miss ? 0 : 1;
+    G.score += q.miss ? 5 : 10;
+    G.fx.push({ c: it.c, r: it.r, txt: q.miss ? "+5" : "+10", col: "#1fa463", t: 0 });
+    sfx("ok");
+    confetti(40);
+    G.msg = (q.miss ? "Good! " : "Great! ") + q.ans + (q.tip ? " · " + q.tip : "");
+    G.msgOk = true;
+    say(q.say);
+    G.state = "pause";
+    drawQuestion();
+    setTimeout(() => {
+      if (!G || G.state !== "pause") return;
+      G.i++;
+      if (G.i >= G.qs.length) return endGame(true);
+      G.state = "play";
+      newRound();
+    }, 1300);
+  } else {
+    q.miss = true;
+    G.fx.push({ c: it.c, r: it.r, txt: "✗", col: "#e0342b", t: 0 });
+    sfx("bad");
+    shake($("#board"));
+    G.msg = `Not that one! That's ${it.o.txt}. Find the right one.`;
+    G.msgOk = false;
+    loseLife();
+  }
+}
+
+function loseLife(byCloud = false) {
+  if (byCloud) {
+    sfx("hurt");
+    shake($("#board"));
+  }
+  G.hearts--;
+  G.inv = 1.6;
+  drawQuestion();
+  if (G.hearts <= 0) {
+    G.state = "pause";
+    setTimeout(() => endGame(false), 700);
+  }
+}
+
+function togglePause() {
+  if (!G) return;
+  if (G.state === "play" || G.state === "count") {
+    G.prev = G.state;
+    G.state = "hold";
+    $("#pz").textContent = "▶";
+    $("#pz").setAttribute("aria-label", "Resume");
+  } else if (G.state === "hold") {
+    G.state = G.prev || "play";
+    G.last = 0;
+    $("#pz").textContent = "❚❚";
+    $("#pz").setAttribute("aria-label", "Pause");
+  }
+}
+
+function loop(ts) {
+  if (!G || G.state === "off") return;
+  const dt = Math.min(0.05, (ts - (G.last || ts)) / 1000);
+  G.last = ts;
+  G.mouth += dt * 10;
+  if (G.state === "play") {
+    step(G.player, dt, true);
+    G.enemies.forEach((e) => step(e, dt, false));
+    G.inv = Math.max(0, G.inv - dt);
+    if (G.inv <= 0) {
+      const [px, py] = position(G.player);
+      for (const e of G.enemies) {
+        const [ex, ey] = position(e);
+        if (Math.hypot(px - ex, py - ey) < 0.6) {
+          G.msg = "A rain cloud! You lost a life.";
+          G.msgOk = false;
+          Object.assign(G.player, mover(...START, speed()));
+          loseLife(true);
+          break;
+        }
+      }
+    }
+  }
+  if (G.state === "count") {
+    G.cd -= dt;
+    if (G.cd <= 0) {
+      G.state = "play";
+      sfx("ok");
+    }
+  }
+  G.fx.forEach((f) => (f.t += dt));
+  G.fx = G.fx.filter((f) => f.t < 1);
+  G.eatT = Math.max(0, G.eatT - dt);
+  const cv = $("#cv");
+  if (cv) drawMaze(cv, G);
+  G.raf = requestAnimationFrame(loop);
+}
+
+function endGame(won) {
+  stop();
+  const { world, ok, score, qs } = G;
+  const pct = won ? (100 * ok) / qs.length : Math.min(30, (100 * ok) / qs.length);
+  finish(world, {
+    game: "maze",
+    pct,
+    score,
+    ok,
+    total: qs.length,
+    title: won ? "Maze complete!" : "The rain got you!",
+    again: () => startMaze(world),
+  });
+}

@@ -1,0 +1,301 @@
+{
+  "id": "b2",
+  "order": 4,
+  "cefr": "B2",
+  "label": "Level 4 · B2",
+  "short": "B2 · Level 4",
+  "course": "Bachillerato",
+  "cambridge": "Cambridge B2 First for Schools",
+  "books": "Key to Bachillerato (Oxford), Trends (Burlington), Gold B2 First (Pearson)",
+  "canDo": "You understand the main ideas of complex texts, talk fluently with native speakers and explain your point of view.",
+  "worlds": [
+    {
+      "id": "b2health",
+      "title": "Health & lifestyle",
+      "description": "Second conditional, should, phrasal verbs",
+      "icon": "🩺",
+      "color": "#e76f51",
+      "wordsOnly": true,
+      "words": [
+        {
+          "word": "balanced diet",
+          "clue": "Eating the right amount of different kinds of food."
+        },
+        {
+          "word": "workout",
+          "clue": "A session of physical exercise."
+        },
+        {
+          "word": "injury",
+          "clue": "Damage to your body, for example in sport."
+        },
+        {
+          "word": "recover",
+          "clue": "Get better after you are ill or hurt."
+        },
+        {
+          "word": "symptoms",
+          "clue": "Signs that you are ill, like a cough or a fever."
+        },
+        {
+          "word": "prescription",
+          "clue": "A note from a doctor to get medicine."
+        },
+        {
+          "word": "stressed out",
+          "clue": "Very worried and tense."
+        },
+        {
+          "word": "sedentary",
+          "clue": "Sitting down a lot and not moving much."
+        },
+        {
+          "word": "well-being",
+          "clue": "Feeling healthy and happy."
+        },
+        {
+          "word": "cut down on",
+          "clue": "Eat, drink or do less of something."
+        },
+        {
+          "word": "give up",
+          "clue": "Stop doing something completely."
+        },
+        {
+          "word": "get over",
+          "clue": "Recover from an illness or a bad experience."
+        }
+      ],
+      "grammar": [
+        {
+          "sentence": "If I ___ more time, I would exercise every day.",
+          "answer": "had",
+          "distractors": ["have", "would have"],
+          "tip": "Second conditional: if + past, would + verb."
+        },
+        {
+          "sentence": "You ___ see a doctor about that cough.",
+          "answer": "should",
+          "distractors": ["must to", "ought"],
+          "tip": "Advice: should + verb."
+        },
+        {
+          "sentence": "I'm trying to cut ___ on sugar.",
+          "answer": "down",
+          "distractors": ["off", "up"],
+          "tip": "Cut down on = have less of."
+        },
+        {
+          "sentence": "It took me a week to get ___ the flu.",
+          "answer": "over",
+          "distractors": ["through", "off"],
+          "tip": "Get over = recover from."
+        },
+        {
+          "sentence": "She gave ___ fast food last year.",
+          "answer": "up",
+          "distractors": ["in", "out"],
+          "tip": "Give up = stop completely."
+        }
+      ],
+      "sentences": [
+        "If I had more time, I would go to the gym.",
+        "You should cut down on sugar.",
+        "He has finally got over his cold.",
+        "She gave up fizzy drinks last year."
+      ]
+    },
+    {
+      "id": "b2media",
+      "title": "Media & news",
+      "description": "The passive, reported speech, media words",
+      "icon": "📰",
+      "color": "#6d597a",
+      "wordsOnly": true,
+      "words": [
+        {
+          "word": "headline",
+          "clue": "The title of a news story."
+        },
+        {
+          "word": "journalist",
+          "clue": "A person who writes news."
+        },
+        {
+          "word": "fake news",
+          "clue": "False stories that look like real news."
+        },
+        {
+          "word": "reliable",
+          "clue": "You can trust it."
+        },
+        {
+          "word": "biased",
+          "clue": "Showing only one side of a story."
+        },
+        {
+          "word": "source",
+          "clue": "Where information comes from."
+        },
+        {
+          "word": "broadcast",
+          "clue": "Send a programme on TV or radio."
+        },
+        {
+          "word": "go viral",
+          "clue": "Spread very quickly on the internet."
+        },
+        {
+          "word": "influencer",
+          "clue": "A person who affects what many followers buy or think."
+        },
+        {
+          "word": "privacy",
+          "clue": "Keeping your personal life secret."
+        },
+        {
+          "word": "advert",
+          "clue": "A short film or picture that tries to sell something."
+        },
+        {
+          "word": "viewers",
+          "clue": "People who watch a programme."
+        }
+      ],
+      "grammar": [
+        {
+          "sentence": "The final ___ watched by millions of people.",
+          "answer": "was",
+          "distractors": ["were", "has"],
+          "tip": "Passive: was + past participle."
+        },
+        {
+          "sentence": "She said she ___ tired.",
+          "answer": "was",
+          "distractors": ["is", "will be"],
+          "tip": "Reported speech: is → was."
+        },
+        {
+          "sentence": "The article was written ___ a famous journalist.",
+          "answer": "by",
+          "distractors": ["from", "of"],
+          "tip": "Passive + by + who did it."
+        },
+        {
+          "sentence": "Always check if a source is ___.",
+          "answer": "reliable",
+          "distractors": ["rely", "reliably"],
+          "tip": "Adjective after is."
+        },
+        {
+          "sentence": "The video went ___ overnight.",
+          "answer": "viral",
+          "distractors": ["virus", "famous"],
+          "tip": "Go viral = spread fast online."
+        }
+      ],
+      "sentences": [
+        "The video went viral overnight.",
+        "She said that the news was fake.",
+        "The match was broadcast live.",
+        "Always check your sources."
+      ]
+    },
+    {
+      "id": "b2work",
+      "title": "Work & the future",
+      "description": "Future continuous, future perfect, work vocabulary",
+      "icon": "💼",
+      "color": "#264653",
+      "wordsOnly": true,
+      "words": [
+        {
+          "word": "career",
+          "clue": "The jobs you do during your working life."
+        },
+        {
+          "word": "apply for",
+          "clue": "Ask officially for a job or a place."
+        },
+        {
+          "word": "CV",
+          "clue": "A document about your studies and work experience."
+        },
+        {
+          "word": "interview",
+          "clue": "A meeting where they ask you questions for a job."
+        },
+        {
+          "word": "skills",
+          "clue": "Things you are good at doing."
+        },
+        {
+          "word": "salary",
+          "clue": "The money you earn every month from your job."
+        },
+        {
+          "word": "deadline",
+          "clue": "The last day or time to finish something."
+        },
+        {
+          "word": "teamwork",
+          "clue": "Working well together with other people."
+        },
+        {
+          "word": "promotion",
+          "clue": "Getting a better job in the same company."
+        },
+        {
+          "word": "part-time",
+          "clue": "Working only some hours of the day or week."
+        },
+        {
+          "word": "freelance",
+          "clue": "Working for yourself for different clients."
+        },
+        {
+          "word": "retire",
+          "clue": "Stop working because you are old."
+        }
+      ],
+      "grammar": [
+        {
+          "sentence": "This time next year, I ___ studying at university.",
+          "answer": "will be",
+          "distractors": ["will", "am"],
+          "tip": "Future continuous: will be + -ing."
+        },
+        {
+          "sentence": "By 2030, we will ___ the project.",
+          "answer": "have finished",
+          "distractors": ["finish", "finished"],
+          "tip": "Future perfect: will have + participle."
+        },
+        {
+          "sentence": "I'm going to apply ___ a summer job.",
+          "answer": "for",
+          "distractors": ["to", "at"],
+          "tip": "Apply for a job."
+        },
+        {
+          "sentence": "She works ___-time at a café.",
+          "answer": "part",
+          "distractors": ["half", "semi"],
+          "tip": "Part-time = some hours only."
+        },
+        {
+          "sentence": "Don't miss the ___!",
+          "answer": "deadline",
+          "distractors": ["headline", "lifeline"],
+          "tip": "Deadline = last day to finish."
+        }
+      ],
+      "sentences": [
+        "I am going to apply for a summer job.",
+        "This time next year I will be at university.",
+        "Teamwork is an important skill.",
+        "Don't miss the deadline!"
+      ]
+    }
+  ]
+}

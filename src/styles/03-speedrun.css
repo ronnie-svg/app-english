@@ -1,0 +1,150 @@
+/* Speed run game. */
+.rtop {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 6px 0 10px;
+}
+.rtop .timer {
+  flex: 1;
+  height: 18px;
+}
+.clock {
+  font:
+    800 34px/1 "Baloo 2",
+    Nunito,
+    sans-serif;
+  min-width: 52px;
+  text-align: center;
+}
+.clock.low {
+  color: var(--bad);
+  animation: pulse 0.6s infinite;
+}
+.rstats {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-bottom: 10px;
+}
+.rs {
+  background: var(--card);
+  border-radius: 99px;
+  padding: 4px 12px;
+  font-weight: 800;
+}
+.rs.ok {
+  color: var(--ok);
+}
+.rs.bad {
+  color: var(--bad);
+}
+.combo {
+  border-radius: 99px;
+  padding: 4px 14px;
+  font-weight: 800;
+  background: var(--card);
+  transition: transform 0.15s;
+}
+.combo.hot {
+  background: #ffcf33;
+  color: #1b1a33;
+  transform: scale(1.08);
+}
+.combo.fire {
+  background: #ff5a36;
+  color: #fff;
+  transform: scale(1.15);
+}
+.rpanel {
+  position: relative;
+  background: var(--bg);
+  border: 4px solid var(--c);
+  border-radius: 24px;
+  padding: 16px;
+  text-align: center;
+  transition:
+    background 0.15s,
+    border-color 0.15s;
+  overflow: hidden;
+}
+.rpanel .pic {
+  font-size: clamp(70px, 16vw, 110px);
+  line-height: 1.1;
+}
+.rword {
+  font:
+    800 clamp(32px, 8vw, 48px)/1.1 "Baloo 2",
+    Nunito,
+    sans-serif;
+  margin: 6px 0;
+}
+.qbar {
+  height: 10px;
+  border-radius: 99px;
+  background: var(--line);
+  overflow: hidden;
+  margin-bottom: 8px;
+}
+.qbar b {
+  display: block;
+  height: 100%;
+  background: var(--c);
+  transition: background 0.2s;
+}
+.qbar b.low {
+  background: var(--bad);
+}
+.rpanel.good {
+  background: var(--okBg);
+  border-color: var(--ok);
+}
+.rpanel.wrong {
+  background: var(--badBg);
+  border-color: var(--bad);
+}
+.stamp {
+  position: absolute;
+  top: 10px;
+  right: 16px;
+  font:
+    800 72px/1 "Baloo 2",
+    sans-serif;
+  pointer-events: none;
+}
+.good .stamp {
+  color: var(--ok);
+  animation: starpop 0.3s;
+}
+.wrong .stamp {
+  color: var(--bad);
+  animation: starpop 0.3s;
+}
+.rfb {
+  font-weight: 800;
+  font-size: 18px;
+  min-height: 52px;
+  margin: 6px 0 0;
+}
+.rfb.ok {
+  color: var(--ok);
+}
+.rfb.bad {
+  color: var(--bad);
+}
+.tf button small {
+  opacity: 0.7;
+  font-size: 16px;
+  margin-left: 6px;
+}
+@keyframes pulse {
+  50% {
+    transform: scale(1.15);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .clock.low {
+    animation: none;
+  }
+}

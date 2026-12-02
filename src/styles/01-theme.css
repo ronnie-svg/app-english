@@ -1,0 +1,457 @@
+/* Visual design pass: illustrated header, world/game tiles, badges. */
+/* ---- design pass ---- */
+body {
+  background: var(--bg);
+}
+.band {
+  position: relative;
+  padding: 18px 0 0;
+  background: linear-gradient(180deg, #ffd84d 0%, #ffc21f 100%);
+  color: #1b1a33;
+}
+:root[data-theme="dark"] .band {
+  background: linear-gradient(180deg, #3b2d05, #2a2004);
+  color: #ffe08a;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .band {
+    background: linear-gradient(180deg, #3b2d05, #2a2004);
+    color: #ffe08a;
+  }
+}
+.hills {
+  display: block;
+  width: 100%;
+  height: clamp(54px, 8vw, 100px);
+  margin-top: -6px;
+}
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font:
+    800 22px "Baloo 2",
+    Nunito,
+    sans-serif;
+}
+.brand svg {
+  width: 26px;
+  height: 30px;
+}
+.brand b {
+  color: #d43d1a;
+}
+.back {
+  background: rgba(255, 255, 255, 0.55);
+  border-radius: 999px;
+  padding: 6px 16px;
+  font-weight: 800;
+  font-size: 15px;
+}
+.game .back {
+  background: var(--card);
+}
+.bandgrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 24px;
+  align-items: end;
+  padding: 18px 0 0;
+}
+.bandgrid h1 {
+  font-size: clamp(34px, 6vw, 52px);
+}
+.lead {
+  font-size: 18px;
+  margin: 8px 0 0;
+  max-width: 46ch;
+}
+.side .flame {
+  width: clamp(120px, 20vw, 190px);
+  height: auto;
+  margin-bottom: -8px;
+  filter: drop-shadow(0 8px 0 rgba(0, 0, 0, 0.08));
+}
+.worldem {
+  display: grid;
+  place-items: center;
+  width: clamp(96px, 16vw, 150px);
+  aspect-ratio: 1;
+  border-radius: 32px;
+  background: var(--c);
+  font-size: clamp(54px, 9vw, 84px);
+  box-shadow: 0 8px 0 rgba(0, 0, 0, 0.15);
+  margin-bottom: 10px;
+  transform: rotate(-4deg);
+}
+.avac {
+  display: inline-grid;
+  place-items: center;
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: #fff;
+  font-size: 44px;
+  box-shadow: 0 4px 0 rgba(0, 0, 0, 0.12);
+}
+.avac.sm {
+  width: 52px;
+  height: 52px;
+  font-size: 32px;
+  vertical-align: middle;
+}
+.avac.plus {
+  background: var(--tom);
+  color: #fff;
+  font:
+    800 44px "Baloo 2",
+    sans-serif;
+}
+.card {
+  border-radius: 26px;
+  padding: 20px;
+  box-shadow: 0 5px 0 var(--line);
+}
+.card.newp {
+  border-style: dashed;
+  place-content: center;
+  justify-items: center;
+  text-align: center;
+}
+.pill.fire {
+  background: #ffe1d6;
+  color: #b3361a;
+}
+:root[data-theme="dark"] .pill.fire {
+  background: #3a1d12;
+  color: #ffb199;
+}
+.pill.strong {
+  background: var(--c, var(--card));
+  color: #fff;
+}
+.streakN {
+  font-size: clamp(56px, 9vw, 80px);
+}
+.week {
+  gap: 6px;
+  background: rgba(255, 255, 255, 0.55);
+  border-radius: 18px;
+  padding: 10px 12px;
+  display: inline-flex;
+}
+:root[data-theme="dark"] .week {
+  background: rgba(0, 0, 0, 0.25);
+}
+.day i {
+  width: 30px;
+  height: 30px;
+  border-width: 3px;
+}
+.tiles3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 8px 0 6px;
+}
+.stat {
+  background: var(--card);
+  border-radius: 20px;
+  padding: 14px;
+  text-align: center;
+  box-shadow: 0 4px 0 var(--line);
+}
+.stat b {
+  display: block;
+  font:
+    800 clamp(26px, 5vw, 34px)/1 "Baloo 2",
+    sans-serif;
+  color: var(--tom);
+}
+.stat span {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--soft);
+}
+h2 {
+  margin-top: 30px !important;
+}
+.mis {
+  gap: 10px;
+}
+.mi {
+  position: relative;
+  border: 0;
+  background: var(--card);
+  box-shadow:
+    inset 6px 0 0 var(--c),
+    0 4px 0 var(--line);
+  padding: 12px 16px 12px 20px;
+  border-radius: 18px;
+  min-height: 64px;
+}
+.mi:hover {
+  transform: translateY(-1px);
+}
+.mi .mem2 {
+  font-size: 28px;
+}
+.mi .mt {
+  flex: 1;
+  line-height: 1.25;
+}
+.mi .mt small {
+  display: block;
+  color: var(--soft);
+  font-weight: 700;
+}
+.mi .arrow {
+  font-weight: 800;
+  color: var(--c);
+  white-space: nowrap;
+}
+.mi.done {
+  opacity: 0.7;
+  box-shadow:
+    inset 6px 0 0 var(--ok),
+    0 4px 0 var(--line);
+}
+.mi.done .arrow {
+  color: var(--ok);
+}
+.units {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 16px;
+}
+.unit {
+  background: var(--c);
+  color: #fff;
+  border: 0;
+  border-radius: 26px;
+  padding: 18px;
+  grid-template-columns: 72px minmax(0, 1fr);
+  box-shadow: 0 6px 0 rgba(0, 0, 0, 0.18);
+  position: relative;
+  overflow: hidden;
+  align-items: start;
+}
+.unit::after {
+  content: "";
+  position: absolute;
+  right: -40px;
+  top: -40px;
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.14);
+}
+.unit:hover {
+  transform: translateY(-2px);
+}
+.unit .em {
+  width: 72px;
+  height: 72px;
+  border-radius: 22px;
+  background: #fff;
+  display: grid;
+  place-items: center;
+  font-size: 42px;
+}
+.unit h3 {
+  font-size: 26px;
+}
+.unit small {
+  color: rgba(255, 255, 255, 0.92);
+}
+.unit small b {
+  color: #fff;
+}
+.unit .go {
+  display: none;
+}
+.unit .prog {
+  background: rgba(255, 255, 255, 0.3);
+}
+.unit .prog b {
+  background: #fff;
+}
+.games {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: 16px;
+}
+.gcard {
+  border: 0;
+  background: var(--card);
+  border-radius: 24px;
+  padding: 18px;
+  box-shadow: 0 6px 0 var(--line);
+  position: relative;
+  overflow: hidden;
+}
+.gcard::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 76px;
+  background: var(--c);
+}
+.gcard > * {
+  position: relative;
+}
+.gcard .em {
+  width: 64px;
+  height: 64px;
+  border-radius: 20px;
+  background: #fff;
+  display: grid;
+  place-items: center;
+  font-size: 36px;
+  box-shadow: 0 4px 0 rgba(0, 0, 0, 0.12);
+}
+.gcard .stars {
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 99px;
+  padding: 2px 10px;
+  align-self: start;
+}
+.gcard .lvl {
+  color: var(--c);
+  margin-top: 6px;
+}
+.gcard h3 {
+  font-size: 24px;
+}
+.gcard:hover {
+  transform: translateY(-2px);
+}
+.tag {
+  background: var(--ink);
+  color: var(--bg);
+}
+.badges {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 12px;
+}
+.bd {
+  flex-direction: column;
+  text-align: center;
+  padding: 14px 10px;
+  border-radius: 20px;
+  gap: 4px;
+  box-shadow: 0 4px 0 var(--line);
+}
+.bd .medal {
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 30px;
+  background: #ffcf33;
+  box-shadow: inset 0 -4px 0 rgba(0, 0, 0, 0.15);
+}
+.bd b {
+  font-size: 15px;
+}
+.bd small {
+  color: var(--soft);
+  font-weight: 600;
+  font-size: 13px;
+  line-height: 1.3;
+}
+.bd.off {
+  opacity: 1;
+  filter: none;
+}
+.bd.off .medal {
+  background: var(--line);
+  filter: grayscale(1);
+  opacity: 0.6;
+}
+.bd.off b {
+  color: var(--soft);
+}
+details {
+  background: var(--card);
+  border-radius: 18px;
+  padding: 4px 16px;
+}
+details[open] {
+  padding-bottom: 16px;
+}
+.game {
+  padding-top: 14px;
+}
+.hud {
+  background: var(--card);
+  border-radius: 18px;
+  padding: 8px 10px;
+}
+.q {
+  border: 3px solid var(--c);
+  background: var(--bg);
+}
+.panel {
+  border: 3px solid var(--c);
+  background: var(--bg);
+}
+.board {
+  border: 4px solid var(--c);
+  box-shadow: 0 6px 0 rgba(0, 0, 0, 0.12);
+}
+.mc {
+  background: var(--c, var(--ink));
+  color: #fff;
+  box-shadow: 0 4px 0 rgba(0, 0, 0, 0.18);
+}
+.timer b {
+  background: var(--c, var(--tom));
+}
+.result h1 {
+  margin-top: 8px;
+}
+@media (max-width: 600px) {
+  .bandgrid {
+    grid-template-columns: 1fr;
+  }
+  .side {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: -70px;
+    pointer-events: none;
+  }
+  .side .flame {
+    width: 96px;
+  }
+  .worldem {
+    width: 84px;
+    font-size: 46px;
+    border-radius: 24px;
+  }
+  .tiles3 {
+    gap: 8px;
+  }
+  .stat {
+    padding: 10px 6px;
+  }
+  .unit {
+    grid-template-columns: 56px minmax(0, 1fr);
+  }
+  .unit .em {
+    width: 56px;
+    height: 56px;
+    font-size: 32px;
+  }
+  .week {
+    gap: 4px;
+    padding: 8px;
+  }
+  .day {
+    width: 30px;
+  }
+  .day i {
+    width: 26px;
+    height: 26px;
+  }
+}

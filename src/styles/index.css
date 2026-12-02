@@ -1,0 +1,8 @@
+/* Load order matters: later files refine earlier ones. See docs/ARCHITECTURE.md (tech debt: merge into per-component files). */
+@import "./00-base.css";
+@import "./01-theme.css";
+@import "./02-feedback.css";
+@import "./03-speedrun.css";
+@import "./04-worlds.css";
+@import "./05-sentences.css";
+@import "./06-levels.css";

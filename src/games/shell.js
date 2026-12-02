@@ -1,0 +1,23 @@
+// Common frame for the text games: top bar with Exit, title, info and help.
+
+import { $, esc } from "../core/utils.js";
+import { howTo } from "../ui/howTo.js";
+import { renderWorld } from "../ui/screens/world.js";
+
+/**
+ * @param {object} world
+ * @param {{id:string,title:string}} game
+ * @param {string} body HTML for the game area
+ * @param {{onQuit?:Function}} [opts]
+ */
+export function gameShell(world, game, body, opts = {}) {
+  $("#app").innerHTML = `<div class="wrap game" style="--c:${world.color}">
+    <div class="hud"><button class="back" id="quit">← Exit</button>
+      <span class="pill strong">${world.icon} ${esc(game.title)}</span><span class="pill" id="info"></span>
+      <button class="iconb" id="hp" aria-label="How to play">?</button></div>${body}</div>`;
+  $("#quit").onclick = () => {
+    opts.onQuit?.();
+    renderWorld(world);
+  };
+  $("#hp").onclick = () => howTo(game.id, () => {}, true);
+}

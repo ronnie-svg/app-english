@@ -1,0 +1,307 @@
+{
+  "id": "e1",
+  "order": 2,
+  "cefr": "A2",
+  "label": "Level 2 · A2",
+  "short": "A2 · Level 2",
+  "course": "1º–2º ESO",
+  "cambridge": "Cambridge A2 Flyers / A2 Key",
+  "books": "Active Minds 1–2, Learning English Together 1–2, Smart Time 1 (Burlington)",
+  "canDo": "You talk about your routine, free time and feelings, and understand short texts about everyday life.",
+  "worlds": [
+    {
+      "id": "e1school",
+      "title": "School days",
+      "description": "School subjects, present simple, always / never",
+      "icon": "🎒",
+      "color": "#2a9d8f",
+      "wordsOnly": false,
+      "words": [
+        {
+          "word": "Maths",
+          "clue": "You study numbers and do sums.",
+          "picture": "➗"
+        },
+        {
+          "word": "Science",
+          "clue": "You study plants, animals and experiments.",
+          "picture": "🔬"
+        },
+        {
+          "word": "History",
+          "clue": "You study the past.",
+          "picture": "🏺"
+        },
+        {
+          "word": "Geography",
+          "clue": "You study countries, rivers and mountains.",
+          "picture": "🌍"
+        },
+        {
+          "word": "PE",
+          "clue": "You do sport at school.",
+          "picture": "⚽"
+        },
+        {
+          "word": "Art",
+          "clue": "You draw and paint.",
+          "picture": "🎨"
+        },
+        {
+          "word": "Music",
+          "clue": "You sing and play instruments.",
+          "picture": "🎵"
+        },
+        {
+          "word": "ICT",
+          "clue": "You learn to use computers.",
+          "picture": "💻"
+        },
+        {
+          "word": "timetable",
+          "clue": "It shows your lessons for every day of the week.",
+          "picture": "📅"
+        },
+        {
+          "word": "exam",
+          "clue": "A test to see what you know.",
+          "picture": "📝"
+        },
+        {
+          "word": "break",
+          "clue": "Free time between lessons.",
+          "picture": "🥪"
+        }
+      ],
+      "grammar": [
+        {
+          "sentence": "She ___ Maths on Mondays.",
+          "answer": "has",
+          "distractors": ["have", "haves"],
+          "tip": "He, she, it: have → has."
+        },
+        {
+          "sentence": "I am ___ late for school.",
+          "answer": "never",
+          "distractors": ["don't", "doesn't"],
+          "tip": "Always / never go after am, is, are."
+        },
+        {
+          "sentence": "They ___ like exams.",
+          "answer": "don't",
+          "distractors": ["doesn't", "aren't"],
+          "tip": "They: don't + verb."
+        },
+        {
+          "sentence": "___ your teacher speak Basque?",
+          "answer": "Does",
+          "distractors": ["Do", "Is"],
+          "tip": "Your teacher = he or she: Does…?"
+        },
+        {
+          "sentence": "He ___ goes to school by bus.",
+          "answer": "usually",
+          "distractors": ["is usually", "usual"],
+          "tip": "Usually goes before the main verb."
+        }
+      ],
+      "sentences": [
+        "I never have Maths on Fridays.",
+        "Does she like History?",
+        "We are always on time.",
+        "My Science teacher is very funny."
+      ]
+    },
+    {
+      "id": "e1free",
+      "title": "Free time",
+      "description": "Free time, present simple vs present continuous",
+      "icon": "🎮",
+      "color": "#f08c00",
+      "wordsOnly": false,
+      "words": [
+        {
+          "word": "play video games",
+          "clue": "You use a console or a computer to play.",
+          "picture": "🎮"
+        },
+        {
+          "word": "watch TV",
+          "clue": "You sit on the sofa and look at programmes.",
+          "picture": "📺"
+        },
+        {
+          "word": "ride a bike",
+          "clue": "You use pedals and two wheels.",
+          "picture": "🚲"
+        },
+        {
+          "word": "play the guitar",
+          "clue": "An instrument with six strings.",
+          "picture": "🎸"
+        },
+        {
+          "word": "listen to music",
+          "clue": "You use headphones or speakers for this.",
+          "picture": "🎧"
+        },
+        {
+          "word": "go swimming",
+          "clue": "You move in the water at the pool.",
+          "picture": "🏊"
+        },
+        {
+          "word": "go shopping",
+          "clue": "You go to shops to buy things.",
+          "picture": "🛍️"
+        },
+        {
+          "word": "read comics",
+          "clue": "Stories with pictures and speech bubbles.",
+          "picture": "📚"
+        },
+        {
+          "word": "take photos",
+          "clue": "You use a camera or a phone for this.",
+          "picture": "📷"
+        },
+        {
+          "word": "go skateboarding",
+          "clue": "You ride a board with four small wheels.",
+          "picture": "🛹"
+        }
+      ],
+      "grammar": [
+        {
+          "sentence": "Right now, I ___ to music.",
+          "answer": "am listening",
+          "distractors": ["listen", "listens"],
+          "tip": "Right now: present continuous (am + -ing)."
+        },
+        {
+          "sentence": "She usually ___ her bike at weekends.",
+          "answer": "rides",
+          "distractors": ["is riding", "ride"],
+          "tip": "Usually: present simple."
+        },
+        {
+          "sentence": "Look! They ___ football.",
+          "answer": "are playing",
+          "distractors": ["play", "plays"],
+          "tip": "Look! It is happening now: are + -ing."
+        },
+        {
+          "sentence": "He ___ video games every day.",
+          "answer": "plays",
+          "distractors": ["is playing", "play"],
+          "tip": "Every day: present simple."
+        },
+        {
+          "sentence": "___ you watching TV at the moment?",
+          "answer": "Are",
+          "distractors": ["Do", "Is"],
+          "tip": "At the moment: Are you …ing?"
+        }
+      ],
+      "sentences": [
+        "I am reading a comic now.",
+        "She hangs out with her friends on Saturdays.",
+        "Are they playing video games?",
+        "He usually rides his bike at weekends."
+      ]
+    },
+    {
+      "id": "e1feel",
+      "title": "Feelings",
+      "description": "Feelings, to be, have got",
+      "icon": "😄",
+      "color": "#e8467c",
+      "wordsOnly": false,
+      "words": [
+        {
+          "word": "happy",
+          "clue": "You feel like this on your birthday.",
+          "picture": "😄"
+        },
+        {
+          "word": "sad",
+          "clue": "You feel like this when you lose something you love.",
+          "picture": "😢"
+        },
+        {
+          "word": "angry",
+          "clue": "You feel like this when something is not fair.",
+          "picture": "😠"
+        },
+        {
+          "word": "scared",
+          "clue": "You feel like this in a horror film.",
+          "picture": "😨"
+        },
+        {
+          "word": "excited",
+          "clue": "You feel like this before a big trip.",
+          "picture": "🤩"
+        },
+        {
+          "word": "tired",
+          "clue": "You feel like this after a long day.",
+          "picture": "😴"
+        },
+        {
+          "word": "bored",
+          "clue": "You feel like this when there is nothing to do.",
+          "picture": "🥱"
+        },
+        {
+          "word": "surprised",
+          "clue": "You feel like this when something unexpected happens.",
+          "picture": "😮"
+        },
+        {
+          "word": "worried",
+          "clue": "You feel like this before a difficult exam.",
+          "picture": "😟"
+        }
+      ],
+      "grammar": [
+        {
+          "sentence": "My friends ___ very excited today.",
+          "answer": "are",
+          "distractors": ["is", "am"],
+          "tip": "They: are."
+        },
+        {
+          "sentence": "I ___ got a new phone.",
+          "answer": "have",
+          "distractors": ["has", "am"],
+          "tip": "I: have got."
+        },
+        {
+          "sentence": "She ___ got any brothers.",
+          "answer": "hasn't",
+          "distractors": ["haven't", "isn't"],
+          "tip": "She: hasn't got."
+        },
+        {
+          "sentence": "___ you tired after PE?",
+          "answer": "Are",
+          "distractors": ["Do", "Have"],
+          "tip": "With feelings we use to be: Are you…?"
+        },
+        {
+          "sentence": "He's ___ because he lost the match.",
+          "answer": "sad",
+          "distractors": ["happy", "excited"],
+          "tip": "Losing a match makes you sad."
+        }
+      ],
+      "sentences": [
+        "My friends are very excited today.",
+        "I have got a new phone.",
+        "She hasn't got any brothers.",
+        "Are you tired after PE?"
+      ]
+    }
+  ]
+}

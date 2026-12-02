@@ -1,0 +1,420 @@
+{
+  "id": "p5",
+  "order": 1,
+  "cefr": "A1",
+  "label": "Level 1 · A1",
+  "short": "A1 · Level 1",
+  "course": "5º–6º Primaria",
+  "cambridge": "Cambridge A1 Movers",
+  "books": "Open Up 5–6 (Oxford), Way to Go! 5–6 (Macmillan), Amazing Journey 5–6 (Richmond)",
+  "canDo": "You understand and use everyday words and very simple sentences about you, your family, school and home.",
+  "worlds": [
+    {
+      "id": "p5day",
+      "title": "My day",
+      "description": "Daily routines, telling the time, always / usually / never",
+      "icon": "⏰",
+      "color": "#3a86ff",
+      "wordsOnly": false,
+      "words": [
+        {
+          "word": "get up",
+          "clue": "You do this when you leave your bed in the morning.",
+          "picture": "⏰"
+        },
+        {
+          "word": "have breakfast",
+          "clue": "You eat this meal in the morning.",
+          "picture": "🥣"
+        },
+        {
+          "word": "brush my teeth",
+          "clue": "I clean my teeth with a toothbrush.",
+          "picture": "🪥"
+        },
+        {
+          "word": "have a shower",
+          "clue": "You wash your body with water from above.",
+          "picture": "🚿"
+        },
+        {
+          "word": "get dressed",
+          "clue": "You put on your clothes.",
+          "picture": "👕"
+        },
+        {
+          "word": "go to school",
+          "clue": "You go to the place where you have lessons.",
+          "picture": "🏫"
+        },
+        {
+          "word": "have lunch",
+          "clue": "You eat this meal in the middle of the day.",
+          "picture": "🍽️"
+        },
+        {
+          "word": "do my homework",
+          "clue": "I do these school exercises at home.",
+          "picture": "✏️"
+        },
+        {
+          "word": "go to bed",
+          "clue": "You do this at night when you are tired.",
+          "picture": "🛏️"
+        }
+      ],
+      "grammar": [
+        {
+          "sentence": "She ___ up at seven o'clock.",
+          "answer": "gets",
+          "distractors": ["get", "getting"],
+          "tip": "He, she, it: add -s to the verb."
+        },
+        {
+          "sentence": "___ you have breakfast at school?",
+          "answer": "Do",
+          "distractors": ["Does", "Are"],
+          "tip": "Questions with you start with Do."
+        },
+        {
+          "sentence": "My brother ___ his homework after school.",
+          "answer": "does",
+          "distractors": ["do", "dos"],
+          "tip": "He, she, it: do → does."
+        },
+        {
+          "sentence": "He ___ like broccoli.",
+          "answer": "doesn't",
+          "distractors": ["don't", "isn't"],
+          "tip": "He, she, it: doesn't + verb."
+        },
+        {
+          "sentence": "I ___ go to bed late. Never!",
+          "answer": "never",
+          "distractors": ["always", "usually"],
+          "tip": "Never = 0%. Always = 100%."
+        }
+      ],
+      "sentences": [
+        "I always get up at seven o'clock.",
+        "She usually has breakfast at home.",
+        "We never go to bed late.",
+        "Does he do his homework?"
+      ]
+    },
+    {
+      "id": "p5town",
+      "title": "My town",
+      "description": "Places in town, directions, there is / there are",
+      "icon": "🏙️",
+      "color": "#ff7a45",
+      "wordsOnly": false,
+      "words": [
+        {
+          "word": "library",
+          "clue": "You can borrow books here.",
+          "picture": "📖"
+        },
+        {
+          "word": "bakery",
+          "clue": "You buy bread and cakes here.",
+          "picture": "🥖"
+        },
+        {
+          "word": "hospital",
+          "clue": "Doctors and nurses help sick people here.",
+          "picture": "🏥"
+        },
+        {
+          "word": "post office",
+          "clue": "You send letters and parcels from here.",
+          "picture": "📮"
+        },
+        {
+          "word": "museum",
+          "clue": "You can see old and famous things here.",
+          "picture": "🏛️"
+        },
+        {
+          "word": "cinema",
+          "clue": "You watch films on a big screen here.",
+          "picture": "🎬"
+        },
+        {
+          "word": "supermarket",
+          "clue": "A big shop where you buy food.",
+          "picture": "🛒"
+        },
+        {
+          "word": "train station",
+          "clue": "You get on and off trains here.",
+          "picture": "🚉"
+        },
+        {
+          "word": "swimming pool",
+          "clue": "You swim here.",
+          "picture": "🏊"
+        },
+        {
+          "word": "park",
+          "clue": "A green place with trees and grass.",
+          "picture": "🌳"
+        },
+        {
+          "word": "turn left",
+          "clue": "Go in this direction: ⬅",
+          "picture": "⬅️"
+        },
+        {
+          "word": "turn right",
+          "clue": "Go in this direction: ➡",
+          "picture": "➡️"
+        }
+      ],
+      "grammar": [
+        {
+          "sentence": "There ___ a cinema in my town.",
+          "answer": "is",
+          "distractors": ["are", "am"],
+          "tip": "One thing: there is."
+        },
+        {
+          "sentence": "There ___ two parks near my house.",
+          "answer": "are",
+          "distractors": ["is", "be"],
+          "tip": "Two or more things: there are."
+        },
+        {
+          "sentence": "___ there a library in your town?",
+          "answer": "Is",
+          "distractors": ["Are", "Do"],
+          "tip": "Question about one thing: Is there…?"
+        },
+        {
+          "sentence": "There ___ any shops in the village.",
+          "answer": "aren't",
+          "distractors": ["isn't", "not"],
+          "tip": "Plural and negative: there aren't any."
+        },
+        {
+          "sentence": "The bakery is ___ the bank and the museum.",
+          "answer": "between",
+          "distractors": ["next", "opposite to"],
+          "tip": "In the middle of two things: between … and …"
+        }
+      ],
+      "sentences": [
+        "There is a big park in my town.",
+        "The library is next to the school.",
+        "Are there any shops near here?",
+        "Turn right at the cinema."
+      ]
+    },
+    {
+      "id": "p5food",
+      "title": "Food",
+      "description": "Food, some / any, how many / how much",
+      "icon": "🍎",
+      "color": "#2bb673",
+      "wordsOnly": false,
+      "words": [
+        {
+          "word": "apple",
+          "clue": "A round red or green fruit.",
+          "picture": "🍎"
+        },
+        {
+          "word": "banana",
+          "clue": "A long yellow fruit. Monkeys love it!",
+          "picture": "🍌"
+        },
+        {
+          "word": "bread",
+          "clue": "You make sandwiches with it.",
+          "picture": "🍞"
+        },
+        {
+          "word": "cheese",
+          "clue": "It is yellow and made from milk. Mice love it!",
+          "picture": "🧀"
+        },
+        {
+          "word": "egg",
+          "clue": "Chickens lay it.",
+          "picture": "🥚"
+        },
+        {
+          "word": "fish",
+          "clue": "It lives in water and swims.",
+          "picture": "🐟"
+        },
+        {
+          "word": "milk",
+          "clue": "A white drink from cows.",
+          "picture": "🥛"
+        },
+        {
+          "word": "biscuit",
+          "clue": "A small, sweet and crunchy snack.",
+          "picture": "🍪"
+        },
+        {
+          "word": "carrot",
+          "clue": "A long orange vegetable. Rabbits love it!",
+          "picture": "🥕"
+        },
+        {
+          "word": "pasta",
+          "clue": "Spaghetti and macaroni are types of it.",
+          "picture": "🍝"
+        },
+        {
+          "word": "water",
+          "clue": "A drink with no colour.",
+          "picture": "💧"
+        },
+        {
+          "word": "orange",
+          "clue": "A round fruit and a colour.",
+          "picture": "🍊"
+        }
+      ],
+      "grammar": [
+        {
+          "sentence": "There is ___ milk in the fridge.",
+          "answer": "some",
+          "distractors": ["any", "a"],
+          "tip": "Positive sentence: some."
+        },
+        {
+          "sentence": "Are there ___ eggs?",
+          "answer": "any",
+          "distractors": ["some", "a"],
+          "tip": "Question: any."
+        },
+        {
+          "sentence": "I'd like ___ apple, please.",
+          "answer": "an",
+          "distractors": ["a", "some"],
+          "tip": "Before a, e, i, o, u: an."
+        },
+        {
+          "sentence": "There isn't ___ bread.",
+          "answer": "any",
+          "distractors": ["some", "a"],
+          "tip": "Negative sentence: any."
+        },
+        {
+          "sentence": "How ___ bananas do you want?",
+          "answer": "many",
+          "distractors": ["much", "any"],
+          "tip": "Things you can count: many."
+        }
+      ],
+      "sentences": [
+        "There is some milk in the fridge.",
+        "Are there any eggs?",
+        "I'd like an apple, please.",
+        "How many bananas do you want?"
+      ]
+    },
+    {
+      "id": "p5xmas",
+      "title": "Christmas",
+      "description": "Christmas words, can, present continuous",
+      "icon": "🎄",
+      "color": "#d62839",
+      "wordsOnly": false,
+      "words": [
+        {
+          "word": "Christmas tree",
+          "clue": "A green tree with lights and decorations.",
+          "picture": "🎄"
+        },
+        {
+          "word": "present",
+          "clue": "You open it on your birthday or at Christmas.",
+          "picture": "🎁"
+        },
+        {
+          "word": "reindeer",
+          "clue": "An animal that pulls Santa's sleigh.",
+          "picture": "🦌"
+        },
+        {
+          "word": "snowman",
+          "clue": "A man made of snow, with a carrot nose.",
+          "picture": "⛄"
+        },
+        {
+          "word": "stocking",
+          "clue": "A big sock you hang up at Christmas.",
+          "picture": "🧦"
+        },
+        {
+          "word": "candle",
+          "clue": "It gives light and has a small flame.",
+          "picture": "🕯️"
+        },
+        {
+          "word": "star",
+          "clue": "It shines in the sky at night.",
+          "picture": "⭐"
+        },
+        {
+          "word": "bell",
+          "clue": "It goes ding-dong!",
+          "picture": "🔔"
+        },
+        {
+          "word": "snow",
+          "clue": "Cold, white and it falls from the sky in winter.",
+          "picture": "❄️"
+        },
+        {
+          "word": "sleigh",
+          "clue": "Santa travels in it.",
+          "picture": "🛷"
+        }
+      ],
+      "grammar": [
+        {
+          "sentence": "Santa ___ fly with his reindeer.",
+          "answer": "can",
+          "distractors": ["cans", "can to"],
+          "tip": "Can never changes: I can, he can."
+        },
+        {
+          "sentence": "We ___ decorating the tree now.",
+          "answer": "are",
+          "distractors": ["is", "am"],
+          "tip": "We are + verb-ing."
+        },
+        {
+          "sentence": "Look! It ___ snowing!",
+          "answer": "is",
+          "distractors": ["are", "do"],
+          "tip": "It is + verb-ing."
+        },
+        {
+          "sentence": "There ___ lots of presents under the tree.",
+          "answer": "are",
+          "distractors": ["is", "has"],
+          "tip": "Lots of presents: there are."
+        },
+        {
+          "sentence": "I ___ wrap presents. I'm really bad at it!",
+          "answer": "can't",
+          "distractors": ["can", "cans"],
+          "tip": "Bad at it = can't."
+        }
+      ],
+      "sentences": [
+        "We are decorating the Christmas tree.",
+        "There are presents under the tree.",
+        "Santa can fly with his reindeer.",
+        "Look, it is snowing!"
+      ]
+    }
+  ]
+}

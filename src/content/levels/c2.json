@@ -1,0 +1,205 @@
+{
+  "id": "c2",
+  "order": 6,
+  "cefr": "C2",
+  "label": "Level 6 · C2",
+  "short": "C2 · Level 6",
+  "course": "Proficiency (near-native)",
+  "cambridge": "Cambridge C2 Proficiency",
+  "books": "Objective Proficiency (Cambridge), Proficiency Masterclass (Oxford)",
+  "canDo": "You understand almost everything, and express yourself spontaneously and precisely, even with fine shades of meaning.",
+  "worlds": [
+    {
+      "id": "c2nuance",
+      "title": "Nuance & style",
+      "description": "Sophisticated words and formal inversion",
+      "icon": "🎩",
+      "color": "#9d0208",
+      "wordsOnly": true,
+      "words": [
+        {
+          "word": "ubiquitous",
+          "clue": "Found everywhere."
+        },
+        {
+          "word": "ephemeral",
+          "clue": "Lasting a very short time."
+        },
+        {
+          "word": "meticulous",
+          "clue": "Very careful with every detail."
+        },
+        {
+          "word": "serendipity",
+          "clue": "Finding something good by chance."
+        },
+        {
+          "word": "eloquent",
+          "clue": "Speaking or writing in a clear, powerful way."
+        },
+        {
+          "word": "pragmatic",
+          "clue": "Practical and realistic."
+        },
+        {
+          "word": "ambivalent",
+          "clue": "Having mixed feelings about something."
+        },
+        {
+          "word": "scrutinise",
+          "clue": "Examine something very carefully."
+        },
+        {
+          "word": "quintessential",
+          "clue": "The perfect example of something."
+        },
+        {
+          "word": "candid",
+          "clue": "Honest and direct."
+        },
+        {
+          "word": "nonchalant",
+          "clue": "Calm and relaxed, not seeming to care."
+        },
+        {
+          "word": "ostensibly",
+          "clue": "Apparently, but perhaps not really."
+        }
+      ],
+      "grammar": [
+        {
+          "sentence": "Smartphones are now ___: you see them everywhere.",
+          "answer": "ubiquitous",
+          "distractors": ["ephemeral", "candid"],
+          "tip": "Ubiquitous = everywhere."
+        },
+        {
+          "sentence": "Finding that little café was pure ___.",
+          "answer": "serendipity",
+          "distractors": ["scrutiny", "nonchalance"],
+          "tip": "A lucky accident."
+        },
+        {
+          "sentence": "She checks every detail; she is ___.",
+          "answer": "meticulous",
+          "distractors": ["nonchalant", "ambivalent"],
+          "tip": "Meticulous = very careful."
+        },
+        {
+          "sentence": "Little ___ he know what was waiting for him.",
+          "answer": "did",
+          "distractors": ["had", "was"],
+          "tip": "Inversion: Little did he know…"
+        },
+        {
+          "sentence": "___ I you, I would accept the offer.",
+          "answer": "Were",
+          "distractors": ["Was", "Had"],
+          "tip": "Formal conditional: Were I you…"
+        }
+      ],
+      "sentences": [
+        "Little did he know what was coming.",
+        "Were I you, I would accept the offer.",
+        "Her speech was eloquent and candid.",
+        "Fashion trends are often ephemeral."
+      ]
+    },
+    {
+      "id": "c2idioms",
+      "title": "Advanced idioms",
+      "description": "Idioms native speakers use every day",
+      "icon": "🎭",
+      "color": "#7b2cbf",
+      "wordsOnly": true,
+      "words": [
+        {
+          "word": "a blessing in disguise",
+          "clue": "Something bad that later turns out to be good."
+        },
+        {
+          "word": "beat around the bush",
+          "clue": "Avoid saying something directly."
+        },
+        {
+          "word": "the elephant in the room",
+          "clue": "A big problem everyone avoids talking about."
+        },
+        {
+          "word": "once in a blue moon",
+          "clue": "Very rarely."
+        },
+        {
+          "word": "bite the bullet",
+          "clue": "Do something difficult that you have been avoiding."
+        },
+        {
+          "word": "cut corners",
+          "clue": "Do something badly to save time or money."
+        },
+        {
+          "word": "on thin ice",
+          "clue": "In a risky situation."
+        },
+        {
+          "word": "pull someone's leg",
+          "clue": "Joke with someone, make them believe something untrue."
+        },
+        {
+          "word": "the last straw",
+          "clue": "The final problem that makes you lose patience."
+        },
+        {
+          "word": "get cold feet",
+          "clue": "Suddenly feel too nervous to do something."
+        },
+        {
+          "word": "spill the beans",
+          "clue": "Tell a secret."
+        },
+        {
+          "word": "a far cry from",
+          "clue": "Very different from."
+        }
+      ],
+      "grammar": [
+        {
+          "sentence": "Stop beating around the ___ and tell me!",
+          "answer": "bush",
+          "distractors": ["tree", "garden"],
+          "tip": "Beat around the bush = not say it directly."
+        },
+        {
+          "sentence": "We only see each other once in a blue ___.",
+          "answer": "moon",
+          "distractors": ["sky", "sun"],
+          "tip": "Once in a blue moon = very rarely."
+        },
+        {
+          "sentence": "Losing that job was a blessing in ___.",
+          "answer": "disguise",
+          "distractors": ["design", "despair"],
+          "tip": "Bad at first, good later."
+        },
+        {
+          "sentence": "Don't spill the ___! It's a surprise.",
+          "answer": "beans",
+          "distractors": ["milk", "peas"],
+          "tip": "Spill the beans = tell a secret."
+        },
+        {
+          "sentence": "He got cold ___ before the big speech.",
+          "answer": "feet",
+          "distractors": ["hands", "toes"],
+          "tip": "Get cold feet = become too nervous."
+        }
+      ],
+      "sentences": [
+        "Stop beating around the bush.",
+        "That was the last straw!",
+        "Don't spill the beans, it's a surprise.",
+        "I'm only pulling your leg."
+      ]
+    }
+  ]
+}

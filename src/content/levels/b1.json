@@ -1,0 +1,325 @@
+{
+  "id": "b1",
+  "order": 3,
+  "cefr": "B1",
+  "label": "Level 3 · B1",
+  "short": "B1 · Level 3",
+  "course": "3º–4º ESO",
+  "cambridge": "Cambridge B1 Preliminary for Schools",
+  "books": "Active Minds 3–4 (Burlington), Mosaic 3–4 (Oxford), Think 2–3 (Cambridge)",
+  "canDo": "You deal with travel, describe experiences and plans, and give simple reasons for your opinions.",
+  "worlds": [
+    {
+      "id": "b1travel",
+      "title": "Travel & holidays",
+      "description": "Past simple vs past continuous, present perfect with ever",
+      "icon": "🧳",
+      "color": "#0077b6",
+      "wordsOnly": false,
+      "words": [
+        {
+          "word": "passport",
+          "clue": "The document you need to travel to another country.",
+          "picture": "🛂"
+        },
+        {
+          "word": "suitcase",
+          "clue": "A big bag with a handle for your clothes when you travel.",
+          "picture": "🧳"
+        },
+        {
+          "word": "ticket",
+          "clue": "A piece of paper or app that lets you get on a train or a plane.",
+          "picture": "🎫"
+        },
+        {
+          "word": "map",
+          "clue": "A drawing that shows roads, cities and countries.",
+          "picture": "🗺️"
+        },
+        {
+          "word": "tent",
+          "clue": "You sleep in it when you go camping.",
+          "picture": "⛺"
+        },
+        {
+          "word": "hotel",
+          "clue": "A building where you pay to sleep on holiday.",
+          "picture": "🏨"
+        },
+        {
+          "word": "plane",
+          "clue": "It flies people from one airport to another.",
+          "picture": "✈️"
+        },
+        {
+          "word": "ferry",
+          "clue": "A boat that carries people and cars across the sea.",
+          "picture": "⛴️"
+        },
+        {
+          "word": "compass",
+          "clue": "It shows you where north is.",
+          "picture": "🧭"
+        },
+        {
+          "word": "beach",
+          "clue": "Sand next to the sea.",
+          "picture": "🏖️"
+        },
+        {
+          "word": "mountain",
+          "clue": "A very high hill, often with snow on top.",
+          "picture": "🏔️"
+        },
+        {
+          "word": "camera",
+          "clue": "You take photos with it.",
+          "picture": "📸"
+        }
+      ],
+      "grammar": [
+        {
+          "sentence": "I ___ my suitcase when the taxi arrived.",
+          "answer": "was packing",
+          "distractors": ["packed", "am packing"],
+          "tip": "Long action interrupted: was/were + -ing."
+        },
+        {
+          "sentence": "While we ___ in the sea, it started to rain.",
+          "answer": "were swimming",
+          "distractors": ["swam", "swim"],
+          "tip": "While + past continuous."
+        },
+        {
+          "sentence": "Have you ever ___ to London?",
+          "answer": "been",
+          "distractors": ["gone", "went"],
+          "tip": "Experience: have you ever been…?"
+        },
+        {
+          "sentence": "We ___ to Italy last summer.",
+          "answer": "went",
+          "distractors": ["have gone", "go"],
+          "tip": "Finished time (last summer): past simple."
+        },
+        {
+          "sentence": "Hurry up! The train ___ at six o'clock.",
+          "answer": "leaves",
+          "distractors": ["left", "leaving"],
+          "tip": "Timetables use the present simple."
+        }
+      ],
+      "sentences": [
+        "We were waiting at the airport when it started to snow.",
+        "Have you ever been to Scotland?",
+        "Don't forget your passport!",
+        "The train leaves at six."
+      ]
+    },
+    {
+      "id": "b1tech",
+      "title": "Technology",
+      "description": "Present perfect with just, already, for and since",
+      "icon": "💻",
+      "color": "#4361ee",
+      "wordsOnly": false,
+      "words": [
+        {
+          "word": "laptop",
+          "clue": "A computer you can carry.",
+          "picture": "💻"
+        },
+        {
+          "word": "smartphone",
+          "clue": "A phone that can use apps and the internet.",
+          "picture": "📱"
+        },
+        {
+          "word": "keyboard",
+          "clue": "You type letters on it.",
+          "picture": "⌨️"
+        },
+        {
+          "word": "mouse",
+          "clue": "You move it to click on the computer screen.",
+          "picture": "🖱️"
+        },
+        {
+          "word": "printer",
+          "clue": "It puts what is on your screen onto paper.",
+          "picture": "🖨️"
+        },
+        {
+          "word": "battery",
+          "clue": "It stores energy so your phone works.",
+          "picture": "🔋"
+        },
+        {
+          "word": "headphones",
+          "clue": "You wear them on your ears to listen to music.",
+          "picture": "🎧"
+        },
+        {
+          "word": "satellite",
+          "clue": "A machine that goes round the Earth in space.",
+          "picture": "🛰️"
+        },
+        {
+          "word": "robot",
+          "clue": "A machine that can do jobs by itself.",
+          "picture": "🤖"
+        },
+        {
+          "word": "password",
+          "clue": "Secret letters and numbers to open your account.",
+          "picture": "🔒"
+        },
+        {
+          "word": "email",
+          "clue": "A message you send on the internet.",
+          "picture": "📧"
+        },
+        {
+          "word": "signal",
+          "clue": "You need it to call or use the internet on your phone.",
+          "picture": "📶"
+        }
+      ],
+      "grammar": [
+        {
+          "sentence": "I have just ___ my homework.",
+          "answer": "finished",
+          "distractors": ["finish", "finishing"],
+          "tip": "Have + past participle."
+        },
+        {
+          "sentence": "She has had her phone ___ 2023.",
+          "answer": "since",
+          "distractors": ["for", "ago"],
+          "tip": "Since + a point in time."
+        },
+        {
+          "sentence": "We've used this laptop ___ three years.",
+          "answer": "for",
+          "distractors": ["since", "ago"],
+          "tip": "For + a period of time."
+        },
+        {
+          "sentence": "___ you ever lost your phone?",
+          "answer": "Have",
+          "distractors": ["Did", "Are"],
+          "tip": "Have you ever…? = experience."
+        },
+        {
+          "sentence": "My battery has ___ died! Can I borrow your charger?",
+          "answer": "just",
+          "distractors": ["yet", "ever"],
+          "tip": "Just = a very short time ago."
+        }
+      ],
+      "sentences": [
+        "I have just sent you an email.",
+        "Have you charged your phone yet?",
+        "She has had that laptop for years.",
+        "Never share your password online."
+      ]
+    },
+    {
+      "id": "b1planet",
+      "title": "Our planet",
+      "description": "Environment words, will / going to, first conditional",
+      "icon": "🌍",
+      "color": "#2d6a4f",
+      "wordsOnly": true,
+      "words": [
+        {
+          "word": "pollution",
+          "clue": "Dirty air, water or land caused by people."
+        },
+        {
+          "word": "recycle",
+          "clue": "Use paper, glass or plastic again to make new things."
+        },
+        {
+          "word": "litter",
+          "clue": "Rubbish that people drop in the street."
+        },
+        {
+          "word": "climate change",
+          "clue": "The way the Earth's weather is getting warmer."
+        },
+        {
+          "word": "renewable energy",
+          "clue": "Energy from the sun, wind or water that never runs out."
+        },
+        {
+          "word": "endangered",
+          "clue": "An animal or plant that might disappear forever."
+        },
+        {
+          "word": "deforestation",
+          "clue": "Cutting down lots of trees in a forest."
+        },
+        {
+          "word": "drought",
+          "clue": "A long time with no rain."
+        },
+        {
+          "word": "flood",
+          "clue": "When a lot of water covers the land."
+        },
+        {
+          "word": "waste",
+          "clue": "Things we throw away."
+        },
+        {
+          "word": "reduce",
+          "clue": "Use less of something."
+        },
+        {
+          "word": "protect",
+          "clue": "Keep something safe from harm."
+        }
+      ],
+      "grammar": [
+        {
+          "sentence": "If we ___ more, there will be less rubbish.",
+          "answer": "recycle",
+          "distractors": ["will recycle", "recycled"],
+          "tip": "First conditional: if + present, will + verb."
+        },
+        {
+          "sentence": "Look at those clouds! It's ___ rain.",
+          "answer": "going to",
+          "distractors": ["will", "is"],
+          "tip": "You can see it coming: going to."
+        },
+        {
+          "sentence": "If it doesn't rain soon, there ___ a drought.",
+          "answer": "will be",
+          "distractors": ["is", "would be"],
+          "tip": "First conditional result: will."
+        },
+        {
+          "sentence": "We should ___ the plastic we use.",
+          "answer": "reduce",
+          "distractors": ["reducing", "to reduce"],
+          "tip": "Should + verb."
+        },
+        {
+          "sentence": "Pandas are an ___ species.",
+          "answer": "endangered",
+          "distractors": ["dangerous", "danger"],
+          "tip": "Endangered = might disappear."
+        }
+      ],
+      "sentences": [
+        "If we recycle, we will help the planet.",
+        "It is going to rain this afternoon.",
+        "Many animals are endangered.",
+        "We should use less plastic."
+      ]
+    }
+  ]
+}

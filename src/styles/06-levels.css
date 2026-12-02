@@ -1,0 +1,26 @@
+/* CEFR level chips. */
+.cefr {
+  display: inline-grid;
+  place-items: center;
+  min-width: 36px;
+  padding: 2px 8px;
+  border-radius: 8px;
+  background: #fff;
+  color: #1b1a33;
+  font:
+    800 13px/1.4 Nunito,
+    sans-serif;
+  box-shadow: 0 2px 0 rgba(0, 0, 0, 0.15);
+}
+.cefr.big {
+  font-size: 16px;
+  padding: 4px 12px;
+  background: #1b1a33;
+  color: #ffcf33;
+}
+.lvlcard {
+  gap: 6px;
+}
+.lvlcard .note {
+  font-size: 13px;
+}

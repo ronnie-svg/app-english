@@ -1,0 +1,634 @@
+{
+  "id": "deep",
+  "title": "Deep words",
+  "icon": "🔍",
+  "description": "Less common words, phrasal verbs and idioms",
+  "worlds": [
+    {
+      "id": "dpbabies",
+      "title": "Animal families",
+      "description": "Babies, males and females: calf, foal, ewe, drake…",
+      "icon": "🐣",
+      "color": "#2bb673",
+      "cefr": "A2",
+      "wordsOnly": true,
+      "words": [
+        {
+          "word": "calf",
+          "clue": "A baby cow."
+        },
+        {
+          "word": "lamb",
+          "clue": "A baby sheep."
+        },
+        {
+          "word": "foal",
+          "clue": "A baby horse."
+        },
+        {
+          "word": "piglet",
+          "clue": "A baby pig."
+        },
+        {
+          "word": "kid",
+          "clue": "A baby goat (and a word for a child!)."
+        },
+        {
+          "word": "duckling",
+          "clue": "A baby duck."
+        },
+        {
+          "word": "gosling",
+          "clue": "A baby goose."
+        },
+        {
+          "word": "chick",
+          "clue": "A baby chicken."
+        },
+        {
+          "word": "puppy",
+          "clue": "A baby dog."
+        },
+        {
+          "word": "kitten",
+          "clue": "A baby cat."
+        },
+        {
+          "word": "ewe",
+          "clue": "A female sheep. It sounds like \"you\"."
+        },
+        {
+          "word": "ram",
+          "clue": "A male sheep."
+        },
+        {
+          "word": "sow",
+          "clue": "A female pig."
+        },
+        {
+          "word": "mare",
+          "clue": "A female horse."
+        },
+        {
+          "word": "stallion",
+          "clue": "A male horse."
+        },
+        {
+          "word": "drake",
+          "clue": "A male duck."
+        }
+      ],
+      "grammar": [
+        {
+          "sentence": "A baby goat is called a ___.",
+          "answer": "kid",
+          "distractors": ["lamb", "foal"],
+          "tip": "Goat → kid."
+        },
+        {
+          "sentence": "A baby horse is a ___.",
+          "answer": "foal",
+          "distractors": ["calf", "chick"],
+          "tip": "Horse → foal."
+        },
+        {
+          "sentence": "The female sheep is called a ___.",
+          "answer": "ewe",
+          "distractors": ["sow", "mare"],
+          "tip": "Sheep: ram (male), ewe (female), lamb (baby)."
+        },
+        {
+          "sentence": "A baby goose is a ___.",
+          "answer": "gosling",
+          "distractors": ["duckling", "piglet"],
+          "tip": "Goose → gosling."
+        },
+        {
+          "sentence": "The ___ had ten piglets!",
+          "answer": "sow",
+          "distractors": ["mare", "ewe"],
+          "tip": "Female pig = sow."
+        }
+      ],
+      "sentences": [
+        "The lamb is drinking milk.",
+        "A baby horse is called a foal.",
+        "The ducklings follow their mother.",
+        "The sow had a litter of piglets."
+      ]
+    },
+    {
+      "id": "dpbody",
+      "title": "Animal bodies",
+      "description": "Hooves, mane, snout, udder, fleece…",
+      "icon": "🐴",
+      "color": "#c2683a",
+      "cefr": "B1",
+      "wordsOnly": true,
+      "words": [
+        {
+          "word": "hoof",
+          "clue": "The hard foot of a horse, cow or goat (plural: hooves)."
+        },
+        {
+          "word": "mane",
+          "clue": "The long hair on a horse's neck."
+        },
+        {
+          "word": "snout",
+          "clue": "A pig's long nose."
+        },
+        {
+          "word": "udder",
+          "clue": "The bag under a cow where milk comes from."
+        },
+        {
+          "word": "beak",
+          "clue": "A bird's hard mouth."
+        },
+        {
+          "word": "feathers",
+          "clue": "They cover a bird's body."
+        },
+        {
+          "word": "whiskers",
+          "clue": "Long hairs near a cat's nose."
+        },
+        {
+          "word": "paw",
+          "clue": "The foot of a dog or a cat."
+        },
+        {
+          "word": "horns",
+          "clue": "Hard, pointy things on a goat's or bull's head."
+        },
+        {
+          "word": "antlers",
+          "clue": "Branch-like horns of a deer."
+        },
+        {
+          "word": "fleece",
+          "clue": "A sheep's thick, curly coat."
+        },
+        {
+          "word": "tusks",
+          "clue": "Long teeth sticking out of a wild boar's mouth."
+        },
+        {
+          "word": "webbed feet",
+          "clue": "Feet with skin between the toes, like a duck's."
+        },
+        {
+          "word": "claws",
+          "clue": "Sharp nails of cats and birds."
+        }
+      ],
+      "grammar": [
+        {
+          "sentence": "Clip-clop go the horse's ___.",
+          "answer": "hooves",
+          "distractors": ["paws", "claws"],
+          "tip": "Horses have hooves."
+        },
+        {
+          "sentence": "The pig digs in the mud with its ___.",
+          "answer": "snout",
+          "distractors": ["beak", "mane"],
+          "tip": "A pig's nose = snout."
+        },
+        {
+          "sentence": "We get wool from a sheep's ___.",
+          "answer": "fleece",
+          "distractors": ["feathers", "whiskers"],
+          "tip": "Fleece = sheep's coat."
+        },
+        {
+          "sentence": "Ducks have ___ feet for swimming.",
+          "answer": "webbed",
+          "distractors": ["hairy", "sharp"],
+          "tip": "Webbed feet help them swim."
+        },
+        {
+          "sentence": "The deer has big ___.",
+          "answer": "antlers",
+          "distractors": ["tusks", "udders"],
+          "tip": "Deer → antlers."
+        }
+      ],
+      "sentences": [
+        "Brush the pony's mane.",
+        "The cow's udder is full of milk.",
+        "Ducks have webbed feet.",
+        "The kitten has long whiskers."
+      ]
+    },
+    {
+      "id": "dpgroups",
+      "title": "Groups of animals",
+      "description": "Collective nouns: a herd, a flock, a litter, a swarm…",
+      "icon": "🐑",
+      "color": "#6a994e",
+      "cefr": "B1",
+      "wordsOnly": true,
+      "words": [
+        {
+          "word": "herd",
+          "clue": "A big group of cows, horses or goats."
+        },
+        {
+          "word": "flock",
+          "clue": "A group of sheep or birds."
+        },
+        {
+          "word": "litter",
+          "clue": "Baby animals born together, like puppies."
+        },
+        {
+          "word": "brood",
+          "clue": "Chicks with their mother."
+        },
+        {
+          "word": "clutch",
+          "clue": "Eggs laid together."
+        },
+        {
+          "word": "swarm",
+          "clue": "A big flying group of bees."
+        },
+        {
+          "word": "gaggle",
+          "clue": "A noisy group of geese."
+        },
+        {
+          "word": "pack",
+          "clue": "A group of dogs or wolves."
+        },
+        {
+          "word": "livestock",
+          "clue": "All the animals on a farm."
+        },
+        {
+          "word": "cattle",
+          "clue": "Cows and bulls (always plural)."
+        },
+        {
+          "word": "poultry",
+          "clue": "Chickens, ducks, geese and turkeys."
+        }
+      ],
+      "grammar": [
+        {
+          "sentence": "A ___ of cows is walking to the barn.",
+          "answer": "herd",
+          "distractors": ["flock", "swarm"],
+          "tip": "Cows → herd."
+        },
+        {
+          "sentence": "The shepherd watches the ___ of sheep.",
+          "answer": "flock",
+          "distractors": ["pack", "herd"],
+          "tip": "Sheep → flock."
+        },
+        {
+          "sentence": "A ___ of bees flew out of the hive.",
+          "answer": "swarm",
+          "distractors": ["litter", "gaggle"],
+          "tip": "Bees → swarm."
+        },
+        {
+          "sentence": "The dog had a ___ of six puppies.",
+          "answer": "litter",
+          "distractors": ["clutch", "flock"],
+          "tip": "Babies born together → litter."
+        },
+        {
+          "sentence": "The cattle ___ in the field.",
+          "answer": "are",
+          "distractors": ["is", "was"],
+          "tip": "Cattle is always plural: the cattle are."
+        }
+      ],
+      "sentences": [
+        "A herd of cows is crossing the road.",
+        "The shepherd watches the flock.",
+        "The cattle are in the field.",
+        "A swarm of bees flew out of the hive."
+      ]
+    },
+    {
+      "id": "dptools",
+      "title": "Machines & tools",
+      "description": "Tractors, spanners, ladders: the workshop and the farm",
+      "icon": "🧰",
+      "color": "#5c677d",
+      "cefr": "A2",
+      "wordsOnly": false,
+      "words": [
+        {
+          "word": "tractor",
+          "clue": "The farmer's big vehicle for pulling machines.",
+          "picture": "🚜"
+        },
+        {
+          "word": "saw",
+          "clue": "A tool with sharp teeth for cutting wood.",
+          "picture": "🪚"
+        },
+        {
+          "word": "spanner",
+          "clue": "A tool for turning nuts and bolts.",
+          "picture": "🔧"
+        },
+        {
+          "word": "screwdriver",
+          "clue": "A tool for turning screws.",
+          "picture": "🪛"
+        },
+        {
+          "word": "hammer",
+          "clue": "You bang nails into wood with it.",
+          "picture": "🔨"
+        },
+        {
+          "word": "ladder",
+          "clue": "You climb it to reach high places.",
+          "picture": "🪜"
+        },
+        {
+          "word": "toolbox",
+          "clue": "A box where you keep your tools.",
+          "picture": "🧰"
+        },
+        {
+          "word": "axe",
+          "clue": "You chop wood with it.",
+          "picture": "🪓"
+        },
+        {
+          "word": "nut and bolt",
+          "clue": "A metal screw and the ring that holds it.",
+          "picture": "🔩"
+        },
+        {
+          "word": "tyre",
+          "clue": "The rubber part of a wheel.",
+          "picture": "🛞"
+        },
+        {
+          "word": "pickaxe",
+          "clue": "A heavy tool for breaking hard ground.",
+          "picture": "⛏️"
+        },
+        {
+          "word": "chain",
+          "clue": "Metal rings joined together.",
+          "picture": "⛓️"
+        }
+      ],
+      "grammar": [
+        {
+          "sentence": "The tractor broke ___ in the middle of the field.",
+          "answer": "down",
+          "distractors": ["up", "out"],
+          "tip": "Break down = stop working."
+        },
+        {
+          "sentence": "The quad got ___ in the mud!",
+          "answer": "stuck",
+          "distractors": ["stopped", "stayed"],
+          "tip": "Get stuck = can't move."
+        },
+        {
+          "sentence": "Hitch ___ the trailer to the tractor.",
+          "answer": "up",
+          "distractors": ["off", "out"],
+          "tip": "Hitch up = join it to the tractor."
+        },
+        {
+          "sentence": "Tighten the bolt: righty tighty, lefty ___!",
+          "answer": "loosey",
+          "distractors": ["tighty", "easy"],
+          "tip": "Turn right to tighten, left to loosen."
+        },
+        {
+          "sentence": "We've run out ___ diesel!",
+          "answer": "of",
+          "distractors": ["from", "off"],
+          "tip": "Run out of = have none left."
+        }
+      ],
+      "sentences": [
+        "Pass me the big spanner.",
+        "The tractor broke down yesterday.",
+        "Hold the ladder for me, please.",
+        "Hitch up the trailer to the tractor."
+      ]
+    },
+    {
+      "id": "dpphrasal",
+      "title": "Phrasal verbs on the farm",
+      "description": "Let out, round up, chase after, look after…",
+      "icon": "🧲",
+      "color": "#b5179e",
+      "cefr": "B1",
+      "wordsOnly": true,
+      "words": [
+        {
+          "word": "let out",
+          "clue": "Open the door so animals can leave."
+        },
+        {
+          "word": "round up",
+          "clue": "Bring animals together into one group."
+        },
+        {
+          "word": "shut in",
+          "clue": "Close animals inside for the night."
+        },
+        {
+          "word": "get out",
+          "clue": "Escape from a place."
+        },
+        {
+          "word": "chase after",
+          "clue": "Run behind something to catch it."
+        },
+        {
+          "word": "pull up",
+          "clue": "Take a plant out of the ground."
+        },
+        {
+          "word": "dig up",
+          "clue": "Take something out of the ground by digging."
+        },
+        {
+          "word": "fill up",
+          "clue": "Make something completely full."
+        },
+        {
+          "word": "look after",
+          "clue": "Take care of."
+        },
+        {
+          "word": "grow up",
+          "clue": "Become an adult."
+        },
+        {
+          "word": "hop on",
+          "clue": "Get on something quickly."
+        },
+        {
+          "word": "wake up",
+          "clue": "Stop sleeping."
+        }
+      ],
+      "grammar": [
+        {
+          "sentence": "Let's let the chickens ___ in the morning.",
+          "answer": "out",
+          "distractors": ["in", "up"],
+          "tip": "Let out = open the door so they can leave."
+        },
+        {
+          "sentence": "The sheepdog rounds ___ the sheep.",
+          "answer": "up",
+          "distractors": ["out", "off"],
+          "tip": "Round up = bring together."
+        },
+        {
+          "sentence": "Who looks ___ the horses when you are away?",
+          "answer": "after",
+          "distractors": ["for", "at"],
+          "tip": "Look after = take care of."
+        },
+        {
+          "sentence": "The calf will grow ___ to be a big cow.",
+          "answer": "up",
+          "distractors": ["on", "out"],
+          "tip": "Grow up = become an adult."
+        },
+        {
+          "sentence": "Oh no! The pig has got ___ of the pigsty!",
+          "answer": "out",
+          "distractors": ["off", "away"],
+          "tip": "Get out = escape."
+        },
+        {
+          "sentence": "Fill ___ the bucket with water.",
+          "answer": "up",
+          "distractors": ["in", "on"],
+          "tip": "Fill up = make it completely full."
+        }
+      ],
+      "sentences": [
+        "Let the chickens out, please.",
+        "The dog rounds up the sheep.",
+        "Who looks after the animals?",
+        "The rooster wakes up the whole farm."
+      ]
+    },
+    {
+      "id": "dpidioms",
+      "title": "Animal idioms",
+      "description": "Expressions that don't mean what they say!",
+      "icon": "🐷",
+      "color": "#d62839",
+      "cefr": "B1",
+      "wordsOnly": true,
+      "words": [
+        {
+          "word": "eat like a horse",
+          "clue": "Eat a lot of food."
+        },
+        {
+          "word": "hold your horses",
+          "clue": "Wait, slow down."
+        },
+        {
+          "word": "as busy as a bee",
+          "clue": "Very, very busy."
+        },
+        {
+          "word": "when pigs fly",
+          "clue": "Something that will never happen."
+        },
+        {
+          "word": "hit the hay",
+          "clue": "Go to bed."
+        },
+        {
+          "word": "like a pigsty",
+          "clue": "Very, very messy."
+        },
+        {
+          "word": "till the cows come home",
+          "clue": "For a very long time."
+        },
+        {
+          "word": "the early bird catches the worm",
+          "clue": "If you start early, you get good things."
+        },
+        {
+          "word": "a bull in a china shop",
+          "clue": "A clumsy person who breaks things."
+        },
+        {
+          "word": "don't count your chickens",
+          "clue": "Don't celebrate before you are sure."
+        },
+        {
+          "word": "make hay while the sun shines",
+          "clue": "Use a good moment while it lasts."
+        },
+        {
+          "word": "the black sheep",
+          "clue": "The person who is different or in trouble in a family."
+        }
+      ],
+      "grammar": [
+        {
+          "sentence": "Wait a moment! Hold your ___!",
+          "answer": "horses",
+          "distractors": ["cows", "pigs"],
+          "tip": "Hold your horses = wait."
+        },
+        {
+          "sentence": "My brother will tidy his room when ___ fly!",
+          "answer": "pigs",
+          "distractors": ["cows", "horses"],
+          "tip": "When pigs fly = never."
+        },
+        {
+          "sentence": "I'm so tired. Time to hit the ___.",
+          "answer": "hay",
+          "distractors": ["bed", "field"],
+          "tip": "Hit the hay = go to bed."
+        },
+        {
+          "sentence": "Your bedroom is like a ___!",
+          "answer": "pigsty",
+          "distractors": ["barn", "stable"],
+          "tip": "Like a pigsty = very messy."
+        },
+        {
+          "sentence": "You ate three plates! You eat like a ___!",
+          "answer": "horse",
+          "distractors": ["bird", "bee"],
+          "tip": "Eat like a horse = eat a lot."
+        },
+        {
+          "sentence": "The early bird catches the ___.",
+          "answer": "worm",
+          "distractors": ["fish", "egg"],
+          "tip": "Start early, get good things."
+        }
+      ],
+      "sentences": [
+        "Hold your horses, I'm coming!",
+        "Your room is like a pigsty!",
+        "Time to hit the hay.",
+        "My dad eats like a horse."
+      ]
+    }
+  ]
+}
