@@ -22,3 +22,30 @@ describe("utils", () => {
     expect(addDays(1, new Date("2026-11-30T12:00"))).toBe("2026-12-01");
   });
 });
+
+import { questionSeconds } from "../src/games/speedrunTiming.js";
+
+describe("speed run timing", () => {
+  it("gives more time to read a long meaning", () => {
+    const short = questionSeconds({ word: "cat", clue: "", textMode: false, combo: 0 });
+    const long = questionSeconds({
+      word: "bite the bullet",
+      clue: "Do something difficult that you have been avoiding.",
+      textMode: true,
+      combo: 0,
+    });
+    expect(long).toBeGreaterThan(short + 3);
+  });
+
+  it("never drops below 70% of the reading time", () => {
+    const base = questionSeconds({ word: "hello", clue: "", textMode: false, combo: 0 });
+    expect(questionSeconds({ word: "hello", clue: "", textMode: false, combo: 50 })).toBeGreaterThanOrEqual(
+      base * 0.7 - 1e-9,
+    );
+  });
+
+  it("follows the speed setting", () => {
+    const args = { word: "hello", clue: "", textMode: false, combo: 0 };
+    expect(questionSeconds({ ...args, pace: "slow" })).toBeGreaterThan(questionSeconds(args));
+  });
+});

@@ -7,8 +7,10 @@ import { say } from "../services/speech.js";
 import { confetti } from "../services/fx.js";
 import { finish } from "../ui/screens/result.js";
 import { gameShell } from "./shell.js";
+import { createTracker } from "./tracker.js";
 
 export function playPairs(world) {
+  const tracker = createTracker(world);
   const textMode = world.wordsOnly;
   const words = pick(world.words, textMode ? 5 : 6);
   const cards = shuffle(
@@ -68,6 +70,7 @@ export function playPairs(world) {
                 total: words.length,
                 title: "All pairs found!",
                 line: `${moves} tries in ${Math.round((Date.now() - t0) / 1000)} seconds`,
+                ...tracker.result(),
                 again: () => playPairs(world),
               }),
             900,

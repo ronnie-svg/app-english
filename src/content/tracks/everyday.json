@@ -114,13 +114,47 @@
           "answer": "behind",
           "distractors": ["between", "above"],
           "tip": "Behind = at the back of."
+        },
+        {
+          "sentence": "Can you turn ___ the TV? It's too loud.",
+          "answer": "down",
+          "distractors": ["up", "on"],
+          "tip": "Turn down = make quieter."
+        },
+        {
+          "sentence": "Plug ___ the kettle, please.",
+          "answer": "in",
+          "distractors": ["on", "at"],
+          "tip": "Plug in = connect to electricity."
+        },
+        {
+          "sentence": "The towel is hanging ___ the bath.",
+          "answer": "over",
+          "distractors": ["under", "inside"],
+          "tip": "Over = above and covering."
+        },
+        {
+          "sentence": "There's ___ milk left. We need to buy some.",
+          "answer": "no",
+          "distractors": ["any", "some"],
+          "tip": "There's no… = there isn't any."
+        },
+        {
+          "sentence": "Could you lend me your ___? I need to reach the top shelf.",
+          "answer": "ladder",
+          "distractors": ["sponge", "plug"],
+          "tip": "Ladder = to reach high places."
         }
       ],
       "sentences": [
         "Can you fill the kettle, please?",
         "Turn off the tap!",
         "The keys are on the table.",
-        "Put the sponge next to the sink."
+        "Put the sponge next to the sink.",
+        "Can you turn down the TV?",
+        "Plug in the kettle, please.",
+        "The broom is behind the door.",
+        "There is no milk in the fridge."
       ]
     },
     {
@@ -217,13 +251,48 @@
           "answer": "up",
           "distractors": ["on", "off"],
           "tip": "Pick up = lift from the floor."
+        },
+        {
+          "sentence": "It's your turn to ___ the washing-up.",
+          "answer": "do",
+          "distractors": ["make", "have"],
+          "tip": "Do the washing-up."
+        },
+        {
+          "sentence": "Please ___ the bed before school.",
+          "answer": "make",
+          "distractors": ["do", "put"],
+          "tip": "Make the bed."
+        },
+        {
+          "sentence": "Throw ___ those old magazines.",
+          "answer": "away",
+          "distractors": ["up", "off"],
+          "tip": "Throw away = put in the bin."
+        },
+        {
+          "sentence": "Switch ___ the lights when you leave the room.",
+          "answer": "off",
+          "distractors": ["out", "down"],
+          "tip": "Switch off = stop a light working."
+        },
+        {
+          "sentence": "Could you set the ___ for dinner?",
+          "answer": "table",
+          "distractors": ["kitchen", "plate"],
+          "tip": "Set the table."
         }
       ],
       "sentences": [
         "Please set the table for dinner.",
         "Can you put your clothes away?",
         "It's your turn to do the washing-up.",
-        "We have run out of bread."
+        "We have run out of bread.",
+        "Please make your bed.",
+        "Switch off the lights when you leave.",
+        "Throw away the old magazines.",
+        "Hang up your coat, please.",
+        "Can you take out the rubbish?"
       ]
     },
     {
@@ -326,13 +395,47 @@
           "answer": "relieved",
           "distractors": ["furious", "grumpy"],
           "tip": "The problem is over: relieved."
+        },
+        {
+          "sentence": "Don't be ___! You did your best.",
+          "answer": "disappointed",
+          "distractors": ["disappointing", "disappoint"],
+          "tip": "-ed adjective for feelings."
+        },
+        {
+          "sentence": "I'm really ___ of you!",
+          "answer": "proud",
+          "distractors": ["pride", "proudly"],
+          "tip": "Proud of someone."
+        },
+        {
+          "sentence": "She was ___ when she forgot her lines in the play.",
+          "answer": "embarrassed",
+          "distractors": ["embarrassing", "embarrass"],
+          "tip": "-ed = how she felt."
+        },
+        {
+          "sentence": "Why are you so ___ today? Did you sleep badly?",
+          "answer": "grumpy",
+          "distractors": ["relieved", "proud"],
+          "tip": "Grumpy = in a bad mood."
+        },
+        {
+          "sentence": "Take a deep breath. There's no need to be ___.",
+          "answer": "nervous",
+          "distractors": ["over the moon", "relieved"],
+          "tip": "Nervous = worried before something."
         }
       ],
       "sentences": [
         "I was over the moon when I won.",
         "Calm down and take a deep breath.",
         "She felt proud of her drawing.",
-        "Don't be grumpy, cheer up!"
+        "Don't be grumpy, cheer up!",
+        "I am really proud of you.",
+        "Don't be disappointed, you did your best.",
+        "There's no need to be nervous.",
+        "He was furious about the broken window."
       ]
     },
     {
@@ -440,13 +543,47 @@
           "answer": "dogs",
           "distractors": ["mice", "cows"],
           "tip": "Raining cats and dogs = raining a lot."
+        },
+        {
+          "sentence": "It's ___ outside, take your umbrella.",
+          "answer": "raining",
+          "distractors": ["rain", "rainy"],
+          "tip": "It's + verb-ing: it's raining."
+        },
+        {
+          "sentence": "It ___ a lot in Vitoria in winter.",
+          "answer": "snows",
+          "distractors": ["snowing", "snowy"],
+          "tip": "General fact: present simple."
+        },
+        {
+          "sentence": "Put ___ your coat, it's cold!",
+          "answer": "on",
+          "distractors": ["off", "up"],
+          "tip": "Put on = start wearing."
+        },
+        {
+          "sentence": "Tomorrow it ___ be sunny and warm.",
+          "answer": "will",
+          "distractors": ["is", "does"],
+          "tip": "Weather forecast: will."
+        },
+        {
+          "sentence": "It's so ___ that I can't see the road.",
+          "answer": "foggy",
+          "distractors": ["sunny", "windy"],
+          "tip": "Fog makes it hard to see."
         }
       ],
       "sentences": [
         "What's the weather like today?",
         "It's raining cats and dogs!",
         "Put on your scarf and gloves.",
-        "Take off your wet boots."
+        "Take off your wet boots.",
+        "It's raining, take your umbrella.",
+        "Tomorrow it will be sunny.",
+        "Put on your coat, it's cold.",
+        "It is so foggy that I can't see."
       ]
     },
     {
@@ -537,13 +674,48 @@
           "answer": "you",
           "distractors": ["me", "us"],
           "tip": "Bless you! after a sneeze."
+        },
+        {
+          "sentence": "I don't mind. It's ___ to you.",
+          "answer": "up",
+          "distractors": ["down", "on"],
+          "tip": "It's up to you = you decide."
+        },
+        {
+          "sentence": "See you ___!",
+          "answer": "later",
+          "distractors": ["after", "late"],
+          "tip": "See you later = goodbye for now."
+        },
+        {
+          "sentence": "Come in! Make yourself at ___.",
+          "answer": "home",
+          "distractors": ["house", "room"],
+          "tip": "Make yourself at home = relax here."
+        },
+        {
+          "sentence": "Just a ___, I'm coming!",
+          "answer": "minute",
+          "distractors": ["hour", "while"],
+          "tip": "Just a minute = wait a little."
+        },
+        {
+          "sentence": "Never ___, it's not important.",
+          "answer": "mind",
+          "distractors": ["matter", "worry"],
+          "tip": "Never mind = don't worry about it."
         }
       ],
       "sentences": [
         "Hurry up, we are late!",
         "It's up to you.",
         "Make yourself at home.",
-        "See you later, alligator!"
+        "See you later, alligator!",
+        "Just a minute, I'm coming!",
+        "Never mind, it's not important.",
+        "Watch out, there's a car!",
+        "Fingers crossed for your exam!",
+        "No worries, it happens to everyone."
       ]
     }
   ]

@@ -27,8 +27,8 @@ describe("content", () => {
       expect(w.color).toMatch(/^#[0-9a-f]{6}$/i);
     });
 
-    it("has enough words for every game (maze needs 8)", () => {
-      expect(w.words.length).toBeGreaterThanOrEqual(8);
+    it("has at least 12 words", () => {
+      expect(w.words.length).toBeGreaterThanOrEqual(12);
       const unique = new Set(w.words.map((x) => x.word.toLowerCase()));
       expect(unique.size).toBe(w.words.length);
       w.words.forEach((x) => expect(x.clue, x.word).toBeTruthy());
@@ -58,7 +58,7 @@ describe("content", () => {
     });
 
     it("has valid grammar questions", () => {
-      expect(w.grammar.length).toBeGreaterThanOrEqual(3);
+      expect(w.grammar.length).toBeGreaterThanOrEqual(10);
       w.grammar.forEach((g) => {
         expect(g.sentence).toContain("___");
         expect(g.answer).toBeTruthy();
@@ -69,7 +69,7 @@ describe("content", () => {
     });
 
     it("has sentences for the Sentences game", () => {
-      expect(w.sentences.length).toBeGreaterThanOrEqual(3);
+      expect(w.sentences.length).toBeGreaterThanOrEqual(8);
     });
   });
 });

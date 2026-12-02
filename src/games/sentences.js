@@ -8,14 +8,15 @@ import { confetti, shake } from "../services/fx.js";
 import { SPEAKER_ICON } from "../ui/components.js";
 import { finish } from "../ui/screens/result.js";
 import { gameShell } from "./shell.js";
+import { createTracker } from "./tracker.js";
 import { mountDragOrder } from "./dragOrder.js";
 
 export function playSentences(world) {
-  const items = [];
-  shuffle(world.sentences || []).forEach((s, k) =>
-    items.push({ s, mode: "order" }, { s, mode: k % 2 ? "order" : "gap" }),
-  );
-  const list = items.slice(0, 6);
+  const tracker = createTracker(world);
+  // 6 different sentences per game: 4 to put in order and 2 with a missing word.
+  const list = shuffle(world.sentences || [])
+    .slice(0, 6)
+    .map((s, k) => ({ s, mode: k % 3 === 2 ? "gap" : "order" }));
   let i = 0;
   let ok = 0;
   let score = 0;
@@ -53,6 +54,7 @@ export function playSentences(world) {
               ok,
               total: list.length,
               title: "Sentences complete!",
+              ...tracker.result(),
               again: () => playSentences(world),
             });
         },

@@ -20,11 +20,24 @@ export const newProfile = ({ id, nick, ava, level }) => ({
   last: "",
   days: [],
   done: {},
+  words: {},
+  time: {},
+  shields: 0,
+  frozen: [],
 });
 
-/** Streak shown today: it only survives if the child played today or yesterday. */
+export const MAX_SHIELDS = 2;
+
+const dayBefore = (today, n) => addDays(-n, new Date(today + "T12:00"));
+
+/**
+ * Streak shown today: it survives if the child played today or yesterday,
+ * or missed just one day and has a streak shield to use.
+ */
 export const liveStreak = (p, today = ymd()) =>
-  p.last === today || p.last === addDays(-1, new Date(today + "T12:00")) ? p.streak : 0;
+  p.last === today || p.last === dayBefore(today, 1) || (p.last === dayBefore(today, 2) && p.shields > 0)
+    ? p.streak
+    : 0;
 
 /** Per world × game statistics (created on first access). */
 export function stat(p, worldId, gameId) {
@@ -119,10 +132,16 @@ export function badges(p) {
     { icon: "🔥", title: "On fire", description: "7-day streak", on: p.best >= 7 },
     { icon: "🎯", title: "Mission hero", description: "Finish all daily missions", on: !!p.misHero },
     {
+      icon: "🧠",
+      title: "Word wizard",
+      description: "Learn 10 words you once got wrong",
+      on: Object.values(p.words || {}).filter((e) => e.wrong > 0 && e.box >= 3).length >= 10,
+    },
+    {
       icon: "⚡",
       title: "Speedy",
-      description: "30 points in Speed run",
-      on: Object.values(p.rush || {}).some((x) => x >= 30),
+      description: "25 points in Speed run",
+      on: Object.values(p.rush || {}).some((x) => x >= 25),
     },
   ];
 }
@@ -163,8 +182,16 @@ export function rankOf(xp) {
 export function recordResult(p, world, r, today = ymd()) {
   const was = liveStreak(p, today);
   let streakUp = false;
+  let shieldUsed = false;
   if (p.last !== today) {
-    p.streak = p.last === addDays(-1, new Date(today + "T12:00")) ? p.streak + 1 : 1;
+    if (p.last === dayBefore(today, 1)) p.streak += 1;
+    else if (p.last === dayBefore(today, 2) && p.shields > 0) {
+      // One missed day, protected by a shield: the streak continues.
+      p.shields -= 1;
+      p.frozen = [...(p.frozen || []), dayBefore(today, 1)].slice(-30);
+      p.streak += 1;
+      shieldUsed = true;
+    } else p.streak = 1;
     p.last = today;
     streakUp = true;
     if (!p.days.includes(today)) p.days.push(today);
@@ -194,9 +221,17 @@ export function recordResult(p, world, r, today = ymd()) {
       p.misHero = true;
       missionPoints += 30;
       missionLine = "All missions complete! +45";
+      if ((p.shields || 0) < MAX_SHIELDS) {
+        p.shields = (p.shields || 0) + 1;
+        missionLine += " and a streak shield 🛡️";
+      }
     }
   }
   const points = r.score + (streakUp ? 20 : 0) + missionPoints;
   p.xp += points;
-  return { was, streakUp, stars, newStars, missionLine, points };
+  if (r.seconds > 0) {
+    p.time = p.time || {};
+    p.time[today] = (p.time[today] || 0) + Math.min(Math.round(r.seconds), 1800);
+  }
+  return { was, streakUp, stars, newStars, missionLine, points, shieldUsed };
 }

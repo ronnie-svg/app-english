@@ -8,9 +8,11 @@ import { confetti, shake } from "../services/fx.js";
 import { SPEAKER_ICON } from "../ui/components.js";
 import { finish } from "../ui/screens/result.js";
 import { gameShell } from "./shell.js";
+import { createTracker } from "./tracker.js";
 
 export function playSpelling(world) {
   const list = pick(world.words, Math.min(8, world.words.length));
+  const tracker = createTracker(world);
   let i = 0;
   let ok = 0;
   let score = 0;
@@ -27,6 +29,7 @@ export function playSpelling(world) {
         ok,
         total: list.length,
         title: "Great spelling!",
+        ...tracker.result(),
         again: () => playSpelling(world),
       });
   };
@@ -65,6 +68,7 @@ export function playSpelling(world) {
         const pts = Math.max(2, (tries ? 5 : 10) - hints * 2);
         score += pts;
         if (!tries && !hints) ok++;
+        tracker.answer(w, !tries && !hints);
         say(w.word);
         m.textContent = `Perfect! +${pts}`;
         m.className = "msg ok";
@@ -77,6 +81,7 @@ export function playSpelling(world) {
         m.className = "msg bad";
         $("#in").select();
       } else {
+        tracker.answer(w, false);
         m.textContent = "It's spelled: " + w.word;
         m.className = "msg bad";
         say(w.word);

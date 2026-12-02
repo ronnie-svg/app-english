@@ -1,5 +1,29 @@
 # Changelog
 
+## 1.2.0 — 2026-12-02 (Fase 2 de la auditoría)
+
+### Aprender más
+
+- Contenido duplicado: 30 mundos, 369 palabras, 303 preguntas de gramática y 238 frases. Mundos nuevos: _Science & the future_ (C1) y _Formal & informal_ (C2).
+- Repaso inteligente: cada palabra fallada vuelve a los 1, 2, 4, 7, 14 y 30 días (cajas de Leitner). Tarjeta _Review time!_ en el inicio con los 5 juegos.
+- Al terminar cada partida, lista _Words to practise_ con definición y audio.
+- Sentences usa 6 frases distintas por partida.
+
+### Speed run
+
+- Tiempo por pregunta según lo que hay que leer (4 s con dibujo, hasta ~9 s con definiciones largas); acelera cada 5 aciertos y nunca por debajo del 70 %. Un fallo resta 2 s. La opción _Game speed_ de Settings también le afecta. Las estrellas premian acertar.
+
+### Motivación y familias
+
+- Escudos de racha 🛡️ (máx. 2), ganados al completar las 3 misiones del día: salvan la racha si se falla un día.
+- Medalla nueva _Word wizard_.
+- Informe para familias: minutos por día (gráfica de 7 días), días jugados, palabras aprendidas y palabras más difíciles.
+
+### Técnica
+
+- PWA: se instala en la tablet o el móvil y funciona sin conexión.
+- Pruebas end-to-end con Playwright y axe-core en GitHub Actions.
+
 ## 1.1.0 — 2026-12-02 (Fase 1 de la auditoría)
 
 ### Seguridad y robustez

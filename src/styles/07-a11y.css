@@ -83,3 +83,126 @@ h2.h3 {
   background: #198651;
   color: #fff;
 }
+
+/* Phase 2: words to practise, review card, shields, family report */
+.practise {
+  max-width: 520px;
+  margin: 16px auto;
+  text-align: left;
+  background: var(--card);
+  border-radius: 20px;
+  padding: 14px 18px;
+}
+.practise ul {
+  list-style: none;
+  padding: 0;
+  margin: 8px 0 0;
+  display: grid;
+  gap: 8px;
+}
+.practise li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--bg);
+  border-radius: 14px;
+  padding: 8px 12px;
+}
+.practise li > span:not(.pic) {
+  flex: 1;
+}
+.practise li small {
+  display: block;
+  color: var(--soft);
+}
+.practise .pic {
+  font-size: 30px;
+}
+.practise .iconb svg {
+  width: 20px;
+  height: 20px;
+}
+.review {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: #3d5a80;
+  color: #fff;
+  border-radius: 22px;
+  padding: 14px 18px;
+  margin: 0 0 16px;
+  width: 100%;
+  text-align: left;
+  box-shadow: 0 6px 0 rgba(0, 0, 0, 0.18);
+}
+.review .big {
+  font-size: 40px;
+}
+.review b {
+  font:
+    800 21px "Baloo 2",
+    Nunito,
+    sans-serif;
+  display: block;
+}
+.review .go2 {
+  margin-left: auto;
+  background: #fff;
+  color: #3d5a80;
+  border-radius: 999px;
+  padding: 6px 14px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+.day.frz i {
+  background: #7fb3ff;
+  border-color: #7fb3ff;
+  opacity: 1;
+}
+.shields {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.55);
+  border-radius: 999px;
+  padding: 4px 12px;
+  font-weight: 800;
+  margin-top: 10px;
+}
+.bars {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 8px;
+  align-items: end;
+  height: 120px;
+  margin: 10px 0 4px;
+}
+.bars div {
+  display: grid;
+  gap: 4px;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 700;
+  align-content: end;
+  height: 100%;
+}
+.bars i {
+  display: block;
+  background: var(--tomStrong);
+  border-radius: 6px 6px 0 0;
+  min-height: 3px;
+}
+.hard {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 6px;
+}
+.hard li {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  background: var(--bg);
+  border-radius: 10px;
+  padding: 6px 10px;
+}

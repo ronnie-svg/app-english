@@ -42,6 +42,7 @@ export function makeQuestions(world, canListen) {
       opts: options(x, false),
       say: x.word,
       ans: x.word,
+      ref: x,
     });
     for (let i = 0; i < 5; i++) q.push(meaning(w[i]));
     for (let i = 5; i < 7; i++)
@@ -61,6 +62,7 @@ export function makeQuestions(world, canListen) {
     say: x.word,
     listen,
     ans: x.word,
+    ref: x,
   });
   for (let i = 0; i < 2; i++) q.push(picture(w[i], "Eat the picture of…"));
   q.push({ ...picture(w[2], "Read the clue and eat the right picture"), show: w[2].clue });
@@ -79,6 +81,7 @@ export function makeQuestions(world, canListen) {
       opts: options(x, false),
       say: x.word,
       ans: x.word,
+      ref: x,
     });
   }
   pick(world.grammar, 2).forEach((g) => q.push(grammarQuestion(g)));

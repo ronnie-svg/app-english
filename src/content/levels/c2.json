@@ -96,13 +96,47 @@
           "answer": "Were",
           "distractors": ["Was", "Had"],
           "tip": "Formal conditional: Were I you…"
+        },
+        {
+          "sentence": "Only after the meeting ___ the truth.",
+          "answer": "did she realise",
+          "distractors": ["she realised", "she did realise"],
+          "tip": "Inversion after Only after…: did she realise."
+        },
+        {
+          "sentence": "His ___ attitude annoyed everyone: he didn't seem to care at all.",
+          "answer": "nonchalant",
+          "distractors": ["meticulous", "eloquent"],
+          "tip": "Nonchalant = not seeming to care."
+        },
+        {
+          "sentence": "___ it not for your help, I would have failed.",
+          "answer": "Were",
+          "distractors": ["Was", "Had"],
+          "tip": "Were it not for… = If it weren't for…"
+        },
+        {
+          "sentence": "The report was ___ about the company's mistakes.",
+          "answer": "candid",
+          "distractors": ["ambivalent", "ephemeral"],
+          "tip": "Candid = honest and direct."
+        },
+        {
+          "sentence": "So ___ was the speech that nobody moved.",
+          "answer": "eloquent",
+          "distractors": ["eloquently", "eloquence"],
+          "tip": "So + adjective + was…: inversion for emphasis."
         }
       ],
       "sentences": [
         "Little did he know what was coming.",
         "Were I you, I would accept the offer.",
         "Her speech was eloquent and candid.",
-        "Fashion trends are often ephemeral."
+        "Fashion trends are often ephemeral.",
+        "Only after the meeting did she realise the truth.",
+        "Were it not for your help, I would have failed.",
+        "So eloquent was the speech that nobody moved.",
+        "The report was candid about the mistakes."
       ]
     },
     {
@@ -192,13 +226,177 @@
           "answer": "feet",
           "distractors": ["hands", "toes"],
           "tip": "Get cold feet = become too nervous."
+        },
+        {
+          "sentence": "The test was a ___ of cake. I finished in ten minutes.",
+          "answer": "piece",
+          "distractors": ["slice", "bit"],
+          "tip": "A piece of cake = very easy."
+        },
+        {
+          "sentence": "We're in the same ___: we both have exams tomorrow.",
+          "answer": "boat",
+          "distractors": ["ship", "car"],
+          "tip": "In the same boat = in the same situation."
+        },
+        {
+          "sentence": "It's time to bite the ___ and tell him the truth.",
+          "answer": "bullet",
+          "distractors": ["apple", "dust"],
+          "tip": "Bite the bullet = face something difficult."
+        },
+        {
+          "sentence": "Don't cut ___: do the job properly.",
+          "answer": "corners",
+          "distractors": ["edges", "lines"],
+          "tip": "Cut corners = do it badly to save time."
+        },
+        {
+          "sentence": "After the argument, she was on thin ___ with her boss.",
+          "answer": "ice",
+          "distractors": ["glass", "paper"],
+          "tip": "On thin ice = in a risky situation."
         }
       ],
       "sentences": [
         "Stop beating around the bush.",
         "That was the last straw!",
         "Don't spill the beans, it's a surprise.",
-        "I'm only pulling your leg."
+        "I'm only pulling your leg.",
+        "The test was a piece of cake.",
+        "We are all in the same boat.",
+        "It's time to bite the bullet.",
+        "Don't cut corners on this project."
+      ]
+    },
+    {
+      "id": "c2register",
+      "title": "Formal & informal",
+      "description": "Choosing the right register: from chatty to academic",
+      "icon": "🎓",
+      "color": "#5c4d7d",
+      "wordsOnly": true,
+      "words": [
+        {
+          "word": "commence",
+          "clue": "A formal word for start."
+        },
+        {
+          "word": "endeavour",
+          "clue": "A serious attempt to do something difficult."
+        },
+        {
+          "word": "subsequently",
+          "clue": "Afterwards; later."
+        },
+        {
+          "word": "notwithstanding",
+          "clue": "In spite of (very formal)."
+        },
+        {
+          "word": "hitherto",
+          "clue": "Until now (formal)."
+        },
+        {
+          "word": "albeit",
+          "clue": "Although (used before a short phrase)."
+        },
+        {
+          "word": "chill out",
+          "clue": "An informal way to say relax."
+        },
+        {
+          "word": "gonna",
+          "clue": "Informal spoken form of going to."
+        },
+        {
+          "word": "reckon",
+          "clue": "An informal way to say think or believe."
+        },
+        {
+          "word": "hence",
+          "clue": "For this reason (formal)."
+        },
+        {
+          "word": "whereby",
+          "clue": "By which; through which (formal)."
+        },
+        {
+          "word": "mull over",
+          "clue": "Think about something carefully for a long time."
+        }
+      ],
+      "grammar": [
+        {
+          "sentence": "The ceremony will ___ at noon.",
+          "answer": "commence",
+          "distractors": ["chill out", "reckon"],
+          "tip": "Formal register: commence = start."
+        },
+        {
+          "sentence": "It was a success, ___ a small one.",
+          "answer": "albeit",
+          "distractors": ["hence", "whereby"],
+          "tip": "Albeit + short phrase = although."
+        },
+        {
+          "sentence": "I ___ it's going to rain later. (informal)",
+          "answer": "reckon",
+          "distractors": ["commence", "endeavour"],
+          "tip": "Reckon = think (informal)."
+        },
+        {
+          "sentence": "The rules, ___ unknown to the public, were published.",
+          "answer": "hitherto",
+          "distractors": ["albeit", "hence"],
+          "tip": "Hitherto = until now."
+        },
+        {
+          "sentence": "___ the bad weather, the event went ahead.",
+          "answer": "Notwithstanding",
+          "distractors": ["Albeit", "Whereby"],
+          "tip": "Notwithstanding = in spite of."
+        },
+        {
+          "sentence": "Let me mull it ___ before I decide.",
+          "answer": "over",
+          "distractors": ["out", "up"],
+          "tip": "Mull over = think carefully."
+        },
+        {
+          "sentence": "He missed the train; ___ he was late.",
+          "answer": "hence",
+          "distractors": ["whereby", "albeit"],
+          "tip": "Hence = for this reason."
+        },
+        {
+          "sentence": "She was hired and ___ promoted to manager.",
+          "answer": "subsequently",
+          "distractors": ["hitherto", "notwithstanding"],
+          "tip": "Subsequently = afterwards."
+        },
+        {
+          "sentence": "It's Friday, just ___ out and relax!",
+          "answer": "chill",
+          "distractors": ["calm", "cool"],
+          "tip": "Chill out = relax (informal)."
+        },
+        {
+          "sentence": "A system ___ students can share notes was created.",
+          "answer": "whereby",
+          "distractors": ["hence", "albeit"],
+          "tip": "Whereby = through which."
+        }
+      ],
+      "sentences": [
+        "The ceremony will commence at noon.",
+        "It was a success, albeit a small one.",
+        "Notwithstanding the weather, the event went ahead.",
+        "I reckon it's going to rain later.",
+        "Let me mull it over before I decide.",
+        "He missed the train; hence he was late.",
+        "She was subsequently promoted to manager.",
+        "Just chill out and relax!"
       ]
     }
   ]

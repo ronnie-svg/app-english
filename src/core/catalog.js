@@ -67,7 +67,7 @@ export const HOW_TO = {
   rush: [
     "Look at the picture and the word. Do they match?",
     "Press Yes or No (or the → and ← keys) before the small bar runs out.",
-    "Green ✓ = right. Red ✗ = wrong (−3 seconds). Answer fast for more points: the more you get right in a row, the faster it gets!",
+    "Green ✓ = right. Red ✗ = wrong (−2 seconds). Answer fast for more points. Too fast or too slow? Change the game speed in Settings.",
   ],
 };
 

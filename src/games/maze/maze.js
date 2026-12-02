@@ -24,6 +24,7 @@ import {
 } from "./map.js";
 import { makeQuestions } from "./questions.js";
 import { drawMaze, position } from "./render.js";
+import { createTracker } from "../tracker.js";
 
 /** Current game state (null when no maze is running). */
 let G = null;
@@ -33,6 +34,7 @@ const mover = (c, r, sp) => ({ c, r, tc: c, tr: r, t: 1, dir: null, next: null, 
 
 export function startMaze(world) {
   G = {
+    tracker: createTracker(world),
     world,
     qs: makeQuestions(world, canSay()),
     i: 0,
@@ -257,6 +259,10 @@ function arrive() {
   const q = G.qs[G.i];
   it.gone = true;
   G.eatT = 0.35;
+  if (q.ref && !q.noted) {
+    q.noted = true; // only the first try counts for word practice
+    G.tracker.answer(q.ref, it.o.ok);
+  }
   if (it.o.ok) {
     G.ok += q.miss ? 0 : 1;
     G.score += q.miss ? 5 : 10;
@@ -355,7 +361,7 @@ function loop(ts) {
 
 function endGame(won) {
   stop();
-  const { world, ok, score, qs } = G;
+  const { world, ok, score, qs, tracker } = G;
   const pct = won ? (100 * ok) / qs.length : Math.min(30, (100 * ok) / qs.length);
   finish(world, {
     game: "maze",
@@ -364,6 +370,7 @@ function endGame(won) {
     ok,
     total: qs.length,
     title: won ? "Maze complete!" : "The rain got you!",
+    ...tracker.result(),
     again: () => startMaze(world),
   });
 }

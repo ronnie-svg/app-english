@@ -108,13 +108,47 @@
           "answer": "leaves",
           "distractors": ["left", "leaving"],
           "tip": "Timetables use the present simple."
+        },
+        {
+          "sentence": "We ___ never been to Australia.",
+          "answer": "have",
+          "distractors": ["has", "are"],
+          "tip": "We → have + past participle."
+        },
+        {
+          "sentence": "When I arrived, the plane ___ already left.",
+          "answer": "had",
+          "distractors": ["has", "was"],
+          "tip": "Past perfect: had + participle (earlier past)."
+        },
+        {
+          "sentence": "I'm going ___ visit my cousins in summer.",
+          "answer": "to",
+          "distractors": ["for", "at"],
+          "tip": "Going to + verb."
+        },
+        {
+          "sentence": "It's the most beautiful beach I've ___ seen.",
+          "answer": "ever",
+          "distractors": ["never", "yet"],
+          "tip": "Superlative + I've ever seen."
+        },
+        {
+          "sentence": "Can you tell me where the station ___?",
+          "answer": "is",
+          "distractors": ["does", "are"],
+          "tip": "Indirect questions keep normal word order."
         }
       ],
       "sentences": [
         "We were waiting at the airport when it started to snow.",
         "Have you ever been to Scotland?",
         "Don't forget your passport!",
-        "The train leaves at six."
+        "The train leaves at six.",
+        "When I arrived, the plane had already left.",
+        "It's the best trip I've ever had.",
+        "We are going to visit Scotland in summer.",
+        "Can you tell me where the station is?"
       ]
     },
     {
@@ -216,13 +250,47 @@
           "answer": "just",
           "distractors": ["yet", "ever"],
           "tip": "Just = a very short time ago."
+        },
+        {
+          "sentence": "Have you finished your project ___?",
+          "answer": "yet",
+          "distractors": ["already", "just"],
+          "tip": "Yet goes at the end of questions and negatives."
+        },
+        {
+          "sentence": "I've ___ sent the email, don't worry.",
+          "answer": "already",
+          "distractors": ["yet", "ever"],
+          "tip": "Already = sooner than expected."
+        },
+        {
+          "sentence": "How long ___ you had your laptop?",
+          "answer": "have",
+          "distractors": ["did", "are"],
+          "tip": "How long have you…?"
+        },
+        {
+          "sentence": "My phone ___ working yesterday.",
+          "answer": "stopped",
+          "distractors": ["has stopped", "stops"],
+          "tip": "Yesterday = finished time: past simple."
+        },
+        {
+          "sentence": "You ___ share your password with anyone.",
+          "answer": "shouldn't",
+          "distractors": ["should", "mustn"],
+          "tip": "Advice: shouldn't + verb."
         }
       ],
       "sentences": [
         "I have just sent you an email.",
         "Have you charged your phone yet?",
         "She has had that laptop for years.",
-        "Never share your password online."
+        "Never share your password online.",
+        "Have you finished your project yet?",
+        "I have already sent the email.",
+        "You shouldn't share your password.",
+        "My phone stopped working yesterday."
       ]
     },
     {
@@ -312,13 +380,47 @@
           "answer": "endangered",
           "distractors": ["dangerous", "danger"],
           "tip": "Endangered = might disappear."
+        },
+        {
+          "sentence": "If we don't protect the forests, many animals ___ disappear.",
+          "answer": "will",
+          "distractors": ["would", "are"],
+          "tip": "First conditional result: will."
+        },
+        {
+          "sentence": "Plastic bags ___ be banned in many countries.",
+          "answer": "should",
+          "distractors": ["shoulds", "must to"],
+          "tip": "Opinion / advice: should."
+        },
+        {
+          "sentence": "We ___ recycle glass, paper and plastic.",
+          "answer": "can",
+          "distractors": ["cans", "can to"],
+          "tip": "Can + verb."
+        },
+        {
+          "sentence": "Unless we act now, the problem ___ get worse.",
+          "answer": "will",
+          "distractors": ["won't", "would"],
+          "tip": "Unless = if not."
+        },
+        {
+          "sentence": "The river ___ polluted by a factory last year.",
+          "answer": "was",
+          "distractors": ["is", "were"],
+          "tip": "Passive past: was + participle."
         }
       ],
       "sentences": [
         "If we recycle, we will help the planet.",
         "It is going to rain this afternoon.",
         "Many animals are endangered.",
-        "We should use less plastic."
+        "We should use less plastic.",
+        "Unless we act now, the problem will get worse.",
+        "The river was polluted by a factory.",
+        "We should ban plastic bags.",
+        "Renewable energy will help the planet."
       ]
     }
   ]

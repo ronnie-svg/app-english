@@ -108,13 +108,47 @@
           "answer": "sow",
           "distractors": ["mare", "ewe"],
           "tip": "Female pig = sow."
+        },
+        {
+          "sentence": "A baby sheep is called a ___.",
+          "answer": "lamb",
+          "distractors": ["kid", "calf"],
+          "tip": "Sheep → lamb."
+        },
+        {
+          "sentence": "A male duck is a ___.",
+          "answer": "drake",
+          "distractors": ["gander", "stallion"],
+          "tip": "Duck: drake (male), duck (female), duckling (baby)."
+        },
+        {
+          "sentence": "The ___ gave birth to a beautiful foal.",
+          "answer": "mare",
+          "distractors": ["sow", "ewe"],
+          "tip": "Female horse = mare."
+        },
+        {
+          "sentence": "Our dog had five ___.",
+          "answer": "puppies",
+          "distractors": ["kittens", "piglets"],
+          "tip": "Baby dogs = puppies."
+        },
+        {
+          "sentence": "A baby cow is a ___.",
+          "answer": "calf",
+          "distractors": ["foal", "lamb"],
+          "tip": "Cow → calf (plural: calves)."
         }
       ],
       "sentences": [
         "The lamb is drinking milk.",
         "A baby horse is called a foal.",
         "The ducklings follow their mother.",
-        "The sow had a litter of piglets."
+        "The sow had a litter of piglets.",
+        "A baby goat is called a kid.",
+        "The mare is feeding her foal.",
+        "Our cat had four kittens.",
+        "The ram has big curly horns."
       ]
     },
     {
@@ -213,13 +247,47 @@
           "answer": "antlers",
           "distractors": ["tusks", "udders"],
           "tip": "Deer → antlers."
+        },
+        {
+          "sentence": "The rooster has a red comb on its ___.",
+          "answer": "head",
+          "distractors": ["tail", "foot"],
+          "tip": "The comb is on the head."
+        },
+        {
+          "sentence": "Cats use their ___ to climb trees.",
+          "answer": "claws",
+          "distractors": ["hooves", "tusks"],
+          "tip": "Claws = sharp nails."
+        },
+        {
+          "sentence": "The farmer milks the cow's ___.",
+          "answer": "udder",
+          "distractors": ["mane", "snout"],
+          "tip": "Milk comes from the udder."
+        },
+        {
+          "sentence": "Birds use their ___ to fly.",
+          "answer": "wings",
+          "distractors": ["paws", "horns"],
+          "tip": "Birds fly with wings."
+        },
+        {
+          "sentence": "The dog gave me its ___ to shake.",
+          "answer": "paw",
+          "distractors": ["hoof", "beak"],
+          "tip": "A dog's foot = paw."
         }
       ],
       "sentences": [
         "Brush the pony's mane.",
         "The cow's udder is full of milk.",
         "Ducks have webbed feet.",
-        "The kitten has long whiskers."
+        "The kitten has long whiskers.",
+        "The horse has a long mane.",
+        "Birds have feathers and a beak.",
+        "The dog gave me its paw.",
+        "The wild boar has sharp tusks."
       ]
     },
     {
@@ -274,6 +342,10 @@
         {
           "word": "poultry",
           "clue": "Chickens, ducks, geese and turkeys."
+        },
+        {
+          "word": "school",
+          "clue": "A big group of fish swimming together."
         }
       ],
       "grammar": [
@@ -306,13 +378,47 @@
           "answer": "are",
           "distractors": ["is", "was"],
           "tip": "Cattle is always plural: the cattle are."
+        },
+        {
+          "sentence": "A ___ of geese walked across the farm.",
+          "answer": "gaggle",
+          "distractors": ["herd", "litter"],
+          "tip": "Geese → gaggle."
+        },
+        {
+          "sentence": "The hen sat on a ___ of eggs.",
+          "answer": "clutch",
+          "distractors": ["flock", "pack"],
+          "tip": "Eggs laid together → clutch."
+        },
+        {
+          "sentence": "A ___ of wolves howled at night.",
+          "answer": "pack",
+          "distractors": ["herd", "brood"],
+          "tip": "Wolves or dogs → pack."
+        },
+        {
+          "sentence": "Chickens, ducks and turkeys are called ___.",
+          "answer": "poultry",
+          "distractors": ["cattle", "livestock"],
+          "tip": "Farm birds = poultry."
+        },
+        {
+          "sentence": "A ___ of fish swam past the boat.",
+          "answer": "school",
+          "distractors": ["herd", "flock"],
+          "tip": "Fish → school (or shoal)."
         }
       ],
       "sentences": [
         "A herd of cows is crossing the road.",
         "The shepherd watches the flock.",
         "The cattle are in the field.",
-        "A swarm of bees flew out of the hive."
+        "A swarm of bees flew out of the hive.",
+        "A gaggle of geese is very noisy.",
+        "The hen is sitting on a clutch of eggs.",
+        "A pack of dogs ran across the field.",
+        "A school of fish swam past us."
       ]
     },
     {
@@ -415,13 +521,47 @@
           "answer": "of",
           "distractors": ["from", "off"],
           "tip": "Run out of = have none left."
+        },
+        {
+          "sentence": "Can you pass me the ___? I need to bang this nail.",
+          "answer": "hammer",
+          "distractors": ["saw", "spanner"],
+          "tip": "Bang nails → hammer."
+        },
+        {
+          "sentence": "We need to fix the flat ___ before we go.",
+          "answer": "tyre",
+          "distractors": ["chain", "axe"],
+          "tip": "A flat tyre has no air."
+        },
+        {
+          "sentence": "Turn the screw with a ___.",
+          "answer": "screwdriver",
+          "distractors": ["hammer", "saw"],
+          "tip": "Screws → screwdriver."
+        },
+        {
+          "sentence": "Don't forget to put the tools ___ in the toolbox.",
+          "answer": "away",
+          "distractors": ["up", "off"],
+          "tip": "Put away = return to its place."
+        },
+        {
+          "sentence": "Grandpa chops wood ___ an axe.",
+          "answer": "with",
+          "distractors": ["by", "for"],
+          "tip": "With + tool."
         }
       ],
       "sentences": [
         "Pass me the big spanner.",
         "The tractor broke down yesterday.",
         "Hold the ladder for me, please.",
-        "Hitch up the trailer to the tractor."
+        "Hitch up the trailer to the tractor.",
+        "Can you pass me the hammer?",
+        "We need to fix the flat tyre.",
+        "Put the tools away in the toolbox.",
+        "Grandpa chops wood with an axe."
       ]
     },
     {
@@ -518,13 +658,47 @@
           "answer": "up",
           "distractors": ["in", "on"],
           "tip": "Fill up = make it completely full."
+        },
+        {
+          "sentence": "Can you pick ___ the eggs carefully?",
+          "answer": "up",
+          "distractors": ["out", "off"],
+          "tip": "Pick up = lift from the ground."
+        },
+        {
+          "sentence": "We dug ___ lots of potatoes today.",
+          "answer": "up",
+          "distractors": ["out", "in"],
+          "tip": "Dig up = take out of the ground."
+        },
+        {
+          "sentence": "Shut the hens ___ before the fox comes!",
+          "answer": "in",
+          "distractors": ["out", "up"],
+          "tip": "Shut in = close inside."
+        },
+        {
+          "sentence": "The farmer chased ___ the goat.",
+          "answer": "after",
+          "distractors": ["for", "at"],
+          "tip": "Chase after = run behind to catch."
+        },
+        {
+          "sentence": "Hop ___ the trailer, let's go!",
+          "answer": "on",
+          "distractors": ["in", "up"],
+          "tip": "Hop on = get on quickly."
         }
       ],
       "sentences": [
         "Let the chickens out, please.",
         "The dog rounds up the sheep.",
         "Who looks after the animals?",
-        "The rooster wakes up the whole farm."
+        "The rooster wakes up the whole farm.",
+        "Pick up the eggs carefully.",
+        "Shut the hens in before night.",
+        "The farmer chased after the goat.",
+        "Hop on the trailer, let's go!"
       ]
     },
     {
@@ -621,13 +795,47 @@
           "answer": "worm",
           "distractors": ["fish", "egg"],
           "tip": "Start early, get good things."
+        },
+        {
+          "sentence": "We'll be here till the ___ come home!",
+          "answer": "cows",
+          "distractors": ["pigs", "horses"],
+          "tip": "Till the cows come home = for a very long time."
+        },
+        {
+          "sentence": "Be careful with that vase! Don't be a bull in a china ___.",
+          "answer": "shop",
+          "distractors": ["store", "house"],
+          "tip": "A bull in a china shop = a clumsy person."
+        },
+        {
+          "sentence": "Don't count your ___ before they hatch.",
+          "answer": "chickens",
+          "distractors": ["eggs", "ducks"],
+          "tip": "Don't celebrate too early."
+        },
+        {
+          "sentence": "He's the black ___ of the family.",
+          "answer": "sheep",
+          "distractors": ["horse", "cat"],
+          "tip": "The black sheep = the different one."
+        },
+        {
+          "sentence": "It's sunny, let's make ___ while the sun shines!",
+          "answer": "hay",
+          "distractors": ["bread", "tea"],
+          "tip": "Use a good moment while it lasts."
         }
       ],
       "sentences": [
         "Hold your horses, I'm coming!",
         "Your room is like a pigsty!",
         "Time to hit the hay.",
-        "My dad eats like a horse."
+        "My dad eats like a horse.",
+        "Don't count your chickens before they hatch.",
+        "We could talk till the cows come home.",
+        "He is the black sheep of the family.",
+        "Make hay while the sun shines!"
       ]
     }
   ]

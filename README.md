@@ -35,7 +35,9 @@ src/
   core/                   Lógica pura, sin interfaz (testeable)
     content.js            Carga y consulta del contenido
     catalog.js            Definición de los 5 juegos, avatares, velocidades
-    progress.js           Racha, estrellas, misiones, medallas, rangos
+    progress.js           Racha, escudos, estrellas, misiones, medallas, rangos
+    practice.js           Repaso de palabras falladas (repetición espaciada)
+    schema.js             Validación y limpieza de todos los datos guardados o importados
     store.js              Datos guardados (localStorage + copia remota opcional)
     profileCode.js        Código para llevar un perfil a otro dispositivo
     utils.js              Utilidades
@@ -43,7 +45,8 @@ src/
   ui/                     Componentes y pantallas (who, create, home, world, result)
   games/                  Un módulo por juego (+ maze/ con mapa, preguntas y dibujo)
   styles/                 CSS en orden de carga
-tests/                    Vitest
+tests/                    Vitest (unitarios) y tests/e2e (Playwright)
+public/icons/             Iconos de la app instalable (PWA)
 docs/                     Arquitectura y guía de contenido
 .github/workflows/ci.yml  Integración continua (lint + tests + build)
 ```

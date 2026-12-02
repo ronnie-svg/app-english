@@ -1,5 +1,7 @@
 // Speed run: 60 seconds deciding if word and picture (or meaning) match.
-// Each right answer in a row shortens the time per question; mistakes cost 3 seconds.
+// Time per question depends on how much there is to read, gets a little shorter with
+// long streaks of right answers (never below a comfortable minimum), and follows the
+// player's speed setting. Mistakes cost 2 seconds.
 
 import { $, esc, pick } from "../core/utils.js";
 import { me } from "../core/store.js";
@@ -8,11 +10,12 @@ import { sfx } from "../services/audio.js";
 import { shake } from "../services/fx.js";
 import { finish } from "../ui/screens/result.js";
 import { gameShell } from "./shell.js";
+import { createTracker } from "./tracker.js";
+import { questionSeconds, speedLevel } from "./speedrunTiming.js";
 
 const GAME_MS = 60000;
-const PENALTY_MS = 3000;
-const speedLevel = (combo) => (combo >= 12 ? 4 : combo >= 8 ? 3 : combo >= 4 ? 2 : 1);
-
+const PENALTY_MS = 2000;
+const BONUS_MS = 3000;
 /** Current run (null when no speed run is active). Read by the keyboard handler. */
 let run = null;
 
@@ -32,6 +35,7 @@ export function playSpeedRun(world) {
   const p = me();
   p.rush = p.rush || {};
   const textMode = world.wordsOnly;
+  const tracker = createTracker(world);
   const T = (run = {
     world,
     score: 0,
@@ -54,7 +58,7 @@ export function playSpeedRun(world) {
     <div class="rstats"><span class="rs ok">✓ <b id="cOk">0</b></span><span class="rs bad">✗ <b id="cBad">0</b></span><span class="combo" id="cmb">Combo x0</span><span class="rs" id="lvl">Speed 1</span></div>
     <div class="rpanel" id="rp"><div class="qbar"><b id="qb"></b></div><div class="pic" id="pic"></div><p class="rword" id="wd"></p><div class="stamp" id="stamp" aria-hidden="true"></div><p class="rfb" id="m" aria-live="assertive"></p></div>
     <div class="tf"><button id="no" style="background:var(--bad)">✘ No <small>←</small></button><button id="yes" style="background:var(--ok)">✔ Yes <small>→</small></button></div>
-    <p class="note" style="text-align:center">Be fast! Each answer gives more points the quicker you are. The more you get right in a row, the less time you have. A mistake costs 3 seconds.</p>`,
+    <p class="note" style="text-align:center">Be fast! Each answer gives more points the quicker you are. The more you get right in a row, the faster it goes. A mistake costs 2 seconds.</p>`,
     {
       onQuit: () => (run = null),
       onHelpOpen: () => {
@@ -79,7 +83,7 @@ export function playSpeedRun(world) {
           1,
         )[0];
     T.cur = { match, w, shown };
-    T.qDur = Math.max(1.5, 4 - T.combo * 0.22);
+    T.qDur = questionSeconds({ word: shown.word, clue: w.clue, textMode, combo: T.combo, pace: p.speed });
     T.qEnd = Date.now() + T.qDur * 1000;
     T.lock = false;
     if (textMode) $("#pic").innerHTML = `<span class="deftext">${esc(w.clue)}</span>`;
@@ -107,6 +111,7 @@ export function playSpeedRun(world) {
     T.lock = true;
     T.total++;
     const right = yes === T.cur.match;
+    tracker.answer(T.cur.w, right);
     const panel = $("#rp");
     const m = $("#m");
     if (right) {
@@ -127,11 +132,11 @@ export function playSpeedRun(world) {
         sfx("win");
       }
       if (T.combo % 5 === 0) {
-        T.end += PENALTY_MS;
+        T.end += BONUS_MS;
         m.textContent += " · +3 s";
       }
       updateHud();
-      setTimeout(() => run === T && nextQuestion(), 380);
+      setTimeout(() => run === T && nextQuestion(), 650);
     } else {
       T.bad++;
       T.combo = 0;
@@ -148,10 +153,10 @@ export function playSpeedRun(world) {
         : match
           ? `Yes, ${w.picture} is "${w.word}".`
           : `No, ${w.picture} is "${w.word}", not "${shown.word}".`;
-      m.textContent = (yes === null ? "Too slow! " : "Wrong! ") + explain + " −3 s";
+      m.textContent = (yes === null ? "Too slow! " : "Wrong! ") + explain + " −2 s";
       m.className = "rfb bad";
       updateHud();
-      setTimeout(() => run === T && nextQuestion(), 1500);
+      setTimeout(() => run === T && nextQuestion(), 2200);
     }
   };
   T.answer = answer;
@@ -172,12 +177,14 @@ export function playSpeedRun(world) {
       run = null;
       finish(world, {
         game: "rush",
-        pct: (T.score * 100) / 45,
+        // Stars reward accuracy, as long as the child answered a fair number of questions.
+        pct: T.total ? ((100 * T.ok) / T.total) * Math.min(1, T.total / 12) : 0,
         score: T.score * 2,
         ok: T.ok,
         total: T.total,
         title: isRecord ? `New record: ${T.score}!` : "Time's up!",
         line: `${T.ok} right, ${T.bad} wrong, best combo x${T.maxCombo}. Your record: ${Math.max(record, T.score)}`,
+        ...tracker.result(),
         again: () => playSpeedRun(world),
       });
       return;

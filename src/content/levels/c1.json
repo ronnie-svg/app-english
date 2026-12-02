@@ -96,13 +96,47 @@
           "answer": "compelling",
           "distractors": ["compelled", "compel"],
           "tip": "Compelling = very convincing."
+        },
+        {
+          "sentence": "___ having little money, they travelled the world.",
+          "answer": "In spite of",
+          "distractors": ["Although", "Even"],
+          "tip": "In spite of + noun / -ing."
+        },
+        {
+          "sentence": "Rarely ___ such a convincing argument.",
+          "answer": "have I heard",
+          "distractors": ["I have heard", "I heard"],
+          "tip": "Inversion after Rarely: have I heard."
+        },
+        {
+          "sentence": "The data were incomplete; ___, the conclusions were wrong.",
+          "answer": "consequently",
+          "distractors": ["whereas", "despite"],
+          "tip": "Consequently = as a result."
+        },
+        {
+          "sentence": "She agreed, ___ she had some doubts.",
+          "answer": "although",
+          "distractors": ["despite", "however"],
+          "tip": "Although + clause."
+        },
+        {
+          "sentence": "It is widely ___ that sleep improves memory.",
+          "answer": "acknowledged",
+          "distractors": ["acknowledge", "acknowledging"],
+          "tip": "Impersonal passive: It is widely acknowledged that…"
         }
       ],
       "sentences": [
         "Despite the rain, we enjoyed the trip.",
         "Not only was he late, but he also forgot the tickets.",
         "Her argument was very compelling.",
-        "We should acknowledge other perspectives."
+        "We should acknowledge other perspectives.",
+        "Rarely have I heard such a convincing argument.",
+        "In spite of having little money, they travelled the world.",
+        "It is widely acknowledged that sleep improves memory.",
+        "The data were incomplete; consequently, the conclusions were wrong."
       ]
     },
     {
@@ -192,13 +226,177 @@
           "answer": "in",
           "distractors": ["on", "at"],
           "tip": "Bear in mind = remember."
+        },
+        {
+          "sentence": "The new law will ___ into effect next year.",
+          "answer": "come",
+          "distractors": ["go", "take"],
+          "tip": "Come into effect = start to apply."
+        },
+        {
+          "sentence": "We need to ___ a balance between work and rest.",
+          "answer": "strike",
+          "distractors": ["hit", "make"],
+          "tip": "Strike a balance."
+        },
+        {
+          "sentence": "She ___ a lot of effort into her project.",
+          "answer": "put",
+          "distractors": ["did", "made"],
+          "tip": "Put effort into something."
+        },
+        {
+          "sentence": "The two sides failed to ___ a compromise.",
+          "answer": "reach",
+          "distractors": ["arrive", "get to"],
+          "tip": "Reach a compromise / an agreement."
+        },
+        {
+          "sentence": "Had they listened, they ___ avoided the problem.",
+          "answer": "would have",
+          "distractors": ["will have", "had"],
+          "tip": "Inverted third conditional: Had they… they would have…"
         }
       ],
       "sentences": [
         "We need to raise awareness about this problem.",
         "Bear in mind that it closes early.",
         "She always keeps her promises.",
-        "The campaign had a huge impact."
+        "The campaign had a huge impact.",
+        "We need to strike a balance between work and rest.",
+        "She put a lot of effort into her project.",
+        "The new law will come into effect next year.",
+        "Had they listened, they would have avoided the problem."
+      ]
+    },
+    {
+      "id": "c1science",
+      "title": "Science & the future",
+      "description": "Talking about discoveries, research and what comes next",
+      "icon": "🔬",
+      "color": "#3d5a80",
+      "wordsOnly": true,
+      "words": [
+        {
+          "word": "breakthrough",
+          "clue": "An important new discovery."
+        },
+        {
+          "word": "hypothesis",
+          "clue": "An idea that scientists test with experiments."
+        },
+        {
+          "word": "outcome",
+          "clue": "The final result of something."
+        },
+        {
+          "word": "unprecedented",
+          "clue": "Never done or known before."
+        },
+        {
+          "word": "sustainable",
+          "clue": "Able to continue without harming the environment."
+        },
+        {
+          "word": "cutting-edge",
+          "clue": "The newest and most advanced."
+        },
+        {
+          "word": "feasible",
+          "clue": "Possible and practical to do."
+        },
+        {
+          "word": "drawback",
+          "clue": "A disadvantage or problem."
+        },
+        {
+          "word": "widespread",
+          "clue": "Happening in many places."
+        },
+        {
+          "word": "artificial intelligence",
+          "clue": "Computers that can learn and make decisions."
+        },
+        {
+          "word": "genetic",
+          "clue": "Related to genes and DNA."
+        },
+        {
+          "word": "ethical",
+          "clue": "Morally right or acceptable."
+        }
+      ],
+      "grammar": [
+        {
+          "sentence": "The results ___ have been checked more carefully.",
+          "answer": "should",
+          "distractors": ["must to", "ought"],
+          "tip": "Should have + participle = criticism of the past."
+        },
+        {
+          "sentence": "Scientists are thought ___ found a cure.",
+          "answer": "to have",
+          "distractors": ["having", "that have"],
+          "tip": "Passive reporting: are thought to have…"
+        },
+        {
+          "sentence": "By 2050, robots ___ doing many of our jobs.",
+          "answer": "will be",
+          "distractors": ["will", "are"],
+          "tip": "Future continuous."
+        },
+        {
+          "sentence": "The plan is good; the only ___ is the cost.",
+          "answer": "drawback",
+          "distractors": ["breakthrough", "outcome"],
+          "tip": "Drawback = disadvantage."
+        },
+        {
+          "sentence": "___ the experiment been repeated, we would know more.",
+          "answer": "Had",
+          "distractors": ["Has", "Was"],
+          "tip": "Inverted third conditional."
+        },
+        {
+          "sentence": "Is it ___ to build a city on Mars?",
+          "answer": "feasible",
+          "distractors": ["ethical", "genetic"],
+          "tip": "Feasible = possible and practical."
+        },
+        {
+          "sentence": "The discovery was a real ___ for medicine.",
+          "answer": "breakthrough",
+          "distractors": ["drawback", "hypothesis"],
+          "tip": "Breakthrough = important discovery."
+        },
+        {
+          "sentence": "Not until 1953 ___ the structure of DNA discovered.",
+          "answer": "was",
+          "distractors": ["had", "did"],
+          "tip": "Inversion after Not until."
+        },
+        {
+          "sentence": "We must make sure AI is used in an ___ way.",
+          "answer": "ethical",
+          "distractors": ["unprecedented", "widespread"],
+          "tip": "Ethical = morally right."
+        },
+        {
+          "sentence": "The use of smartphones is now ___.",
+          "answer": "widespread",
+          "distractors": ["feasible", "genetic"],
+          "tip": "Widespread = in many places."
+        }
+      ],
+      "sentences": [
+        "The discovery was a real breakthrough.",
+        "Scientists are thought to have found a cure.",
+        "Not until 1953 was the structure of DNA discovered.",
+        "We must use artificial intelligence in an ethical way.",
+        "By 2050 robots will be doing many jobs.",
+        "The only drawback is the cost.",
+        "Had the experiment been repeated, we would know more.",
+        "Is it feasible to live on Mars?"
       ]
     }
   ]

@@ -71,6 +71,11 @@
           "word": "break",
           "clue": "Free time between lessons.",
           "picture": "🥪"
+        },
+        {
+          "word": "Biology",
+          "clue": "You study living things like plants, animals and the human body.",
+          "picture": "🧬"
         }
       ],
       "grammar": [
@@ -103,13 +108,47 @@
           "answer": "usually",
           "distractors": ["is usually", "usual"],
           "tip": "Usually goes before the main verb."
+        },
+        {
+          "sentence": "My brother ___ his homework in the evening.",
+          "answer": "does",
+          "distractors": ["do", "is"],
+          "tip": "He → does."
+        },
+        {
+          "sentence": "We ___ have school on Saturdays.",
+          "answer": "don't",
+          "distractors": ["doesn't", "aren't"],
+          "tip": "We → don't + verb."
+        },
+        {
+          "sentence": "How often ___ you have English?",
+          "answer": "do",
+          "distractors": ["does", "are"],
+          "tip": "How often do you…?"
+        },
+        {
+          "sentence": "She is ___ good at Maths.",
+          "answer": "really",
+          "distractors": ["real", "reals"],
+          "tip": "Really + adjective."
+        },
+        {
+          "sentence": "I ___ like History, but I love Art.",
+          "answer": "don't",
+          "distractors": ["doesn't", "not"],
+          "tip": "I → don't."
         }
       ],
       "sentences": [
         "I never have Maths on Fridays.",
         "Does she like History?",
         "We are always on time.",
-        "My Science teacher is very funny."
+        "My Science teacher is very funny.",
+        "How often do you have English?",
+        "She is really good at Maths.",
+        "We don't have school on Saturdays.",
+        "My favourite subject is Art."
       ]
     },
     {
@@ -169,6 +208,16 @@
           "word": "go skateboarding",
           "clue": "You ride a board with four small wheels.",
           "picture": "🛹"
+        },
+        {
+          "word": "play chess",
+          "clue": "A board game with kings, queens and knights.",
+          "picture": "♟️"
+        },
+        {
+          "word": "go fishing",
+          "clue": "You sit by a river and try to catch something to eat.",
+          "picture": "🎣"
         }
       ],
       "grammar": [
@@ -201,13 +250,47 @@
           "answer": "Are",
           "distractors": ["Do", "Is"],
           "tip": "At the moment: Are you …ing?"
+        },
+        {
+          "sentence": "What ___ you usually do at the weekend?",
+          "answer": "do",
+          "distractors": ["are", "does"],
+          "tip": "Usually → present simple: What do you do?"
+        },
+        {
+          "sentence": "I'm ___ in music. I play the drums.",
+          "answer": "interested",
+          "distractors": ["interesting", "interest"],
+          "tip": "-ed adjectives describe how you feel."
+        },
+        {
+          "sentence": "She ___ swimming every Tuesday.",
+          "answer": "goes",
+          "distractors": ["go", "is going"],
+          "tip": "Every Tuesday → present simple."
+        },
+        {
+          "sentence": "Shh! The baby ___.",
+          "answer": "is sleeping",
+          "distractors": ["sleeps", "sleep"],
+          "tip": "Shh! It's happening now."
+        },
+        {
+          "sentence": "He's good ___ skateboarding.",
+          "answer": "at",
+          "distractors": ["in", "on"],
+          "tip": "Good at + -ing."
         }
       ],
       "sentences": [
         "I am reading a comic now.",
         "She hangs out with her friends on Saturdays.",
         "Are they playing video games?",
-        "He usually rides his bike at weekends."
+        "He usually rides his bike at weekends.",
+        "I usually play chess with my grandad.",
+        "She is very good at skateboarding.",
+        "What do you do at the weekend?",
+        "We are going fishing on Sunday."
       ]
     },
     {
@@ -262,6 +345,21 @@
           "word": "worried",
           "clue": "You feel like this before a difficult exam.",
           "picture": "😟"
+        },
+        {
+          "word": "nervous",
+          "clue": "You feel like this before a big test.",
+          "picture": "😬"
+        },
+        {
+          "word": "proud",
+          "clue": "You feel like this when you do something really well.",
+          "picture": "🥹"
+        },
+        {
+          "word": "confused",
+          "clue": "You don't understand what is happening.",
+          "picture": "😕"
         }
       ],
       "grammar": [
@@ -294,13 +392,47 @@
           "answer": "sad",
           "distractors": ["happy", "excited"],
           "tip": "Losing a match makes you sad."
+        },
+        {
+          "sentence": "I'm ___ of spiders!",
+          "answer": "scared",
+          "distractors": ["scary", "scare"],
+          "tip": "Scared of = afraid of."
+        },
+        {
+          "sentence": "Why ___ you so happy today?",
+          "answer": "are",
+          "distractors": ["is", "do"],
+          "tip": "Why are you…?"
+        },
+        {
+          "sentence": "He ___ got a cat and two dogs.",
+          "answer": "has",
+          "distractors": ["have", "is"],
+          "tip": "He → has got."
+        },
+        {
+          "sentence": "This film is ___. I want to sleep!",
+          "answer": "boring",
+          "distractors": ["bored", "bore"],
+          "tip": "-ing adjectives describe things; -ed describe feelings."
+        },
+        {
+          "sentence": "___ she got any sisters?",
+          "answer": "Has",
+          "distractors": ["Have", "Does"],
+          "tip": "Question with she: Has she got…?"
         }
       ],
       "sentences": [
         "My friends are very excited today.",
         "I have got a new phone.",
         "She hasn't got any brothers.",
-        "Are you tired after PE?"
+        "Are you tired after PE?",
+        "I am scared of spiders.",
+        "Why are you so happy today?",
+        "This film is really boring.",
+        "Has she got any brothers or sisters?"
       ]
     }
   ]

@@ -16,6 +16,7 @@ import {
 import { GAMES, gameById, MAZE_SPEEDS } from "../../core/catalog.js";
 import { liveStreak, missions, nextUp, badges, rankOf, stat, worldStars } from "../../core/progress.js";
 import { exportCode } from "../../core/profileCode.js";
+import { makeReviewWorld, hardestWords, learnedCount } from "../../core/practice.js";
 import { sfx } from "../../services/audio.js";
 import { band, flame, mascotMini } from "../components.js";
 import { play } from "../../games/registry.js";
@@ -46,9 +47,10 @@ const header = (p) => {
     <div class="week">${lastSevenDays()
       .map(
         (w) =>
-          `<div class="day${p.days.includes(w.key) ? " on" : ""}${w.today ? " today" : ""}"><i></i>${w.label}</div>`,
+          `<div class="day${p.days.includes(w.key) ? " on" : ""}${(p.frozen || []).includes(w.key) ? " frz" : ""}${w.today ? " today" : ""}" title="${(p.frozen || []).includes(w.key) ? "Saved by a streak shield" : ""}"><i></i>${w.label}</div>`,
       )
       .join("")}</div>
+    <div class="shields" title="A shield saves your streak if you miss one day. Finish all 3 daily missions to earn one (max 2).">🛡️ ${p.shields ? `${p.shields} streak shield${p.shields > 1 ? "s" : ""}` : "No shields yet: finish all 3 missions to earn one"}</div>
     <div class="lvlbar"><span><b>Level ${r.n}</b> · ${r.rank}</span><span class="xp"><b style="width:${r.pct}%"></b></span><small>${p.xp - r.from} / ${r.to - r.from} XP to level ${r.n + 1}</small></div></div>`,
     "Change player",
     flame(n, n > 0),
@@ -124,8 +126,30 @@ const badgesSection = (p) =>
     )
     .join("")}</div>`;
 
+const reviewCard = (p) => {
+  const rw = makeReviewWorld(p);
+  if (!rw) return "";
+  return `<button class="review" id="rev"><span class="big">🔁</span><span><b>Review time!</b>${rw.dueCount} word${rw.dueCount > 1 ? "s" : ""} you found difficult. Practise them again.</span><span class="go2">Review →</span></button>`;
+};
+
+const minutes = (s) => (s > 0 ? Math.max(1, Math.round(s / 60)) : 0);
+
+const familySummary = (p) => {
+  const days = lastSevenDays();
+  const mins = days.map((d) => minutes((p.time || {})[d.key]));
+  const max = Math.max(10, ...mins);
+  const total = mins.reduce((a, b) => a + b, 0);
+  const hard = hardestWords(p, 8);
+  return `<h3 style="margin-top:14px">This week</h3>
+  <p class="note">${total} minutes played · ${days.filter((d) => p.days.includes(d.key)).length} of 7 days · ${learnedCount(p)} difficult words already learned</p>
+  <div class="bars" aria-label="Minutes played in the last 7 days">${days.map((d, i) => `<div><span>${mins[i]}</span><i style="height:${Math.round((80 * mins[i]) / max)}px"></i>${d.label}</div>`).join("")}</div>
+  <h3 style="margin-top:14px">Hardest words</h3>
+  ${hard.length ? `<ul class="hard">${hard.map((w) => `<li><span>${w.picture || ""} <b>${esc(w.word)}</b> <small class="note">${esc(w.srcWorld.title)}</small></span><span class="note">${w.wrong}× wrong · ${w.right}× right</span></li>`).join("")}</ul>` : `<p class="note">No difficult words yet.</p>`}
+  <h3 style="margin-top:14px">Stars by world and game</h3>`;
+};
+
 const parentReport = (p) =>
-  `<details><summary>Progress report (for parents)</summary><p class="note">Stars and number of times each game was played, by world.</p>
+  `<details><summary>Progress report (for parents)</summary>${familySummary(p)}<p class="note">Stars and number of times each game was played, by world.</p>
   <div class="scroll"><table class="rep"><thead><tr><th>World</th>${GAMES.map((g) => `<th>${g.title}</th>`).join("")}</tr></thead><tbody>
   ${playableWorlds(p)
     .map(
@@ -140,7 +164,9 @@ const parentReport = (p) =>
 const settings = (p) =>
   `<details><summary>Settings</summary>
   <p class="row"><label class="switch"><input type="checkbox" id="snd" ${soundOn() ? "checked" : ""}> Sound effects</label></p>
-  <p class="row"><label>Maze speed <select id="spd" class="txt" style="width:auto">${Object.keys(MAZE_SPEEDS)
+  <p class="row"><label>Game speed (Maze and Speed run) <select id="spd" class="txt" style="width:auto">${Object.keys(
+    MAZE_SPEEDS,
+  )
     .map(
       (v) =>
         `<option value="${v}" ${(p.speed || "normal") === v ? "selected" : ""}>${v[0].toUpperCase() + v.slice(1)}</option>`,
@@ -162,7 +188,7 @@ export function renderHome() {
   const before = p.mis;
   $("#app").innerHTML =
     header(p) +
-    `<div class="wrap">${nextUpCard(p)}${statsTiles(p)}${missionList(p)}${worldsSection(p)}${badgesSection(p)}${parentReport(p)}${settings(p)}
+    `<div class="wrap">${reviewCard(p)}${nextUpCard(p)}${statsTiles(p)}${missionList(p)}${worldsSection(p)}${badgesSection(p)}${parentReport(p)}${settings(p)}
     <p class="note">A1, A2 and B1 are CEFR levels (Common European Framework). A1 = beginner, A2 = elementary, B1 = intermediate, B2 = upper intermediate, C1 = advanced, C2 = proficiency. School worlds follow what is usually taught in the first term at your level. <button class="link" id="fam">For families (privacy)</button></p></div>`;
   if (p.mis !== before) save(); // new daily missions were created
 
@@ -190,6 +216,11 @@ export function renderHome() {
       play(m.g, worldById(m.u));
     };
   });
+  if ($("#rev"))
+    $("#rev").onclick = () => {
+      sfx("tap");
+      renderWorld(makeReviewWorld(p));
+    };
   if ($("#next"))
     $("#next").onclick = () => {
       sfx("tap");

@@ -61,6 +61,21 @@
           "word": "go to bed",
           "clue": "You do this at night when you are tired.",
           "picture": "🛏️"
+        },
+        {
+          "word": "wake up",
+          "clue": "You open your eyes after sleeping.",
+          "picture": "😴"
+        },
+        {
+          "word": "walk the dog",
+          "clue": "You take your pet for a stroll outside.",
+          "picture": "🐕"
+        },
+        {
+          "word": "have dinner",
+          "clue": "You eat this meal in the evening.",
+          "picture": "🍝"
         }
       ],
       "grammar": [
@@ -93,13 +108,47 @@
           "answer": "never",
           "distractors": ["always", "usually"],
           "tip": "Never = 0%. Always = 100%."
+        },
+        {
+          "sentence": "My sister ___ TV after dinner.",
+          "answer": "watches",
+          "distractors": ["watch", "watching"],
+          "tip": "Verbs ending in -ch add -es: watches."
+        },
+        {
+          "sentence": "I ___ late for school. I'm always on time!",
+          "answer": "am never",
+          "distractors": ["never am", "never"],
+          "tip": "Never goes after am / is / are."
+        },
+        {
+          "sentence": "What time do you ___ to bed?",
+          "answer": "go",
+          "distractors": ["goes", "going"],
+          "tip": "After do you … use the base verb."
+        },
+        {
+          "sentence": "It's ___ past seven. (7:15)",
+          "answer": "quarter",
+          "distractors": ["half", "o'clock"],
+          "tip": "7:15 = quarter past seven."
+        },
+        {
+          "sentence": "We ___ lunch at school every day.",
+          "answer": "have",
+          "distractors": ["has", "having"],
+          "tip": "We → have."
         }
       ],
       "sentences": [
         "I always get up at seven o'clock.",
         "She usually has breakfast at home.",
         "We never go to bed late.",
-        "Does he do his homework?"
+        "Does he do his homework?",
+        "I wake up at half past seven.",
+        "My dad usually walks the dog.",
+        "We have dinner at eight o'clock.",
+        "Do you brush your teeth every night?"
       ]
     },
     {
@@ -201,13 +250,47 @@
           "answer": "between",
           "distractors": ["next", "opposite to"],
           "tip": "In the middle of two things: between … and …"
+        },
+        {
+          "sentence": "Is there a bank near ___?",
+          "answer": "here",
+          "distractors": ["there", "where"],
+          "tip": "Near here = close to this place."
+        },
+        {
+          "sentence": "The museum is ___ the park.",
+          "answer": "opposite",
+          "distractors": ["between", "next"],
+          "tip": "Opposite = on the other side."
+        },
+        {
+          "sentence": "How ___ I get to the station?",
+          "answer": "do",
+          "distractors": ["does", "am"],
+          "tip": "How do I get to…? asks for directions."
+        },
+        {
+          "sentence": "There ___ a lot of cars in the city centre.",
+          "answer": "are",
+          "distractors": ["is", "am"],
+          "tip": "A lot of cars = plural: are."
+        },
+        {
+          "sentence": "Go past the cinema and turn ___.",
+          "answer": "right",
+          "distractors": ["straight", "next"],
+          "tip": "Turn left / turn right."
         }
       ],
       "sentences": [
         "There is a big park in my town.",
         "The library is next to the school.",
         "Are there any shops near here?",
-        "Turn right at the cinema."
+        "Turn right at the cinema.",
+        "The bakery is opposite the park.",
+        "How do I get to the museum?",
+        "There are two cinemas in my town.",
+        "Go straight on and turn left."
       ]
     },
     {
@@ -309,13 +392,47 @@
           "answer": "many",
           "distractors": ["much", "any"],
           "tip": "Things you can count: many."
+        },
+        {
+          "sentence": "How ___ water do you drink every day?",
+          "answer": "much",
+          "distractors": ["many", "any"],
+          "tip": "Things you can't count (water): how much."
+        },
+        {
+          "sentence": "Would you like ___ cheese?",
+          "answer": "some",
+          "distractors": ["a", "many"],
+          "tip": "Offers with would you like: some."
+        },
+        {
+          "sentence": "I ___ like fish. It's horrible!",
+          "answer": "don't",
+          "distractors": ["doesn't", "am not"],
+          "tip": "I → don't + verb."
+        },
+        {
+          "sentence": "There are ___ biscuits in the box.",
+          "answer": "some",
+          "distractors": ["any", "a"],
+          "tip": "Positive sentence, plural: some."
+        },
+        {
+          "sentence": "She ___ carrots. They're her favourite!",
+          "answer": "loves",
+          "distractors": ["love", "loving"],
+          "tip": "She → loves."
         }
       ],
       "sentences": [
         "There is some milk in the fridge.",
         "Are there any eggs?",
         "I'd like an apple, please.",
-        "How many bananas do you want?"
+        "How many bananas do you want?",
+        "Would you like some cheese?",
+        "How much milk is there?",
+        "I don't like carrots.",
+        "There are some apples on the table."
       ]
     },
     {
@@ -375,6 +492,16 @@
           "word": "sleigh",
           "clue": "Santa travels in it.",
           "picture": "🛷"
+        },
+        {
+          "word": "Santa Claus",
+          "clue": "He brings presents on Christmas Eve.",
+          "picture": "🎅"
+        },
+        {
+          "word": "gingerbread man",
+          "clue": "A sweet biscuit shaped like a little person.",
+          "picture": "🍪"
         }
       ],
       "grammar": [
@@ -407,13 +534,47 @@
           "answer": "can't",
           "distractors": ["can", "cans"],
           "tip": "Bad at it = can't."
+        },
+        {
+          "sentence": "They ___ singing carols at the door.",
+          "answer": "are",
+          "distractors": ["is", "am"],
+          "tip": "They → are + verb-ing."
+        },
+        {
+          "sentence": "___ you help me with the decorations?",
+          "answer": "Can",
+          "distractors": ["Do", "Are"],
+          "tip": "Asking for help: Can you…?"
+        },
+        {
+          "sentence": "What ___ you doing now? — I'm wrapping presents.",
+          "answer": "are",
+          "distractors": ["do", "is"],
+          "tip": "What are you doing? = present continuous."
+        },
+        {
+          "sentence": "My grandma ___ make delicious cakes.",
+          "answer": "can",
+          "distractors": ["cans", "is"],
+          "tip": "Can + verb (ability)."
+        },
+        {
+          "sentence": "Look! The children ___ building a snowman.",
+          "answer": "are",
+          "distractors": ["is", "be"],
+          "tip": "The children (plural) → are."
         }
       ],
       "sentences": [
         "We are decorating the Christmas tree.",
         "There are presents under the tree.",
         "Santa can fly with his reindeer.",
-        "Look, it is snowing!"
+        "Look, it is snowing!",
+        "The children are building a snowman.",
+        "Can you help me with the decorations?",
+        "Santa Claus brings presents.",
+        "We are singing carols tonight."
       ]
     }
   ]

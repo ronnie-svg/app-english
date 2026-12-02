@@ -89,7 +89,7 @@ Prioridades: **P0** = arreglar ya (seguridad o la app se rompe) · **P1** = impo
 
 ## Estado
 
-**Fase 1 completada** el 2 de diciembre de 2026 (salvo B4: falta tu identidad de GitHub). Verificado con 224 tests, axe-core (0 errores en 16 pantallas, claro y oscuro), el ataque de S1 repetido (ya no se ejecuta) y recorridos completos en navegador de la versión web y la versión artefacto.
+**Fase 1 y Fase 2 completadas** el 2 de diciembre de 2026 (salvo B4: falta tu identidad de GitHub). Verificado con 253 tests unitarios, 7 pruebas end-to-end, axe-core (0 errores en 16 pantallas, claro y oscuro), el ataque de S1 repetido (ya no se ejecuta) y recorridos completos en navegador de la versión web y la versión artefacto.
 
 ## Plan propuesto
 

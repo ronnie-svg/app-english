@@ -96,13 +96,47 @@
           "answer": "up",
           "distractors": ["in", "out"],
           "tip": "Give up = stop completely."
+        },
+        {
+          "sentence": "You'd better ___ to bed early tonight.",
+          "answer": "go",
+          "distractors": ["going", "to go"],
+          "tip": "You'd better + base verb."
+        },
+        {
+          "sentence": "I wish I ___ more time to exercise.",
+          "answer": "had",
+          "distractors": ["have", "would have"],
+          "tip": "Wish + past simple for present wishes."
+        },
+        {
+          "sentence": "She's used to ___ up early.",
+          "answer": "getting",
+          "distractors": ["get", "got"],
+          "tip": "Be used to + -ing."
+        },
+        {
+          "sentence": "If I were you, I ___ see a doctor.",
+          "answer": "would",
+          "distractors": ["will", "did"],
+          "tip": "Advice: If I were you, I would…"
+        },
+        {
+          "sentence": "He's been feeling stressed ___ weeks.",
+          "answer": "for",
+          "distractors": ["since", "during"],
+          "tip": "For + period of time."
         }
       ],
       "sentences": [
         "If I had more time, I would go to the gym.",
         "You should cut down on sugar.",
         "He has finally got over his cold.",
-        "She gave up fizzy drinks last year."
+        "She gave up fizzy drinks last year.",
+        "If I were you, I would see a doctor.",
+        "I wish I had more time to exercise.",
+        "She is used to getting up early.",
+        "You'd better go to bed early tonight."
       ]
     },
     {
@@ -192,13 +226,47 @@
           "answer": "viral",
           "distractors": ["virus", "famous"],
           "tip": "Go viral = spread fast online."
+        },
+        {
+          "sentence": "The story ___ shared thousands of times.",
+          "answer": "has been",
+          "distractors": ["has", "is being been"],
+          "tip": "Present perfect passive: has been + participle."
+        },
+        {
+          "sentence": "He told me that he ___ the news the day before.",
+          "answer": "had seen",
+          "distractors": ["has seen", "sees"],
+          "tip": "Reported speech: past simple → past perfect."
+        },
+        {
+          "sentence": "She asked me ___ I trusted the source.",
+          "answer": "whether",
+          "distractors": ["that", "what"],
+          "tip": "Reported yes/no questions: if / whether."
+        },
+        {
+          "sentence": "Millions of people ___ the final on TV last night.",
+          "answer": "watched",
+          "distractors": ["have watched", "watch"],
+          "tip": "Last night: past simple."
+        },
+        {
+          "sentence": "The journalist ___ to have broken the rules.",
+          "answer": "is said",
+          "distractors": ["says", "said"],
+          "tip": "Impersonal passive: is said to…"
         }
       ],
       "sentences": [
         "The video went viral overnight.",
         "She said that the news was fake.",
         "The match was broadcast live.",
-        "Always check your sources."
+        "Always check your sources.",
+        "She asked me whether I trusted the source.",
+        "The story has been shared thousands of times.",
+        "He told me that he had seen the news.",
+        "The journalist is said to have lied."
       ]
     },
     {
@@ -288,13 +356,47 @@
           "answer": "deadline",
           "distractors": ["headline", "lifeline"],
           "tip": "Deadline = last day to finish."
+        },
+        {
+          "sentence": "I'm looking forward ___ starting my new job.",
+          "answer": "to",
+          "distractors": ["for", "at"],
+          "tip": "Look forward to + -ing."
+        },
+        {
+          "sentence": "She's been working here ___ 2020.",
+          "answer": "since",
+          "distractors": ["for", "from"],
+          "tip": "Since + point in time."
+        },
+        {
+          "sentence": "By the time I'm 30, I ___ my own company.",
+          "answer": "will have started",
+          "distractors": ["will start", "start"],
+          "tip": "Future perfect: will have + participle."
+        },
+        {
+          "sentence": "If I had applied earlier, I ___ the job.",
+          "answer": "would have got",
+          "distractors": ["would get", "had got"],
+          "tip": "Third conditional: would have + participle."
+        },
+        {
+          "sentence": "You need to be good ___ working in a team.",
+          "answer": "at",
+          "distractors": ["in", "on"],
+          "tip": "Good at + -ing."
         }
       ],
       "sentences": [
         "I am going to apply for a summer job.",
         "This time next year I will be at university.",
         "Teamwork is an important skill.",
-        "Don't miss the deadline!"
+        "Don't miss the deadline!",
+        "I am looking forward to starting my new job.",
+        "If I had applied earlier, I would have got the job.",
+        "She has been working here since 2020.",
+        "You need to be good at working in a team."
       ]
     }
   ]

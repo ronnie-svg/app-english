@@ -7,6 +7,9 @@
 import { AVATARS, GAMES } from "./catalog.js";
 import { LEVELS, DEFAULT_LEVEL, worldById } from "./content.js";
 import { cleanNick, newId } from "./utils.js";
+import { REVIEW_ID, lookup } from "./practice.js";
+
+const knownWorld = (id) => id === REVIEW_ID || !!worldById(id);
 
 export const SCHEMA_VERSION = 3;
 
@@ -26,7 +29,7 @@ function cleanStats(stats) {
   const out = {};
   if (!stats || typeof stats !== "object") return out;
   for (const [worldId, games] of Object.entries(stats)) {
-    if (!worldById(worldId) || !games || typeof games !== "object") continue;
+    if (!knownWorld(worldId) || !games || typeof games !== "object") continue;
     for (const [gameId, s] of Object.entries(games)) {
       if (!GAME_IDS.has(gameId) || !s) continue;
       out[worldId] = out[worldId] || {};
@@ -54,9 +57,33 @@ function cleanMissions(mis) {
 const cleanCounts = (obj, max = 1e6) =>
   Object.fromEntries(
     Object.entries(obj && typeof obj === "object" ? obj : {})
-      .filter(([k]) => worldById(k))
+      .filter(([k]) => knownWorld(k))
       .map(([k, v]) => [k, int(v, max)]),
   );
+
+function cleanWords(words) {
+  const out = {};
+  if (!words || typeof words !== "object") return out;
+  for (const [key, e] of Object.entries(words)) {
+    if (!e || typeof e !== "object" || !lookup(key)) continue;
+    out[key] = {
+      box: int(e.box, 5),
+      due: date(e.due),
+      wrong: int(e.wrong),
+      right: int(e.right),
+      last: date(e.last),
+    };
+  }
+  return out;
+}
+
+function cleanTime(time) {
+  const entries = Object.entries(time && typeof time === "object" ? time : {})
+    .filter(([d]) => DATE.test(d))
+    .sort(([a], [b]) => a.localeCompare(b))
+    .slice(-60);
+  return Object.fromEntries(entries.map(([d, s]) => [d, int(s, 86400)]));
+}
 
 /** Return a safe, complete profile built only from known fields. */
 export function sanitizeProfile(raw, fallbackId) {
@@ -81,6 +108,10 @@ export function sanitizeProfile(raw, fallbackId) {
     rush: cleanCounts(raw.rush, 10000),
     mis: cleanMissions(raw.mis),
     misHero: !!raw.misHero,
+    words: cleanWords(raw.words),
+    time: cleanTime(raw.time),
+    shields: int(raw.shields, 2),
+    frozen: (Array.isArray(raw.frozen) ? raw.frozen : []).map(date).filter(Boolean).slice(-30),
     seen,
     track: TRACK_IDS.has(raw.track) ? raw.track : "school",
     speed: SPEEDS.has(raw.speed) ? raw.speed : "normal",

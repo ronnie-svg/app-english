@@ -48,11 +48,22 @@ Reglas de dependencias:
 
 **Calidad:** ESLint + Prettier, 187 tests (racha, misiones, estrellas, rangos, preguntas del laberinto y validación de todos los mundos), y CI en GitHub Actions (lint + tests + build en cada push).
 
+### Datos del jugador
+
+Todo pasa por `core/schema.js` (versión 3): los datos guardados, la copia remota y los códigos importados se limpian campo a campo. Por cada palabra respondida se guarda una caja de Leitner (`core/practice.js`); los juegos lo registran con `games/tracker.js`, que también mide el tiempo jugado.
+
+### PWA
+
+La versión web incluye manifest y service worker (`vite-plugin-pwa`): se puede instalar y funciona sin conexión. La versión artefacto no lo necesita.
+
+### Dependencias
+
+`npm audit` avisa de vulnerabilidades moderadas en dependencias de desarrollo (cadena de `workbox-build`). Solo se usan al construir la app y no llegan al navegador. Revisar al actualizar `vite-plugin-pwa`.
+
 ### Deuda técnica conocida
 
 - CSS en capas (`styles/00-…` a `06-…`): conviene fusionarlo por componente.
 - Las pantallas generan HTML con plantillas de texto. Si la app crece mucho, migrar a un framework ligero (Preact/Svelte) o a Web Components.
-- No hay tests end-to-end automáticos en CI (se han probado a mano con Playwright). Siguiente paso: `@playwright/test`.
 - Textos de la interfaz en el código: si algún día se quiere la interfaz en euskera/castellano, extraerlos a un fichero de traducciones.
 
 ## 3. Decisiones pendientes: despliegue y datos
