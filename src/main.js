@@ -6,7 +6,7 @@ import { store, loadLocal } from "./core/store.js";
 import { initPlatform } from "./services/platform.js";
 import { renderWho } from "./ui/screens/who.js";
 import { renderHome } from "./ui/screens/home.js";
-import { showError } from "./ui/errorScreen.js";
+import { showError, isAppError } from "./ui/errorScreen.js";
 
 const goHome = () => {
   document.querySelectorAll(".modal").forEach((m) => m.remove());
@@ -14,8 +14,15 @@ const goHome = () => {
   else renderWho();
 };
 
-window.addEventListener("error", (e) => showError(e.error || e.message, goHome));
-window.addEventListener("unhandledrejection", (e) => showError(e.reason, goHome));
+window.addEventListener("error", (e) => {
+  const info = { message: e.message, error: e.error, filename: e.filename, origin: location.origin };
+  if (isAppError(info)) showError(e.error, goHome);
+  else console.warn("Ignored non-app error:", e.message);
+});
+window.addEventListener("unhandledrejection", (e) => {
+  if (isAppError({ error: e.reason })) showError(e.reason, goHome);
+  else console.warn("Ignored rejection:", e.reason);
+});
 
 try {
   loadLocal();

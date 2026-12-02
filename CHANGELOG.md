@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.1 — 2026-12-02
+
+- Corregido: al hacer scroll dentro de Claude aparecía la pantalla "Oops!" por un aviso inofensivo del navegador (`ResizeObserver loop…`). Ahora la pantalla de error solo aparece con errores reales de la app.
+
 ## 1.2.0 — 2026-12-02 (Fase 2 de la auditoría)
 
 ### Aprender más
