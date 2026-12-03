@@ -10,7 +10,7 @@
       "description": "Things you use at home every day",
       "icon": "🏠",
       "color": "#3a6ea5",
-      "cefr": "A1",
+      "cefr": "A2",
       "wordsOnly": false,
       "words": [
         {
@@ -298,10 +298,10 @@
     {
       "id": "evfeel",
       "title": "Feelings in depth",
-      "description": "From annoyed to furious, from pleased to over the moon",
+      "description": "From annoyed to furious, from nervous to terrified",
       "icon": "🤩",
       "color": "#2e7d6b",
-      "cefr": "A2",
+      "cefr": "B1",
       "wordsOnly": false,
       "words": [
         {
@@ -325,9 +325,9 @@
           "picture": "😱"
         },
         {
-          "word": "over the moon",
-          "clue": "Extremely happy.",
-          "picture": "🥳"
+          "word": "cheerful",
+          "clue": "Happy and positive most of the time.",
+          "picture": "😁"
         },
         {
           "word": "relieved",
@@ -367,10 +367,10 @@
       ],
       "grammar": [
         {
-          "sentence": "I got 10 in my exam! I'm over the ___!",
-          "answer": "moon",
-          "distractors": ["sun", "stars"],
-          "tip": "Over the moon = extremely happy."
+          "sentence": "She's always smiling. She's very ___.",
+          "answer": "cheerful",
+          "distractors": ["grumpy", "furious"],
+          "tip": "Cheerful = happy and positive."
         },
         {
           "sentence": "Take a deep breath and calm ___.",
@@ -428,7 +428,7 @@
         }
       ],
       "sentences": [
-        "I was over the moon when I won.",
+        "She is always cheerful and kind.",
         "Calm down and take a deep breath.",
         "She felt proud of her drawing.",
         "Don't be grumpy, cheer up!",
@@ -539,10 +539,10 @@
           "tip": "Take off = stop wearing."
         },
         {
-          "sentence": "It's raining cats and ___!",
-          "answer": "dogs",
-          "distractors": ["mice", "cows"],
-          "tip": "Raining cats and dogs = raining a lot."
+          "sentence": "It's very cold. Wear your ___.",
+          "answer": "gloves",
+          "distractors": ["sunglasses", "umbrella"],
+          "tip": "Cold hands → gloves."
         },
         {
           "sentence": "It's ___ outside, take your umbrella.",
@@ -577,7 +577,7 @@
       ],
       "sentences": [
         "What's the weather like today?",
-        "It's raining cats and dogs!",
+        "It's sunny, take your sunglasses.",
         "Put on your scarf and gloves.",
         "Take off your wet boots.",
         "It's raining, take your umbrella.",
@@ -612,8 +612,8 @@
           "clue": "It's OK, it's not a problem."
         },
         {
-          "word": "It's up to you.",
-          "clue": "You can decide."
+          "word": "Me too!",
+          "clue": "You say it when the same is true for you."
         },
         {
           "word": "I'm starving!",
@@ -624,20 +624,20 @@
           "clue": "Goodbye, I will see you again soon."
         },
         {
-          "word": "Make yourself at home.",
-          "clue": "Relax, feel comfortable in my house."
+          "word": "Good luck!",
+          "clue": "You say it before someone's exam or match."
         },
         {
-          "word": "Fair enough.",
-          "clue": "OK, that's reasonable."
+          "word": "Excuse me.",
+          "clue": "You say it politely to get someone's attention."
         },
         {
           "word": "Just a minute.",
           "clue": "Wait a short time, please."
         },
         {
-          "word": "Fingers crossed!",
-          "clue": "I hope it goes well."
+          "word": "Well done!",
+          "clue": "You say it to someone who has just won or passed an exam."
         },
         {
           "word": "Bless you!",
@@ -658,16 +658,16 @@
           "tip": "Watch out = be careful."
         },
         {
-          "sentence": "Pizza or pasta? It's up ___ you.",
-          "answer": "to",
-          "distractors": ["for", "at"],
-          "tip": "It's up to you = you decide."
+          "sentence": "I've got an exam tomorrow. — Good ___!",
+          "answer": "luck",
+          "distractors": ["lucky", "look"],
+          "tip": "Good luck! before an exam or a match."
         },
         {
-          "sentence": "I've got an exam tomorrow. Fingers ___!",
-          "answer": "crossed",
-          "distractors": ["closed", "up"],
-          "tip": "Fingers crossed = I hope it goes well."
+          "sentence": "You won the race! Well ___!",
+          "answer": "done",
+          "distractors": ["did", "good"],
+          "tip": "Well done! = you did it well."
         },
         {
           "sentence": "Atchoo! — Bless ___!",
@@ -676,10 +676,10 @@
           "tip": "Bless you! after a sneeze."
         },
         {
-          "sentence": "I don't mind. It's ___ to you.",
-          "answer": "up",
-          "distractors": ["down", "on"],
-          "tip": "It's up to you = you decide."
+          "sentence": "I love pizza. — Me ___!",
+          "answer": "too",
+          "distractors": ["also", "so"],
+          "tip": "Me too! = the same for me."
         },
         {
           "sentence": "See you ___!",
@@ -688,10 +688,10 @@
           "tip": "See you later = goodbye for now."
         },
         {
-          "sentence": "Come in! Make yourself at ___.",
-          "answer": "home",
-          "distractors": ["house", "room"],
-          "tip": "Make yourself at home = relax here."
+          "sentence": "___ me, where is the station?",
+          "answer": "Excuse",
+          "distractors": ["Sorry for", "Bless"],
+          "tip": "Excuse me = polite way to ask."
         },
         {
           "sentence": "Just a ___, I'm coming!",
@@ -708,13 +708,13 @@
       ],
       "sentences": [
         "Hurry up, we are late!",
-        "It's up to you.",
-        "Make yourself at home.",
+        "Excuse me, where is the library?",
+        "Good luck in your exam!",
         "See you later, alligator!",
         "Just a minute, I'm coming!",
         "Never mind, it's not important.",
         "Watch out, there's a car!",
-        "Fingers crossed for your exam!",
+        "Well done, you won!",
         "No worries, it happens to everyone."
       ]
     }

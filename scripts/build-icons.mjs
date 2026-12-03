@@ -73,8 +73,10 @@ if (process.argv[1] === import.meta.filename) {
   fs.mkdirSync(OUT_UI, { recursive: true });
   const missing = [];
   for (const e of usedEmoji()) {
-    const file = path.join(TWEMOJI, codepoints(e) + ".svg");
-    if (fs.existsSync(file)) fs.copyFileSync(file, path.join(OUT_EMOJI, codepoints(e) + ".svg"));
+    // Twemoji keeps the FE0F selector in some file names (e.g. 1f468-200d-2695-fe0f); we store without it.
+    const candidates = [codepoints(e), codepoints(e) + "-fe0f"];
+    const found = candidates.map((c) => path.join(TWEMOJI, c + ".svg")).find((f) => fs.existsSync(f));
+    if (found) fs.copyFileSync(found, path.join(OUT_EMOJI, codepoints(e) + ".svg"));
     else missing.push(e);
   }
   for (const name of UI_ICONS) {

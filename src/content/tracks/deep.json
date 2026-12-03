@@ -5,12 +5,1153 @@
   "description": "Less common words, phrasal verbs and idioms",
   "worlds": [
     {
+      "id": "dpfeelings",
+      "title": "Deep feelings",
+      "description": "Emotions beyond happy and sad: thrilled, frustrated, grateful, homesick…",
+      "icon": "💭",
+      "color": "#1f7a8c",
+      "cefr": "B1",
+      "wordsOnly": true,
+      "topic": "People",
+      "words": [
+        {
+          "word": "thrilled",
+          "clue": "Extremely pleased and excited."
+        },
+        {
+          "word": "frustrated",
+          "clue": "Annoyed because you can't do what you want."
+        },
+        {
+          "word": "anxious",
+          "clue": "Very worried about what might happen."
+        },
+        {
+          "word": "grateful",
+          "clue": "Wanting to say thank you to someone."
+        },
+        {
+          "word": "jealous",
+          "clue": "Unhappy because someone has something you want."
+        },
+        {
+          "word": "lonely",
+          "clue": "Sad because you have no friends with you."
+        },
+        {
+          "word": "homesick",
+          "clue": "Sad because you are far from your family and house."
+        },
+        {
+          "word": "ashamed",
+          "clue": "Feeling bad because you did something wrong."
+        },
+        {
+          "word": "overwhelmed",
+          "clue": "Feeling there is too much to do or feel at once."
+        },
+        {
+          "word": "hopeful",
+          "clue": "Believing that something good will happen."
+        },
+        {
+          "word": "curious",
+          "clue": "Wanting to know or learn about something."
+        },
+        {
+          "word": "confident",
+          "clue": "Sure that you can do something well."
+        },
+        {
+          "word": "upset",
+          "clue": "Unhappy and worried because something went wrong."
+        },
+        {
+          "word": "calm",
+          "clue": "Quiet and relaxed, not nervous."
+        }
+      ],
+      "grammar": [
+        {
+          "sentence": "She felt ___ of her little brother's new bike.",
+          "answer": "jealous",
+          "distractors": ["grateful", "calm"],
+          "tip": "Jealous of = wanting what someone else has."
+        },
+        {
+          "sentence": "I'm really ___ for your help.",
+          "answer": "grateful",
+          "distractors": ["lonely", "ashamed"],
+          "tip": "Grateful for = thankful."
+        },
+        {
+          "sentence": "He was ___ of what he had said.",
+          "answer": "ashamed",
+          "distractors": ["thrilled", "hopeful"],
+          "tip": "Ashamed of something you did wrong."
+        },
+        {
+          "sentence": "I get ___ when my computer is too slow.",
+          "answer": "frustrated",
+          "distractors": ["confident", "curious"],
+          "tip": "Frustrated = annoyed because you can't do it."
+        },
+        {
+          "sentence": "After a week at camp, she was a bit ___.",
+          "answer": "homesick",
+          "distractors": ["overwhelmed", "jealous"],
+          "tip": "Homesick = missing home."
+        },
+        {
+          "sentence": "Don't worry, try to stay ___.",
+          "answer": "calm",
+          "distractors": ["anxious", "upset"],
+          "tip": "Stay calm = stay relaxed."
+        },
+        {
+          "sentence": "I feel ___ about the exam. I've studied a lot!",
+          "answer": "confident",
+          "distractors": ["ashamed", "lonely"],
+          "tip": "Confident = sure you can do it."
+        },
+        {
+          "sentence": "We were ___ to hear that we had won.",
+          "answer": "thrilled",
+          "distractors": ["upset", "frustrated"],
+          "tip": "Thrilled = extremely pleased."
+        },
+        {
+          "sentence": "The baby is ___ about everything around her.",
+          "answer": "curious",
+          "distractors": ["grateful", "ashamed"],
+          "tip": "Curious about = wanting to know."
+        },
+        {
+          "sentence": "So much homework! I feel totally ___.",
+          "answer": "overwhelmed",
+          "distractors": ["calm", "hopeful"],
+          "tip": "Overwhelmed = too much at once."
+        }
+      ],
+      "sentences": [
+        "I am really grateful for your help.",
+        "She felt homesick at summer camp.",
+        "He was thrilled with his present.",
+        "Try to stay calm before the exam.",
+        "I get frustrated when I lose.",
+        "They were curious about the old house.",
+        "She is confident about her English.",
+        "Don't be jealous of your friends."
+      ]
+    },
+    {
+      "id": "dphealth",
+      "title": "Body & health",
+      "description": "Body parts and what to say at the doctor's",
+      "icon": "🩹",
+      "color": "#c0394b",
+      "cefr": "B1",
+      "wordsOnly": true,
+      "topic": "People",
+      "words": [
+        {
+          "word": "ankle",
+          "clue": "The joint between your foot and your leg."
+        },
+        {
+          "word": "wrist",
+          "clue": "The joint between your hand and your arm."
+        },
+        {
+          "word": "elbow",
+          "clue": "The middle part of your arm where it bends."
+        },
+        {
+          "word": "knee",
+          "clue": "The middle part of your leg where it bends."
+        },
+        {
+          "word": "shoulder",
+          "clue": "Where your arm joins your body."
+        },
+        {
+          "word": "throat",
+          "clue": "The inside of your neck, where food goes down."
+        },
+        {
+          "word": "sprain",
+          "clue": "Hurt a joint by twisting it."
+        },
+        {
+          "word": "bruise",
+          "clue": "A blue or purple mark on your skin after a hit."
+        },
+        {
+          "word": "rash",
+          "clue": "Red spots on the skin."
+        },
+        {
+          "word": "fever",
+          "clue": "A very high body temperature."
+        },
+        {
+          "word": "plaster",
+          "clue": "A small sticky strip you put on a cut."
+        },
+        {
+          "word": "crutches",
+          "clue": "Two sticks that help you walk when your leg is hurt."
+        },
+        {
+          "word": "cough",
+          "clue": "Push air out of your throat with a loud noise."
+        },
+        {
+          "word": "sneeze",
+          "clue": "Air comes out of your nose suddenly: atchoo!"
+        }
+      ],
+      "grammar": [
+        {
+          "sentence": "I ___ my ankle playing football.",
+          "answer": "sprained",
+          "distractors": ["sprain", "spraining"],
+          "tip": "Past simple: sprained."
+        },
+        {
+          "sentence": "What's the ___ with you? — I've got a sore throat.",
+          "answer": "matter",
+          "distractors": ["problem", "wrong"],
+          "tip": "What's the matter? = What's wrong?"
+        },
+        {
+          "sentence": "She has ___ a cold for three days.",
+          "answer": "had",
+          "distractors": ["has", "have"],
+          "tip": "Present perfect: has had."
+        },
+        {
+          "sentence": "You should ___ in bed and rest.",
+          "answer": "stay",
+          "distractors": ["staying", "to stay"],
+          "tip": "Should + base verb."
+        },
+        {
+          "sentence": "My knee ___ when I run.",
+          "answer": "hurts",
+          "distractors": ["hurt", "hurting"],
+          "tip": "It hurts (he/she/it + s)."
+        },
+        {
+          "sentence": "I fell over and got a big ___ on my leg.",
+          "answer": "bruise",
+          "distractors": ["fever", "cough"],
+          "tip": "A blue mark after a hit = bruise."
+        },
+        {
+          "sentence": "He needs ___ because he broke his leg.",
+          "answer": "crutches",
+          "distractors": ["plasters", "sneezes"],
+          "tip": "Crutches help you walk."
+        },
+        {
+          "sentence": "Put a ___ on that cut.",
+          "answer": "plaster",
+          "distractors": ["rash", "crutch"],
+          "tip": "A sticky strip for cuts."
+        },
+        {
+          "sentence": "She's got a high ___. Call the doctor.",
+          "answer": "fever",
+          "distractors": ["bruise", "elbow"],
+          "tip": "Fever = high temperature."
+        },
+        {
+          "sentence": "Cover your mouth when you ___.",
+          "answer": "cough",
+          "distractors": ["coughs", "coughing"],
+          "tip": "When you + base verb."
+        }
+      ],
+      "sentences": [
+        "I sprained my ankle yesterday.",
+        "What's the matter with you?",
+        "My throat hurts a lot.",
+        "You should stay in bed today.",
+        "She has got a high fever.",
+        "Put a plaster on your knee.",
+        "He walks with crutches now.",
+        "Cover your mouth when you sneeze."
+      ]
+    },
+    {
+      "id": "dpjobs",
+      "title": "Jobs",
+      "description": "What people do at work and where they work",
+      "icon": "👩‍🔬",
+      "color": "#3a6ea5",
+      "cefr": "A2",
+      "wordsOnly": false,
+      "topic": "People",
+      "words": [
+        {
+          "word": "firefighter",
+          "clue": "This person puts out fires.",
+          "picture": "👩‍🚒"
+        },
+        {
+          "word": "doctor",
+          "clue": "This person helps sick people get better.",
+          "picture": "👨‍⚕️"
+        },
+        {
+          "word": "chef",
+          "clue": "This person cooks in a restaurant.",
+          "picture": "👩‍🍳"
+        },
+        {
+          "word": "mechanic",
+          "clue": "This person repairs cars.",
+          "picture": "👨‍🔧"
+        },
+        {
+          "word": "farmer",
+          "clue": "This person grows food and looks after animals.",
+          "picture": "👩‍🌾"
+        },
+        {
+          "word": "teacher",
+          "clue": "This person helps students learn at school.",
+          "picture": "👩‍🏫"
+        },
+        {
+          "word": "pilot",
+          "clue": "This person flies planes.",
+          "picture": "👨‍✈️"
+        },
+        {
+          "word": "police officer",
+          "clue": "This person protects people and catches thieves.",
+          "picture": "👮"
+        },
+        {
+          "word": "builder",
+          "clue": "This person makes houses and buildings.",
+          "picture": "👷"
+        },
+        {
+          "word": "hairdresser",
+          "clue": "This person cuts and styles hair.",
+          "picture": "💇"
+        },
+        {
+          "word": "scientist",
+          "clue": "This person does experiments in a lab.",
+          "picture": "👩‍🔬"
+        },
+        {
+          "word": "artist",
+          "clue": "This person paints and draws.",
+          "picture": "👨‍🎨"
+        }
+      ],
+      "grammar": [
+        {
+          "sentence": "My mum ___ in a hospital.",
+          "answer": "works",
+          "distractors": ["work", "working"],
+          "tip": "She → works."
+        },
+        {
+          "sentence": "A pilot ___ planes.",
+          "answer": "flies",
+          "distractors": ["fly", "flys"],
+          "tip": "fly → flies (consonant + y)."
+        },
+        {
+          "sentence": "What ___ your dad do? — He's a mechanic.",
+          "answer": "does",
+          "distractors": ["do", "is"],
+          "tip": "What does he/she do? = What's their job?"
+        },
+        {
+          "sentence": "I want ___ a vet when I grow up.",
+          "answer": "to be",
+          "distractors": ["be", "being"],
+          "tip": "Want + to + verb."
+        },
+        {
+          "sentence": "She's ___ engineer.",
+          "answer": "an",
+          "distractors": ["a", "the"],
+          "tip": "an before a vowel sound."
+        },
+        {
+          "sentence": "Firefighters are very ___.",
+          "answer": "brave",
+          "distractors": ["bravely", "bravery"],
+          "tip": "Adjective after are."
+        },
+        {
+          "sentence": "He has worked as a chef ___ ten years.",
+          "answer": "for",
+          "distractors": ["since", "during"],
+          "tip": "For + period of time."
+        },
+        {
+          "sentence": "Where ___ teachers work? — In schools.",
+          "answer": "do",
+          "distractors": ["does", "are"],
+          "tip": "Plural → do."
+        },
+        {
+          "sentence": "The doctor told me ___ more water.",
+          "answer": "to drink",
+          "distractors": ["drink", "drinking"],
+          "tip": "Tell somebody to do something."
+        },
+        {
+          "sentence": "Builders need to ___ a helmet.",
+          "answer": "wear",
+          "distractors": ["wears", "wearing"],
+          "tip": "Need to + base verb."
+        }
+      ],
+      "sentences": [
+        "My aunt is a firefighter.",
+        "What does your dad do?",
+        "I want to be a scientist.",
+        "The chef cooks delicious food.",
+        "A pilot flies planes all over the world.",
+        "She has been a teacher for ten years.",
+        "The mechanic is repairing our car.",
+        "Builders wear helmets at work."
+      ]
+    },
+    {
+      "id": "dpsport",
+      "title": "Sport",
+      "description": "Sports, play / go / do, and words for winning and losing",
+      "icon": "⚽",
+      "color": "#7a5c3e",
+      "cefr": "A2",
+      "wordsOnly": false,
+      "topic": "Sport & free time",
+      "words": [
+        {
+          "word": "football",
+          "clue": "Two teams kick a ball into a goal.",
+          "picture": "⚽"
+        },
+        {
+          "word": "basketball",
+          "clue": "You throw a ball through a high hoop.",
+          "picture": "🏀"
+        },
+        {
+          "word": "tennis",
+          "clue": "You hit a ball over a net with a racket.",
+          "picture": "🎾"
+        },
+        {
+          "word": "volleyball",
+          "clue": "Two teams hit a ball over a high net with their hands.",
+          "picture": "🏐"
+        },
+        {
+          "word": "table tennis",
+          "clue": "Ping-pong: you hit a small light ball with a little bat.",
+          "picture": "🏓"
+        },
+        {
+          "word": "badminton",
+          "clue": "You hit a shuttlecock over a net.",
+          "picture": "🏸"
+        },
+        {
+          "word": "boxing",
+          "clue": "Two people fight with big gloves.",
+          "picture": "🥊"
+        },
+        {
+          "word": "surfing",
+          "clue": "You ride the waves on a board.",
+          "picture": "🏄"
+        },
+        {
+          "word": "climbing",
+          "clue": "You go up rocks or walls with your hands and feet.",
+          "picture": "🧗"
+        },
+        {
+          "word": "cycling",
+          "clue": "Riding a bike as a sport.",
+          "picture": "🚴"
+        },
+        {
+          "word": "skiing",
+          "clue": "You slide down snowy mountains.",
+          "picture": "⛷️"
+        },
+        {
+          "word": "trophy",
+          "clue": "A cup you win for being the best.",
+          "picture": "🏆"
+        },
+        {
+          "word": "medal",
+          "clue": "A round prize you wear around your neck.",
+          "picture": "🏅"
+        }
+      ],
+      "grammar": [
+        {
+          "sentence": "We ___ football every Saturday.",
+          "answer": "play",
+          "distractors": ["go", "do"],
+          "tip": "Play + ball games."
+        },
+        {
+          "sentence": "Let's ___ surfing in the summer!",
+          "answer": "go",
+          "distractors": ["play", "do"],
+          "tip": "Go + sports ending in -ing."
+        },
+        {
+          "sentence": "She ___ karate twice a week.",
+          "answer": "does",
+          "distractors": ["plays", "goes"],
+          "tip": "Do + martial arts and individual activities."
+        },
+        {
+          "sentence": "Our team ___ the match 3–1!",
+          "answer": "won",
+          "distractors": ["win", "winned"],
+          "tip": "win → won (irregular)."
+        },
+        {
+          "sentence": "They ___ the final. They were so sad.",
+          "answer": "lost",
+          "distractors": ["lose", "losed"],
+          "tip": "lose → lost (irregular)."
+        },
+        {
+          "sentence": "Tennis is ___ than golf.",
+          "answer": "faster",
+          "distractors": ["more fast", "fastest"],
+          "tip": "Short adjective + -er."
+        },
+        {
+          "sentence": "Climbing is the ___ exciting sport for me.",
+          "answer": "most",
+          "distractors": ["more", "much"],
+          "tip": "Long adjective: the most…"
+        },
+        {
+          "sentence": "He scored a great ___.",
+          "answer": "goal",
+          "distractors": ["point", "medal"],
+          "tip": "In football you score a goal."
+        },
+        {
+          "sentence": "The ___ blew the whistle.",
+          "answer": "referee",
+          "distractors": ["player", "fan"],
+          "tip": "Referee = the person who controls the game."
+        },
+        {
+          "sentence": "Have you ever ___ skiing?",
+          "answer": "been",
+          "distractors": ["gone", "went"],
+          "tip": "Have you ever been + -ing?"
+        }
+      ],
+      "sentences": [
+        "We play basketball after school.",
+        "Let's go cycling on Sunday.",
+        "Our team won the trophy.",
+        "She does karate twice a week.",
+        "He scored the winning goal.",
+        "Have you ever been surfing?",
+        "They lost the final, but they played well.",
+        "Tennis is faster than golf."
+      ]
+    },
+    {
+      "id": "dpcooking",
+      "title": "Cooking",
+      "description": "Kitchen verbs: chop, stir, boil, fry, bake…",
+      "icon": "🍳",
+      "color": "#2e7d6b",
+      "cefr": "B1",
+      "wordsOnly": true,
+      "topic": "Sport & free time",
+      "words": [
+        {
+          "word": "chop",
+          "clue": "Cut food into small pieces with a knife."
+        },
+        {
+          "word": "stir",
+          "clue": "Move a spoon round and round in a pan."
+        },
+        {
+          "word": "boil",
+          "clue": "Heat water until it bubbles."
+        },
+        {
+          "word": "fry",
+          "clue": "Cook food in hot oil."
+        },
+        {
+          "word": "bake",
+          "clue": "Cook bread or cakes in the oven."
+        },
+        {
+          "word": "peel",
+          "clue": "Take the skin off a fruit or vegetable."
+        },
+        {
+          "word": "grate",
+          "clue": "Rub cheese against a tool to make tiny pieces."
+        },
+        {
+          "word": "slice",
+          "clue": "Cut something into thin, flat pieces."
+        },
+        {
+          "word": "whisk",
+          "clue": "Mix eggs or cream very fast."
+        },
+        {
+          "word": "pour",
+          "clue": "Make a liquid go from a jug into a glass."
+        },
+        {
+          "word": "melt",
+          "clue": "Make butter or chocolate turn liquid with heat."
+        },
+        {
+          "word": "recipe",
+          "clue": "Instructions to make a dish."
+        },
+        {
+          "word": "ingredients",
+          "clue": "All the foods you need to make a dish."
+        },
+        {
+          "word": "delicious",
+          "clue": "Very, very tasty."
+        }
+      ],
+      "grammar": [
+        {
+          "sentence": "First, ___ the onions into small pieces.",
+          "answer": "chop",
+          "distractors": ["pour", "whisk"],
+          "tip": "Chop = cut into small pieces."
+        },
+        {
+          "sentence": "___ the potatoes before you cook them.",
+          "answer": "Peel",
+          "distractors": ["Melt", "Stir"],
+          "tip": "Peel = take the skin off."
+        },
+        {
+          "sentence": "Keep ___ the soup so it doesn't burn.",
+          "answer": "stirring",
+          "distractors": ["stir", "stirred"],
+          "tip": "Keep + -ing."
+        },
+        {
+          "sentence": "The cake is ___ in the oven now.",
+          "answer": "being baked",
+          "distractors": ["baking been", "baked being"],
+          "tip": "Present continuous passive: is being + participle."
+        },
+        {
+          "sentence": "How ___ flour do we need?",
+          "answer": "much",
+          "distractors": ["many", "lot"],
+          "tip": "Flour can't be counted: how much."
+        },
+        {
+          "sentence": "___ the water until it boils.",
+          "answer": "Heat",
+          "distractors": ["Grate", "Slice"],
+          "tip": "Heat = make hot."
+        },
+        {
+          "sentence": "Can you ___ some cheese for the pasta?",
+          "answer": "grate",
+          "distractors": ["pour", "peel"],
+          "tip": "Grate cheese."
+        },
+        {
+          "sentence": "The chocolate will ___ if you leave it in the sun.",
+          "answer": "melt",
+          "distractors": ["fry", "whisk"],
+          "tip": "Melt = become liquid."
+        },
+        {
+          "sentence": "This soup tastes ___!",
+          "answer": "delicious",
+          "distractors": ["deliciously", "delicacy"],
+          "tip": "Taste + adjective."
+        },
+        {
+          "sentence": "Read the ___ before you start.",
+          "answer": "recipe",
+          "distractors": ["receipt", "ingredient"],
+          "tip": "Recipe = cooking instructions."
+        }
+      ],
+      "sentences": [
+        "First, chop the onions.",
+        "Keep stirring the sauce.",
+        "Bake the cake for thirty minutes.",
+        "Can you grate some cheese?",
+        "Pour the milk into a bowl.",
+        "Read the recipe carefully.",
+        "We need all the ingredients.",
+        "This soup tastes delicious!"
+      ]
+    },
+    {
+      "id": "dparts",
+      "title": "Music & arts",
+      "description": "Instruments, singing, theatre, painting and dance",
+      "icon": "🎭",
+      "color": "#8a4f7d",
+      "cefr": "A2",
+      "wordsOnly": false,
+      "topic": "Sport & free time",
+      "words": [
+        {
+          "word": "violin",
+          "clue": "A small string instrument you play with a bow.",
+          "picture": "🎻"
+        },
+        {
+          "word": "drums",
+          "clue": "You hit them with sticks to make a beat.",
+          "picture": "🥁"
+        },
+        {
+          "word": "trumpet",
+          "clue": "A metal instrument you blow into.",
+          "picture": "🎺"
+        },
+        {
+          "word": "saxophone",
+          "clue": "A curved metal instrument used in jazz.",
+          "picture": "🎷"
+        },
+        {
+          "word": "piano",
+          "clue": "A big instrument with black and white keys.",
+          "picture": "🎹"
+        },
+        {
+          "word": "microphone",
+          "clue": "You sing into it to make your voice louder.",
+          "picture": "🎤"
+        },
+        {
+          "word": "paintbrush",
+          "clue": "You use it to put colours on paper.",
+          "picture": "🖌️"
+        },
+        {
+          "word": "singer",
+          "clue": "A person who sings songs.",
+          "picture": "🧑‍🎤"
+        },
+        {
+          "word": "theatre",
+          "clue": "A place where actors perform plays.",
+          "picture": "🎭"
+        },
+        {
+          "word": "ballet",
+          "clue": "A graceful kind of dance on tiptoe.",
+          "picture": "🩰"
+        },
+        {
+          "word": "statue",
+          "clue": "A figure made of stone or metal.",
+          "picture": "🗿"
+        },
+        {
+          "word": "guitar",
+          "clue": "A string instrument with six strings.",
+          "picture": "🎸"
+        }
+      ],
+      "grammar": [
+        {
+          "sentence": "She plays ___ violin in the school orchestra.",
+          "answer": "the",
+          "distractors": ["a", "—"],
+          "tip": "Play the + instrument."
+        },
+        {
+          "sentence": "How long have you ___ the drums?",
+          "answer": "played",
+          "distractors": ["play", "playing"],
+          "tip": "Present perfect: have you played."
+        },
+        {
+          "sentence": "The actors ___ on stage right now.",
+          "answer": "are",
+          "distractors": ["is", "be"],
+          "tip": "Present continuous: are + -ing."
+        },
+        {
+          "sentence": "He's ___ at drawing than me.",
+          "answer": "better",
+          "distractors": ["gooder", "best"],
+          "tip": "good → better → best."
+        },
+        {
+          "sentence": "This painting was ___ by Picasso.",
+          "answer": "painted",
+          "distractors": ["paint", "painting"],
+          "tip": "Passive: was + participle."
+        },
+        {
+          "sentence": "I'd love ___ to a concert.",
+          "answer": "to go",
+          "distractors": ["go", "going"],
+          "tip": "Would love + to + verb."
+        },
+        {
+          "sentence": "She sings ___ beautifully!",
+          "answer": "so",
+          "distractors": ["such", "very much"],
+          "tip": "So + adverb."
+        },
+        {
+          "sentence": "We went to the ___ to see a play.",
+          "answer": "theatre",
+          "distractors": ["museum", "stadium"],
+          "tip": "Plays are in a theatre."
+        },
+        {
+          "sentence": "My brother is learning ___ the trumpet.",
+          "answer": "to play",
+          "distractors": ["play", "playing"],
+          "tip": "Learn + to + verb."
+        },
+        {
+          "sentence": "The ___ has a beautiful voice.",
+          "answer": "singer",
+          "distractors": ["piano", "drums"],
+          "tip": "A singer sings."
+        }
+      ],
+      "sentences": [
+        "She plays the violin very well.",
+        "How long have you played the drums?",
+        "We went to the theatre last night.",
+        "This painting was painted by Picasso.",
+        "I would love to go to a concert.",
+        "He is learning to play the trumpet.",
+        "The singer has a beautiful voice.",
+        "Ballet dancers dance on tiptoe."
+      ]
+    },
+    {
+      "id": "dpnature",
+      "title": "Nature & landscapes",
+      "description": "Cliffs, valleys, waterfalls and the words to describe them",
+      "icon": "🏔️",
+      "color": "#a65e1a",
+      "cefr": "B1",
+      "wordsOnly": true,
+      "topic": "Our world",
+      "words": [
+        {
+          "word": "cliff",
+          "clue": "A high, steep rock wall, often next to the sea."
+        },
+        {
+          "word": "valley",
+          "clue": "Low land between hills or mountains."
+        },
+        {
+          "word": "waterfall",
+          "clue": "Water falling from a high place."
+        },
+        {
+          "word": "cave",
+          "clue": "A big hole inside a mountain or under the ground."
+        },
+        {
+          "word": "coast",
+          "clue": "The land next to the sea."
+        },
+        {
+          "word": "stream",
+          "clue": "A small, narrow river."
+        },
+        {
+          "word": "meadow",
+          "clue": "A field of grass and wild flowers."
+        },
+        {
+          "word": "peak",
+          "clue": "The pointed top of a mountain."
+        },
+        {
+          "word": "desert",
+          "clue": "A very dry place with lots of sand."
+        },
+        {
+          "word": "glacier",
+          "clue": "A huge, slow river of ice."
+        },
+        {
+          "word": "volcano",
+          "clue": "A mountain that can throw out hot lava."
+        },
+        {
+          "word": "shore",
+          "clue": "The land along the edge of the sea or a lake."
+        },
+        {
+          "word": "steep",
+          "clue": "Going up or down very quickly, hard to climb."
+        },
+        {
+          "word": "breathtaking",
+          "clue": "So beautiful that it surprises you."
+        }
+      ],
+      "grammar": [
+        {
+          "sentence": "The view from the ___ of the mountain was amazing.",
+          "answer": "peak",
+          "distractors": ["valley", "cave"],
+          "tip": "The top of a mountain = peak."
+        },
+        {
+          "sentence": "The path is very ___. Be careful!",
+          "answer": "steep",
+          "distractors": ["breathtaking", "flat"],
+          "tip": "Steep = hard to go up."
+        },
+        {
+          "sentence": "We walked ___ the river to the waterfall.",
+          "answer": "along",
+          "distractors": ["across", "through"],
+          "tip": "Along = following the line of."
+        },
+        {
+          "sentence": "It's the ___ waterfall I've ever seen.",
+          "answer": "highest",
+          "distractors": ["higher", "most high"],
+          "tip": "Superlative: the highest."
+        },
+        {
+          "sentence": "The village is ___ in a green valley.",
+          "answer": "located",
+          "distractors": ["locating", "locate"],
+          "tip": "Be located = be in a place."
+        },
+        {
+          "sentence": "Bats live ___ caves.",
+          "answer": "in",
+          "distractors": ["on", "at"],
+          "tip": "In a cave."
+        },
+        {
+          "sentence": "The volcano ___ in 1980.",
+          "answer": "erupted",
+          "distractors": ["erupts", "has erupted"],
+          "tip": "1980 = finished time: past simple."
+        },
+        {
+          "sentence": "You can't drink the water ___ it's from a clean stream.",
+          "answer": "unless",
+          "distractors": ["if", "because"],
+          "tip": "Unless = if not."
+        },
+        {
+          "sentence": "The ___ is melting because of climate change.",
+          "answer": "glacier",
+          "distractors": ["desert", "meadow"],
+          "tip": "Glaciers are rivers of ice."
+        },
+        {
+          "sentence": "The sunset over the coast was ___.",
+          "answer": "breathtaking",
+          "distractors": ["steep", "narrow"],
+          "tip": "Breathtaking = amazingly beautiful."
+        }
+      ],
+      "sentences": [
+        "The view from the peak was breathtaking.",
+        "We walked along the coast.",
+        "The path to the cave is very steep.",
+        "A small stream runs through the valley.",
+        "Cows are eating grass in the meadow.",
+        "The glacier is melting slowly.",
+        "That volcano erupted many years ago.",
+        "We had a picnic by the waterfall."
+      ]
+    },
+    {
+      "id": "dpspace",
+      "title": "Space",
+      "description": "Planets, stars, rockets and astronauts",
+      "icon": "🚀",
+      "color": "#33608c",
+      "cefr": "A2",
+      "wordsOnly": false,
+      "topic": "Our world",
+      "words": [
+        {
+          "word": "rocket",
+          "clue": "It takes astronauts into space.",
+          "picture": "🚀"
+        },
+        {
+          "word": "satellite",
+          "clue": "A machine that goes round the Earth.",
+          "picture": "🛰️"
+        },
+        {
+          "word": "moon",
+          "clue": "It goes round the Earth and shines at night.",
+          "picture": "🌕"
+        },
+        {
+          "word": "comet",
+          "clue": "An icy ball with a long bright tail.",
+          "picture": "☄️"
+        },
+        {
+          "word": "planet",
+          "clue": "Saturn and Mars are examples of this.",
+          "picture": "🪐"
+        },
+        {
+          "word": "star",
+          "clue": "A ball of burning gas far away in the sky.",
+          "picture": "⭐"
+        },
+        {
+          "word": "galaxy",
+          "clue": "A huge group of millions of stars.",
+          "picture": "🌌"
+        },
+        {
+          "word": "astronaut",
+          "clue": "A person who travels into space.",
+          "picture": "👩‍🚀"
+        },
+        {
+          "word": "telescope",
+          "clue": "You use it to see things that are very far away.",
+          "picture": "🔭"
+        },
+        {
+          "word": "Earth",
+          "clue": "The planet we live on.",
+          "picture": "🌍"
+        },
+        {
+          "word": "Sun",
+          "clue": "The star that gives us light and heat.",
+          "picture": "☀️"
+        },
+        {
+          "word": "shooting star",
+          "clue": "A bright light that crosses the night sky very fast.",
+          "picture": "🌠"
+        }
+      ],
+      "grammar": [
+        {
+          "sentence": "The Earth goes ___ the Sun.",
+          "answer": "round",
+          "distractors": ["over", "into"],
+          "tip": "Go round = orbit."
+        },
+        {
+          "sentence": "Neil Armstrong ___ on the Moon in 1969.",
+          "answer": "walked",
+          "distractors": ["walks", "has walked"],
+          "tip": "1969 = past simple."
+        },
+        {
+          "sentence": "Jupiter is the ___ planet in our solar system.",
+          "answer": "biggest",
+          "distractors": ["bigger", "most big"],
+          "tip": "big → biggest."
+        },
+        {
+          "sentence": "Astronauts ___ special suits in space.",
+          "answer": "wear",
+          "distractors": ["wears", "wearing"],
+          "tip": "They → wear."
+        },
+        {
+          "sentence": "Will people live on Mars one day? — I think they ___.",
+          "answer": "will",
+          "distractors": ["do", "are"],
+          "tip": "Prediction: will."
+        },
+        {
+          "sentence": "You can see the stars ___ a telescope.",
+          "answer": "with",
+          "distractors": ["by", "of"],
+          "tip": "See with a telescope."
+        },
+        {
+          "sentence": "There ___ eight planets in our solar system.",
+          "answer": "are",
+          "distractors": ["is", "be"],
+          "tip": "Eight planets = plural."
+        },
+        {
+          "sentence": "The rocket is going to ___ off at noon.",
+          "answer": "take",
+          "distractors": ["took", "taking"],
+          "tip": "Take off = leave the ground."
+        },
+        {
+          "sentence": "Look! A shooting star! Make a ___.",
+          "answer": "wish",
+          "distractors": ["dream", "hope"],
+          "tip": "Make a wish."
+        },
+        {
+          "sentence": "Mars is ___ from the Sun than the Earth.",
+          "answer": "farther",
+          "distractors": ["farest", "more far"],
+          "tip": "far → farther."
+        }
+      ],
+      "sentences": [
+        "The Earth goes round the Sun.",
+        "The rocket takes off at noon.",
+        "Jupiter is the biggest planet.",
+        "Astronauts wear special suits.",
+        "I saw a shooting star last night.",
+        "We looked at the Moon with a telescope.",
+        "There are eight planets in our solar system.",
+        "One day people will live on Mars."
+      ]
+    },
+    {
       "id": "dpbabies",
       "title": "Animal families",
       "description": "Babies, males and females: calf, foal, ewe, drake…",
       "icon": "🐣",
-      "color": "#8a4f7d",
-      "cefr": "A2",
+      "color": "#1f7a8c",
+      "cefr": "B1",
       "wordsOnly": true,
       "words": [
         {
@@ -149,15 +1290,16 @@
         "The mare is feeding her foal.",
         "Our cat had four kittens.",
         "The ram has big curly horns."
-      ]
+      ],
+      "topic": "Animals & the farm"
     },
     {
       "id": "dpbody",
       "title": "Animal bodies",
       "description": "Hooves, mane, snout, udder, fleece…",
       "icon": "🐴",
-      "color": "#a65e1a",
-      "cefr": "B1",
+      "color": "#c0394b",
+      "cefr": "B2",
       "wordsOnly": true,
       "words": [
         {
@@ -288,15 +1430,16 @@
         "Birds have feathers and a beak.",
         "The dog gave me its paw.",
         "The wild boar has sharp tusks."
-      ]
+      ],
+      "topic": "Animals & the farm"
     },
     {
       "id": "dpgroups",
       "title": "Groups of animals",
       "description": "Collective nouns: a herd, a flock, a litter, a swarm…",
       "icon": "🐑",
-      "color": "#33608c",
-      "cefr": "B1",
+      "color": "#3a6ea5",
+      "cefr": "B2",
       "wordsOnly": true,
       "words": [
         {
@@ -419,15 +1562,16 @@
         "The hen is sitting on a clutch of eggs.",
         "A pack of dogs ran across the field.",
         "A school of fish swam past us."
-      ]
+      ],
+      "topic": "Animals & the farm"
     },
     {
       "id": "dptools",
       "title": "Machines & tools",
       "description": "Tractors, spanners, ladders: the workshop and the farm",
       "icon": "🧰",
-      "color": "#1f7a8c",
-      "cefr": "A2",
+      "color": "#7a5c3e",
+      "cefr": "B1",
       "wordsOnly": false,
       "words": [
         {
@@ -562,14 +1706,15 @@
         "We need to fix the flat tyre.",
         "Put the tools away in the toolbox.",
         "Grandpa chops wood with an axe."
-      ]
+      ],
+      "topic": "Animals & the farm"
     },
     {
       "id": "dpphrasal",
       "title": "Phrasal verbs on the farm",
       "description": "Let out, round up, chase after, look after…",
       "icon": "🧲",
-      "color": "#c0394b",
+      "color": "#2e7d6b",
       "cefr": "B1",
       "wordsOnly": true,
       "words": [
@@ -699,15 +1844,16 @@
         "Shut the hens in before night.",
         "The farmer chased after the goat.",
         "Hop on the trailer, let's go!"
-      ]
+      ],
+      "topic": "Animals & the farm"
     },
     {
       "id": "dpidioms",
       "title": "Animal idioms",
       "description": "Expressions that don't mean what they say!",
       "icon": "🐷",
-      "color": "#3a6ea5",
-      "cefr": "B1",
+      "color": "#8a4f7d",
+      "cefr": "B2",
       "wordsOnly": true,
       "words": [
         {
@@ -836,7 +1982,9 @@
         "We could talk till the cows come home.",
         "He is the black sheep of the family.",
         "Make hay while the sun shines!"
-      ]
+      ],
+      "topic": "Animals & the farm"
     }
-  ]
+  ],
+  "topics": ["People", "Sport & free time", "Our world", "Animals & the farm"]
 }

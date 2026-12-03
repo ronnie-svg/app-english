@@ -113,7 +113,7 @@ export function sanitizeProfile(raw, fallbackId) {
     shields: int(raw.shields, 2),
     frozen: (Array.isArray(raw.frozen) ? raw.frozen : []).map(date).filter(Boolean).slice(-30),
     seen,
-    track: TRACK_IDS.has(raw.track) ? raw.track : "school",
+    track: TRACK_IDS.has(raw.track) && raw.track !== "class" ? raw.track : "school", // "class" was merged into "school"
     speed: SPEEDS.has(raw.speed) ? raw.speed : "normal",
   };
 }

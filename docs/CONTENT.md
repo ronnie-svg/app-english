@@ -43,10 +43,26 @@ Reglas (los tests las comprueban):
 - Mínimo **3 frases** para el juego Sentences.
 - `cefr` es opcional en los mundos de School (heredan el del nivel).
 
-## Añadir el mundo "My class" (libro del colegio)
+## Pestaña "My class" (libro del colegio)
 
-1. Crea `src/content/tracks/class.json` con la misma forma que `everyday.json` y una unidad por tema del libro.
-2. En `src/core/content.js`, impórtalo y haz que `trackWorlds(profile, "class")` devuelva sus mundos (ahora devuelve `[]` y la app muestra "coming soon").
-3. `npm test` y `npm run dev` para comprobarlo.
+"My class" es el apartado del curso de cada niño (internamente, el _track_ `school`). Ahora muestra los temas típicos de su nivel MCER (`levels/*.json`). Para meter su libro:
 
-Si cada niño usa un libro distinto, lo natural es un fichero por libro (`class-open-up-5.json`, `class-active-minds-1.json`) y guardar en el perfil qué libro usa.
+1. Crea `src/content/class/<libro>.json` (por ejemplo `open-up-5.json`) con la forma de un nivel: una lista `worlds`, un mundo por unidad del libro.
+2. En `src/core/content.js`, impórtalo y haz que `trackWorlds(profile, "school")` devuelva los mundos del libro del niño (guarda en el perfil qué libro usa) y, si no tiene libro, los del nivel.
+3. `npm run icons`, `npm test` y `npm run dev` para comprobarlo.
+
+## Pestaña "Deep words": temas
+
+Cada mundo de `tracks/deep.json` lleva un `topic`, y la lista `topics` fija el orden de los grupos en pantalla (People, Sport & free time, Our world, Animals & the farm). Para un tema nuevo, añádelo a `topics`.
+
+## Cómo decidir el nivel (MCER) de un mundo
+
+El nivel de un mundo es el de sus palabras **más difíciles**, no el de la media. Criterio orientativo (basado en el English Vocabulary Profile):
+
+- **A1**: objetos y acciones de cada día, cosas que se pueden dibujar (_apple, bed, park_).
+- **A2**: rutinas, lugares, profesiones, deportes, phrasal verbs muy comunes (_get up, put on_), expresiones de cortesía (_Excuse me, Good luck_).
+- **B1**: emociones matizadas (_frustrated, relieved_), salud, cocina, naturaleza, phrasal verbs menos obvios.
+- **B2**: idioms y expresiones hechas (_over the moon, raining cats and dogs, hold your horses_), vocabulario especializado (_udder, gaggle, spanner_).
+- **C1–C2**: registro formal, conectores avanzados, idioms poco transparentes.
+
+No metas idioms en mundos A1–A2. Las misiones nunca mandan a un niño a un mundo por encima de su nivel; esos mundos se ven en las pestañas con la etiqueta _challenge_.

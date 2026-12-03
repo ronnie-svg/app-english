@@ -97,10 +97,13 @@ describe("player rank", () => {
 });
 
 describe("level-appropriate missions", () => {
-  it("never sends an A1 player to B1 or harder extra worlds", () => {
-    const p = player();
-    const levels = new Set(playableWorlds(p).map(cefrOf));
-    expect([...levels].every((l) => l === "A1" || l === "A2")).toBe(true);
+  it("never sends a player to extra worlds above their level", () => {
+    const order = ["A1", "A2", "B1", "B2", "C1", "C2"];
+    for (const level of Object.keys(LEVELS)) {
+      const p = { ...player(), level };
+      const mine = order.indexOf(LEVELS[level].cefr);
+      expect(playableWorlds(p).every((w) => order.indexOf(cefrOf(w)) <= mine)).toBe(true);
+    }
   });
 
   it("gives a C2 player only their own school worlds plus fitting extras", () => {

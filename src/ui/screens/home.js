@@ -12,6 +12,7 @@ import {
   worldById,
   cefrOf,
   levelGap,
+  DEEP_TOPICS,
 } from "../../core/content.js";
 import { GAMES, gameById, MAZE_SPEEDS } from "../../core/catalog.js";
 import { liveStreak, missions, nextUp, badges, rankOf, stat, worldStars } from "../../core/progress.js";
@@ -108,15 +109,22 @@ const worldsSection = (p) => {
   const lvl = levelOf(p);
   const intro =
     track === "school"
-      ? `Topics usually taught at school for your level: <b>${lvl.cefr}</b> (${lvl.course}).`
+      ? `Your school year: <b>${lvl.cefr}</b> (${lvl.course}). For now you have the topics usually taught at this level. When we add your English book, its units will appear here.`
       : TRACK_INTRO[track] || "";
+  const worlds = trackWorlds(p, track);
+  const tiles =
+    track === "deep" && DEEP_TOPICS.length
+      ? DEEP_TOPICS.map(
+          (topic) =>
+            `<h3 class="topic">${esc(topic)}</h3><div class="units">${worlds
+              .map((w, i) => (w.topic === topic ? worldTile(p, w, i) : ""))
+              .join("")}</div>`,
+        ).join("")
+      : `<div class="units">${worlds.map((w, i) => worldTile(p, w, i)).join("")}</div>`;
   return `<h2 style="margin-top:18px">Choose a world</h2>
   <div class="tabs" role="tablist">${TRACKS.map((t) => `<button role="tab" class="tabb${track === t.id ? " on" : ""}" aria-selected="${track === t.id}" data-t="${t.id}">${ui(t.icon)}${t.title}</button>`).join("")}</div>
   <p class="note" style="margin:6px 0 0">${intro}</p>
-  ${track === "class" ? `<div class="empty"><span>${ui("book-open-text")}</span><h3>Your class world is coming soon</h3><p>Here you will play with the exact words and grammar from your English book at school, for example ${esc(lvl.books)}.</p></div>` : ""}
-  <div class="units">${trackWorlds(p, track)
-    .map((w, i) => worldTile(p, w, i))
-    .join("")}</div>`;
+  ${tiles}`;
 };
 
 const badgesSection = (p) =>

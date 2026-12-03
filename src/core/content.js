@@ -20,16 +20,18 @@ export const EVERYDAY = everyday.worlds;
 export const DEEP = deep.worlds;
 
 /** Tabs on the home screen. "class" is reserved for the child's own school book. */
+// "school" is the "My class" tab: the child's school year. Today it shows the topics usually
+// taught at their CEFR level; when we add their English book, its units go here (docs/CONTENT.md).
 export const TRACKS = [
-  { id: "school", title: "School", icon: "backpack" },
+  { id: "school", title: "My class", icon: "book-open-text" },
   { id: "every", title: everyday.title, icon: "chats-circle" },
   { id: "deep", title: deep.title, icon: "magnifying-glass" },
-  { id: "class", title: "My class", icon: "book-open-text" },
 ];
+export const DEEP_TOPICS = deep.topics || [];
 
 export const TRACK_INTRO = {
   every: "Real English for real life: home, feelings, weather and phrases people use every day.",
-  deep: "Go deeper: less common words, animal families, phrasal verbs and idioms.",
+  deep: "Go deeper: feelings, health, jobs, sport, cooking, the arts, nature, space and the farm.",
 };
 
 const ALL_WORLDS = [...Object.values(LEVELS).flatMap((l) => l.worlds), ...EVERYDAY, ...DEEP];
@@ -40,7 +42,6 @@ export const levelOf = (profile) => LEVELS[profile.level] || LEVELS[DEFAULT_LEVE
 export function trackWorlds(profile, trackId) {
   if (trackId === "every") return EVERYDAY;
   if (trackId === "deep") return DEEP;
-  if (trackId === "class") return [];
   return levelOf(profile).worlds;
 }
 
@@ -50,11 +51,15 @@ const rankOf = (cefr) => CEFR_ORDER.indexOf(cefr);
 /** How many CEFR levels a world is above (+) or below (−) the player. */
 export const levelGap = (profile, world) => rankOf(cefrOf(world)) - rankOf(levelOf(profile).cefr);
 
-/** True if an extra world fits the player: up to one level above theirs, and not far below. */
+/**
+ * True if an extra world fits the player: never above their level, and not far below.
+ * Harder worlds are still visible in the tabs (tagged "challenge"), but missions and
+ * suggestions only use worlds at the child's level.
+ */
 export const fitsLevel = (profile, world) => {
   const mine = rankOf(levelOf(profile).cefr);
   const its = rankOf(world.cefr);
-  return its <= mine + 1 && its >= mine - 2;
+  return its <= mine && its >= mine - 2;
 };
 
 /** Worlds used for missions and suggestions: their school level + extra worlds that fit them. */
