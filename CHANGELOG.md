@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.4.0 — 2026-12-03 (temas y niveles)
+
+- **Deep words** con 8 mundos nuevos agrupados por temas: _People_ (feelings, health, jobs), _Sport & free time_ (sport, cooking, music & arts), _Our world_ (nature, space) y _Animals & the farm_.
+- **School** y **My class** son ahora una sola pestaña, _My class_: el curso del niño, preparada para meter su libro.
+- Revisión de niveles MCER: _Feelings in depth_, _Baby animals_ y _Tools_ pasan a B1; _Animal body_, _Animal groups_ e _Idioms_ a B2; _Around the house_ a A2.
+- Fuera los idioms y expresiones B1–B2 de los mundos A1–A2 (_Weather_, _Everyday phrases_, _Music & arts_).
+- Las misiones y sugerencias ya no mandan a mundos por encima del nivel del niño; esos se ven con la etiqueta _challenge_.
+- Guía para decidir niveles en `docs/CONTENT.md`.
+
 ## 1.3.0 — 2026-12-03 (nuevo diseño)
 
 - Paleta **Itsasoa** (mar Cantábrico): cabecera azul marino, montes verde azulado, fondos espuma, acentos coral y arena. Nuevos colores para los 30 mundos y los 5 juegos, todos con contraste AA.
