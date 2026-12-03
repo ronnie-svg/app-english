@@ -14,7 +14,7 @@
       "title": "My day",
       "description": "Daily routines, telling the time, always / usually / never",
       "icon": "⏰",
-      "color": "#3172d9",
+      "color": "#1f7a8c",
       "wordsOnly": false,
       "words": [
         {
@@ -156,7 +156,7 @@
       "title": "My town",
       "description": "Places in town, directions, there is / there are",
       "icon": "🏙️",
-      "color": "#b85832",
+      "color": "#c0394b",
       "wordsOnly": false,
       "words": [
         {
@@ -298,7 +298,7 @@
       "title": "Food",
       "description": "Food, some / any, how many / how much",
       "icon": "🍎",
-      "color": "#1f8353",
+      "color": "#3a6ea5",
       "wordsOnly": false,
       "words": [
         {
@@ -440,7 +440,7 @@
       "title": "Christmas",
       "description": "Christmas words, can, present continuous",
       "icon": "🎄",
-      "color": "#d62839",
+      "color": "#7a5c3e",
       "wordsOnly": false,
       "words": [
         {

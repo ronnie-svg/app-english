@@ -3,6 +3,8 @@
 // "ResizeObserver loop…", common when the page is embedded and resized while
 // scrolling) and errors coming from other scripts are ignored.
 
+import { emo } from "./icons.js";
+
 let shown = false;
 
 const HARMLESS = [/ResizeObserver loop/i, /^Script error\.?$/i, /Non-Error promise rejection/i];
@@ -23,7 +25,7 @@ export function showError(err, goHome) {
   const d = document.createElement("div");
   d.className = "modal";
   d.innerHTML = `<div class="sheet" role="alertdialog" aria-modal="true" aria-labelledby="eh" style="--c:#ff5a36">
-    <span class="medal2">🙈</span>
+    <span class="medal2">${emo("🙈")}</span>
     <h2 id="eh" style="margin:6px 0 10px!important">Oops! Something went wrong</h2>
     <p>Don't worry, your points and your streak are safe.</p>
     <p class="row" style="justify-content:center"><button class="btn tom big" id="errHome">Back to start</button><button class="btn ghost" id="errReload">Reload</button></p></div>`;

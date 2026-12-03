@@ -53,6 +53,12 @@ docs/                     Arquitectura y guía de contenido
 
 Más detalle en [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md). Para añadir palabras o mundos: [docs/CONTENT.md](docs/CONTENT.md).
 
+## Créditos
+
+- Dibujos (avatares, mundos, palabras, medallas): [Twemoji](https://github.com/jdecked/twemoji) © Twitter, Inc. y colaboradores, licencia CC BY 4.0. Se copian a `src/assets/emoji` con `npm run icons`.
+- Iconos de interfaz: [Phosphor Icons](https://phosphoricons.com), licencia MIT (`src/assets/ui`).
+- Fuentes: Baloo 2 y Nunito (SIL Open Font License), vía Fontsource.
+
 ## Privacidad
 
 Solo se guarda un **apodo**, un **dibujo** y el **progreso del juego**. No hay nombres reales, edades, correos ni cuentas. Los datos viven en el navegador (localStorage). Ver la sección de privacidad en la documentación de arquitectura antes de añadir cuentas o un servidor.

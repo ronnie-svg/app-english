@@ -12,6 +12,7 @@ import { finish } from "../ui/screens/result.js";
 import { gameShell } from "./shell.js";
 import { createTracker } from "./tracker.js";
 import { questionSeconds, speedLevel } from "./speedrunTiming.js";
+import { emo } from "../ui/icons.js";
 
 const GAME_MS = 60000;
 const PENALTY_MS = 2000;
@@ -87,7 +88,7 @@ export function playSpeedRun(world) {
     T.qEnd = Date.now() + T.qDur * 1000;
     T.lock = false;
     if (textMode) $("#pic").innerHTML = `<span class="deftext">${esc(w.clue)}</span>`;
-    else $("#pic").textContent = w.picture;
+    else $("#pic").innerHTML = emo(w.picture, { label: "picture" });
     $("#wd").textContent = shown.word;
     $("#rp").className = "rpanel";
     $("#stamp").textContent = "";
@@ -151,8 +152,8 @@ export function playSpeedRun(world) {
           ? `Yes! That is "${w.word}".`
           : `No, that is "${w.word}", not "${shown.word}".`
         : match
-          ? `Yes, ${w.picture} is "${w.word}".`
-          : `No, ${w.picture} is "${w.word}", not "${shown.word}".`;
+          ? `Yes, this picture is "${w.word}".`
+          : `No, this picture is "${w.word}", not "${shown.word}".`;
       m.textContent = (yes === null ? "Too slow! " : "Wrong! ") + explain + " −2 s";
       m.className = "rfb bad";
       updateHud();

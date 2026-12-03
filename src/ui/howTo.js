@@ -3,6 +3,7 @@
 import { gameById, HOW_TO } from "../core/catalog.js";
 import { me, save } from "../core/store.js";
 import { sfx } from "../services/audio.js";
+import { ui } from "./icons.js";
 
 export function howTo(gameId, onDone, force = false) {
   const p = me();
@@ -13,7 +14,7 @@ export function howTo(gameId, onDone, force = false) {
   const d = document.createElement("div");
   d.className = "modal";
   d.innerHTML = `<div class="sheet" role="dialog" aria-modal="true" aria-labelledby="mh" style="--c:${g.color}">
-    <span class="medal2">${g.icon}</span>
+    <span class="medal2">${ui(g.icon)}</span>
     <h2 id="mh" style="margin:6px 0 10px!important">How to play ${g.title}</h2>
     <ol class="steps">${HOW_TO[gameId].map((s) => `<li>${s}</li>`).join("")}</ol>
     <button class="btn tom big" id="gotit">Got it! Let's go</button></div>`;

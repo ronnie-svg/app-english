@@ -23,6 +23,7 @@ import { play } from "../../games/registry.js";
 import { renderWho } from "./who.js";
 import { renderWorld } from "./world.js";
 import { renderFamilies } from "./families.js";
+import { emo, ui } from "../icons.js";
 
 const WEEKDAYS = ["M", "T", "W", "T", "F", "S", "S"];
 
@@ -41,7 +42,7 @@ const header = (p) => {
   const playedToday = p.last === ymd();
   const r = rankOf(p.xp);
   return band(
-    `<div><h1><span class="avac sm">${p.ava}</span> Hi, ${esc(p.nick)}!</h1>
+    `<div><h1><span class="avac sm">${emo(p.ava)}</span> Hi, ${esc(p.nick)}!</h1>
     <p style="margin:6px 0 0"><span class="streakN">${n}</span> <b>${n === 1 ? "day in a row" : "days in a row"}</b></p>
     <p style="margin:4px 0 0">${playedToday ? "You played today! Come back tomorrow to keep your streak." : n > 0 ? "Play a game today so you don't lose your streak." : "Play a game to light your spark."}</p>
     <div class="week">${lastSevenDays()
@@ -50,7 +51,7 @@ const header = (p) => {
           `<div class="day${p.days.includes(w.key) ? " on" : ""}${(p.frozen || []).includes(w.key) ? " frz" : ""}${w.today ? " today" : ""}" title="${(p.frozen || []).includes(w.key) ? "Saved by a streak shield" : ""}"><i></i>${w.label}</div>`,
       )
       .join("")}</div>
-    <div class="shields" title="A shield saves your streak if you miss one day. Finish all 3 daily missions to earn one (max 2).">🛡️ ${p.shields ? `${p.shields} streak shield${p.shields > 1 ? "s" : ""}` : "No shields yet: finish all 3 missions to earn one"}</div>
+    <div class="shields" title="A shield saves your streak if you miss one day. Finish all 3 daily missions to earn one (max 2).">${ui("shield-check")} ${p.shields ? `${p.shields} streak shield${p.shields > 1 ? "s" : ""}` : "No shields yet: finish all 3 missions to earn one"}</div>
     <div class="lvlbar"><span><b>Level ${r.n}</b> · ${r.rank}</span><span class="xp"><b style="width:${r.pct}%"></b></span><small>${p.xp - r.from} / ${r.to - r.from} XP to level ${r.n + 1}</small></div></div>`,
     "Change player",
     flame(n, n > 0),
@@ -63,7 +64,7 @@ const nextUpCard = (p) => {
     return `<div class="nextup"><div class="bubble"><b>Amazing!</b> You have 3 stars everywhere. You are a Txinparta master!</div></div>`;
   const w = worldById(nx.u);
   const g = gameById(nx.g);
-  return `<div class="nextup" style="--c:${w.color}">${mascotMini()}<div class="bubble"><small>${nx.mission ? "Your next mission" : "Try for 3 stars"}</small><b>${g.icon} ${g.title}</b> in ${w.icon} ${esc(w.title)}</div><button class="btn tom big" id="next">Play now ▶</button></div>`;
+  return `<div class="nextup" style="--c:${w.color}">${mascotMini()}<div class="bubble"><small>${nx.mission ? "Your next mission" : "Try for 3 stars"}</small><b>${ui(g.icon)} ${g.title}</b> in ${emo(w.icon)} ${esc(w.title)}</div><button class="btn tom big" id="next">Play now ▶</button></div>`;
 };
 
 const statsTiles = (p) => {
@@ -77,7 +78,7 @@ const missionList = (p) =>
     .map((m, k) => {
       const w = worldById(m.u);
       const g = gameById(m.g);
-      return `<button class="mi${m.done ? " done" : ""}" data-m="${k}" style="--c:${w.color}"><span class="ck">${m.done ? "✓" : k + 1}</span><span class="mem2">${g.icon}</span><span class="mt">Play <b>${g.title}</b><small>in ${esc(w.title)} ${w.icon}</small></span><span class="arrow">${m.done ? "Done" : "Go →"}</span></button>`;
+      return `<button class="mi${m.done ? " done" : ""}" data-m="${k}" style="--c:${w.color}"><span class="ck">${m.done ? "✓" : k + 1}</span><span class="mem2">${ui(g.icon)}</span><span class="mt">Play <b>${g.title}</b><small>in ${esc(w.title)} ${emo(w.icon)}</small></span><span class="arrow">${m.done ? "Done" : "Go →"}</span></button>`;
     })
     .join("")}</div>`;
 
@@ -94,7 +95,7 @@ const worldTile = (p, w, i) => {
   const stars = worldStars(p, w);
   const max = GAMES.length * 3;
   const tried = GAMES.filter((g) => stat(p, w.id, g.id).plays).length;
-  return `<button class="unit" data-u="${i}" style="--c:${w.color}"><span class="em">${w.icon}</span><span>
+  return `<button class="unit" data-u="${i}" style="--c:${w.color}"><span class="em">${emo(w.icon)}</span><span>
     <h3>${esc(w.title)}</h3>
     <span class="row" style="gap:6px;margin:2px 0 4px"><span class="cefr">${cefrOf(w)}</span>${w.wordsOnly ? `<span class="wtag">words only</span>` : ""}${gapTag(levelGap(p, w))}</span>
     <small>${esc(w.description)}</small>
@@ -110,9 +111,9 @@ const worldsSection = (p) => {
       ? `Topics usually taught at school for your level: <b>${lvl.cefr}</b> (${lvl.course}).`
       : TRACK_INTRO[track] || "";
   return `<h2 style="margin-top:18px">Choose a world</h2>
-  <div class="tabs" role="tablist">${TRACKS.map((t) => `<button role="tab" class="tabb${track === t.id ? " on" : ""}" aria-selected="${track === t.id}" data-t="${t.id}"><span>${t.icon}</span>${t.title}</button>`).join("")}</div>
+  <div class="tabs" role="tablist">${TRACKS.map((t) => `<button role="tab" class="tabb${track === t.id ? " on" : ""}" aria-selected="${track === t.id}" data-t="${t.id}">${ui(t.icon)}${t.title}</button>`).join("")}</div>
   <p class="note" style="margin:6px 0 0">${intro}</p>
-  ${track === "class" ? `<div class="empty"><span>📚</span><h3>Your class world is coming soon</h3><p>Here you will play with the exact words and grammar from your English book at school, for example ${esc(lvl.books)}.</p></div>` : ""}
+  ${track === "class" ? `<div class="empty"><span>${ui("book-open-text")}</span><h3>Your class world is coming soon</h3><p>Here you will play with the exact words and grammar from your English book at school, for example ${esc(lvl.books)}.</p></div>` : ""}
   <div class="units">${trackWorlds(p, track)
     .map((w, i) => worldTile(p, w, i))
     .join("")}</div>`;
@@ -122,14 +123,14 @@ const badgesSection = (p) =>
   `<h2>Badges</h2><div class="badges">${badges(p)
     .map(
       (b) =>
-        `<span class="bd${b.on ? "" : " off"}"><span class="medal">${b.icon}</span><b>${b.title}</b><small>${b.description}</small></span>`,
+        `<span class="bd${b.on ? "" : " off"}"><span class="medal">${emo(b.icon)}</span><b>${b.title}</b><small>${b.description}</small></span>`,
     )
     .join("")}</div>`;
 
 const reviewCard = (p) => {
   const rw = makeReviewWorld(p);
   if (!rw) return "";
-  return `<button class="review" id="rev"><span class="big">🔁</span><span><b>Review time!</b>${rw.dueCount} word${rw.dueCount > 1 ? "s" : ""} you found difficult. Practise them again.</span><span class="go2">Review →</span></button>`;
+  return `<button class="review" id="rev"><span class="big">${ui("arrows-clockwise")}</span><span><b>Review time!</b>${rw.dueCount} word${rw.dueCount > 1 ? "s" : ""} you found difficult. Practise them again.</span><span class="go2">Review →</span></button>`;
 };
 
 const minutes = (s) => (s > 0 ? Math.max(1, Math.round(s / 60)) : 0);
@@ -144,7 +145,7 @@ const familySummary = (p) => {
   <p class="note">${total} minutes played · ${days.filter((d) => p.days.includes(d.key)).length} of 7 days · ${learnedCount(p)} difficult words already learned</p>
   <div class="bars" aria-label="Minutes played in the last 7 days">${days.map((d, i) => `<div><span>${mins[i]}</span><i style="height:${Math.round((80 * mins[i]) / max)}px"></i>${d.label}</div>`).join("")}</div>
   <h3 style="margin-top:14px">Hardest words</h3>
-  ${hard.length ? `<ul class="hard">${hard.map((w) => `<li><span>${w.picture || ""} <b>${esc(w.word)}</b> <small class="note">${esc(w.srcWorld.title)}</small></span><span class="note">${w.wrong}× wrong · ${w.right}× right</span></li>`).join("")}</ul>` : `<p class="note">No difficult words yet.</p>`}
+  ${hard.length ? `<ul class="hard">${hard.map((w) => `<li><span>${w.picture ? emo(w.picture) : ""} <b>${esc(w.word)}</b> <small class="note">${esc(w.srcWorld.title)}</small></span><span class="note">${w.wrong}× wrong · ${w.right}× right</span></li>`).join("")}</ul>` : `<p class="note">No difficult words yet.</p>`}
   <h3 style="margin-top:14px">Stars by world and game</h3>`;
 };
 
@@ -154,7 +155,7 @@ const parentReport = (p) =>
   ${playableWorlds(p)
     .map(
       (w) =>
-        `<tr><td>${w.icon} ${esc(w.title)}</td>${GAMES.map((g) => {
+        `<tr><td>${emo(w.icon)} ${esc(w.title)}</td>${GAMES.map((g) => {
           const s = stat(p, w.id, g.id);
           return `<td>${s.plays ? "★".repeat(s.stars) + (s.stars ? "" : "–") + "<br><small>" + s.plays + "×</small>" : "<small>not yet</small>"}</td>`;
         }).join("")}</tr>`,

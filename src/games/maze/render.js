@@ -1,6 +1,7 @@
 // Canvas drawing for the maze (walls, answers, clouds, Txinpi, effects, overlays).
 
 import { MAP, COLS, ROWS, DIRS, LETTERS, LETTER_COLORS } from "./map.js";
+import { emojiImage } from "../../ui/icons.js";
 
 export const position = (m) => [m.c + (m.tc - m.c) * Math.min(m.t, 1), m.r + (m.tr - m.r) * Math.min(m.t, 1)];
 
@@ -94,7 +95,7 @@ export function drawMaze(cv, G) {
   const H = cv.height;
   const s = W / COLS;
   x.clearRect(0, 0, W, H);
-  x.fillStyle = isDark() ? "#201f30" : "#f6f5fb";
+  x.fillStyle = isDark() ? "#132a40" : "#e6eef5";
   x.fillRect(0, 0, W, H);
 
   for (let r = 0; r < ROWS; r++)
@@ -123,8 +124,13 @@ export function drawMaze(cv, G) {
     x.textAlign = "center";
     x.textBaseline = "middle";
     if (it.o.pic) {
-      x.font = `${s * 0.58}px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif`;
-      x.fillText(it.o.pic, cx, cy + s * 0.03);
+      const img = emojiImage(it.o.pic);
+      const k = s * 0.62;
+      if (img && img.complete && img.naturalWidth) x.drawImage(img, cx - k / 2, cy - k / 2, k, k);
+      else {
+        x.font = `${s * 0.58}px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif`;
+        x.fillText(it.o.pic, cx, cy + s * 0.03);
+      }
     } else {
       x.fillStyle = "#fff";
       x.font = `800 ${s * 0.5}px "Baloo 2",sans-serif`;

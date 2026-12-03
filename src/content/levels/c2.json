@@ -14,7 +14,7 @@
       "title": "Nuance & style",
       "description": "Sophisticated words and formal inversion",
       "icon": "🎩",
-      "color": "#9d0208",
+      "color": "#33608c",
       "wordsOnly": true,
       "words": [
         {
@@ -144,7 +144,7 @@
       "title": "Advanced idioms",
       "description": "Idioms native speakers use every day",
       "icon": "🎭",
-      "color": "#7b2cbf",
+      "color": "#1f7a8c",
       "wordsOnly": true,
       "words": [
         {
@@ -274,7 +274,7 @@
       "title": "Formal & informal",
       "description": "Choosing the right register: from chatty to academic",
       "icon": "🎓",
-      "color": "#5c4d7d",
+      "color": "#c0394b",
       "wordsOnly": true,
       "words": [
         {

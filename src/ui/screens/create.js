@@ -8,6 +8,7 @@ import { newProfile } from "../../core/progress.js";
 import { band } from "../components.js";
 import { renderHome } from "./home.js";
 import { renderWho } from "./who.js";
+import { emo } from "../icons.js";
 
 export function renderCreate() {
   let ava = AVATARS[Math.floor(Math.random() * AVATARS.length)];
@@ -19,7 +20,7 @@ export function renderCreate() {
     ) +
     `<div class="wrap">
     <h2 class="h3" style="margin-top:22px">1. Your picture</h2>
-    <div class="avas">${AVATARS.map((a) => `<button data-a="${a}" class="${a === ava ? "sel" : ""}" aria-label="Avatar ${a}">${a}</button>`).join("")}</div>
+    <div class="avas">${AVATARS.map((a) => `<button data-a="${a}" class="${a === ava ? "sel" : ""}" aria-label="Avatar ${a}">${emo(a)}</button>`).join("")}</div>
     <h2 class="h3">2. Your nickname</h2><p class="note">Make up a nickname. Don't use your real name.</p>
     <input class="txt" id="nick" maxlength="12" placeholder="For example: Thunder" autocomplete="off">
     <h2 class="h3" style="margin-top:22px">3. Choose your level</h2>

@@ -21,10 +21,10 @@ export const DEEP = deep.worlds;
 
 /** Tabs on the home screen. "class" is reserved for the child's own school book. */
 export const TRACKS = [
-  { id: "school", title: "School", icon: "🎒" },
-  { id: "every", title: everyday.title, icon: everyday.icon },
-  { id: "deep", title: deep.title, icon: deep.icon },
-  { id: "class", title: "My class", icon: "📚" },
+  { id: "school", title: "School", icon: "backpack" },
+  { id: "every", title: everyday.title, icon: "chats-circle" },
+  { id: "deep", title: deep.title, icon: "magnifying-glass" },
+  { id: "class", title: "My class", icon: "book-open-text" },
 ];
 
 export const TRACK_INTRO = {

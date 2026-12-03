@@ -9,7 +9,7 @@
       "title": "Animal families",
       "description": "Babies, males and females: calf, foal, ewe, drake…",
       "icon": "🐣",
-      "color": "#1f8353",
+      "color": "#8a4f7d",
       "cefr": "A2",
       "wordsOnly": true,
       "words": [
@@ -156,7 +156,7 @@
       "title": "Animal bodies",
       "description": "Hooves, mane, snout, udder, fleece…",
       "icon": "🐴",
-      "color": "#b36035",
+      "color": "#a65e1a",
       "cefr": "B1",
       "wordsOnly": true,
       "words": [
@@ -295,7 +295,7 @@
       "title": "Groups of animals",
       "description": "Collective nouns: a herd, a flock, a litter, a swarm…",
       "icon": "🐑",
-      "color": "#567d40",
+      "color": "#33608c",
       "cefr": "B1",
       "wordsOnly": true,
       "words": [
@@ -426,7 +426,7 @@
       "title": "Machines & tools",
       "description": "Tractors, spanners, ladders: the workshop and the farm",
       "icon": "🧰",
-      "color": "#5c677d",
+      "color": "#1f7a8c",
       "cefr": "A2",
       "wordsOnly": false,
       "words": [
@@ -569,7 +569,7 @@
       "title": "Phrasal verbs on the farm",
       "description": "Let out, round up, chase after, look after…",
       "icon": "🧲",
-      "color": "#b5179e",
+      "color": "#c0394b",
       "cefr": "B1",
       "wordsOnly": true,
       "words": [
@@ -706,7 +706,7 @@
       "title": "Animal idioms",
       "description": "Expressions that don't mean what they say!",
       "icon": "🐷",
-      "color": "#d62839",
+      "color": "#3a6ea5",
       "cefr": "B1",
       "wordsOnly": true,
       "words": [

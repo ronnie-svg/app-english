@@ -52,6 +52,10 @@ Reglas de dependencias:
 
 Todo pasa por `core/schema.js` (versión 3): los datos guardados, la copia remota y los códigos importados se limpian campo a campo. Por cada palabra respondida se guarda una caja de Leitner (`core/practice.js`); los juegos lo registran con `games/tracker.js`, que también mide el tiempo jugado.
 
+### Iconos y tema
+
+`src/ui/icons.js` dibuja los emoji del contenido con Twemoji (`emo()`) y los iconos de interfaz con Phosphor (`ui()`). Los SVG se copian a `src/assets` con `npm run icons` y un test comprueba que no falte ninguno. El tema de color activo es _Itsasoa_ (`styles/08-itsasoa.css`).
+
 ### PWA
 
 La versión web incluye manifest y service worker (`vite-plugin-pwa`): se puede instalar y funciona sin conexión. La versión artefacto no lo necesita.

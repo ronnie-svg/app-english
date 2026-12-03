@@ -38,7 +38,7 @@ Reglas (los tests las comprueban):
 
 - `id` único y que **no cambie nunca** (el progreso guardado lo usa).
 - Mínimo **8 palabras**, sin repetir. Cada una con `clue` (definición sencilla, en inglés).
-- `picture` (un emoji) obligatorio salvo si `wordsOnly` es `true`. Usa `wordsOnly` para palabras sin dibujo claro (idioms, phrasal verbs…): los juegos pasan a usar la definición.
+- `picture` (un emoji) obligatorio salvo si `wordsOnly` es `true`. Se dibuja con Twemoji: si usas un emoji nuevo, ejecuta `npm run icons`. Usa `wordsOnly` para palabras sin dibujo claro (idioms, phrasal verbs…): los juegos pasan a usar la definición.
 - Mínimo **3 preguntas de gramática**: la frase lleva `___`, `answer` es la correcta y `distractors` las incorrectas (mínimo 2).
 - Mínimo **3 frases** para el juego Sentences.
 - `cefr` es opcional en los mundos de School (heredan el del nivel).

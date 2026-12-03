@@ -3,6 +3,7 @@
 import { $, esc } from "../core/utils.js";
 import { howTo } from "../ui/howTo.js";
 import { renderWorld } from "../ui/screens/world.js";
+import { emo, ui } from "../ui/icons.js";
 
 /**
  * @param {object} world
@@ -14,8 +15,8 @@ export function gameShell(world, game, body, opts = {}) {
   $("#app").innerHTML =
     `<div class="wrap game" style="--c:${world.color}"><h1 class="sr-only">${esc(game.title)} · ${esc(world.title)}</h1>
     <div class="hud"><button class="back" id="quit">← Exit</button>
-      <span class="pill strong">${world.icon} ${esc(game.title)}</span><span class="pill" id="info"></span>
-      <button class="iconb" id="hp" aria-label="How to play">?</button></div>${body}</div>`;
+      <span class="pill strong">${emo(world.icon)} ${esc(game.title)}</span><span class="pill" id="info"></span>
+      <button class="iconb" id="hp" aria-label="How to play">${ui("question")}</button></div>${body}</div>`;
   $("#quit").onclick = () => {
     opts.onQuit?.();
     renderWorld(world);

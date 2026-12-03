@@ -9,6 +9,7 @@ import { SPEAKER_ICON } from "../ui/components.js";
 import { finish } from "../ui/screens/result.js";
 import { gameShell } from "./shell.js";
 import { createTracker } from "./tracker.js";
+import { emo } from "../ui/icons.js";
 
 export function playSpelling(world) {
   const list = pick(world.words, Math.min(8, world.words.length));
@@ -40,7 +41,7 @@ export function playSpelling(world) {
     let hints = 0;
     $("#info").textContent = `${i + 1} of ${list.length} · ${score} points`;
     $("#pn").innerHTML =
-      `<div class="row" style="justify-content:space-between"><span class="pic">${w.picture || world.icon}</span>${canSay() ? `<button class="speak" id="sp">${SPEAKER_ICON}Listen</button>` : ""}</div>
+      `<div class="row" style="justify-content:space-between"><span class="pic">${emo(w.picture || world.icon)}</span>${canSay() ? `<button class="speak" id="sp">${SPEAKER_ICON}Listen</button>` : ""}</div>
       <p style="margin:4px 0"><b>Clue:</b> ${esc(w.clue)}</p><div class="blanks" id="bl"></div>
       <form id="f" class="row"><input class="txt" id="in" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Write the word in English"><button class="btn tom">Check</button><button type="button" class="btn ghost" id="hint">Hint</button></form>
       <p class="msg" id="m"></p>`;

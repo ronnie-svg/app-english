@@ -25,6 +25,7 @@ import {
 import { makeQuestions } from "./questions.js";
 import { drawMaze, position } from "./render.js";
 import { createTracker } from "../tracker.js";
+import { emo, ui } from "../../ui/icons.js";
 
 /** Current game state (null when no maze is running). */
 let G = null;
@@ -58,7 +59,7 @@ export function startMaze(world) {
   $("#app").innerHTML =
     `<div class="wrap game" style="--c:${world.color}"><h1 class="sr-only">Maze · ${esc(world.title)}</h1>
     <div class="hud"><button class="back" id="quit">← Exit</button><span class="pill" id="prog"></span><span class="pill" id="pts"></span><span class="hearts" id="hearts" aria-label="Lives"></span>
-      <span class="row" style="gap:6px"><button class="iconb" id="pz" aria-label="Pause">❚❚</button><button class="iconb" id="hp" aria-label="How to play">?</button></span></div>
+      <span class="row" style="gap:6px"><button class="iconb" id="pz" aria-label="Pause">${ui("pause")}</button><button class="iconb" id="hp" aria-label="How to play">${ui("question")}</button></span></div>
     <div class="q" id="q" aria-live="polite"></div>
     <div class="board" id="board"><canvas id="cv" aria-label="Maze. Use the arrow keys to move Txinpi."></canvas></div>
     <div class="pad"><button class="u" data-d="u" aria-label="Up">▲</button><button class="l" data-d="l" aria-label="Left">◀</button><button class="d" data-d="d" aria-label="Down">▼</button><button class="r" data-d="r" aria-label="Right">▶</button></div>
@@ -196,7 +197,7 @@ function drawQuestion() {
   const letters = !q.opts[0].pic;
   $("#q").innerHTML =
     `<div class="row" style="justify-content:space-between"><span class="kind">${esc(q.kind)}</span>${canSay() ? `<button class="speak" id="sp">${SPEAKER_ICON}Listen</button>` : ""}</div>
-    ${q.pic ? `<div class="row"><span class="pic">${q.pic}</span><span style="font-weight:700">${esc(q.sub)}</span></div>` : ""}
+    ${q.pic ? `<div class="row"><span class="pic">${emo(q.pic)}</span><span style="font-weight:700">${esc(q.sub)}</span></div>` : ""}
     ${q.show ? `<div class="prompt">${esc(q.show)}</div>` : ""}
     ${letters ? `<div class="legend">${G.items.map((it) => `<span class="chip${it.gone ? " gone" : ""}"><b style="background:${LETTER_COLORS[it.i]}">${LETTERS[it.i]}</b>${esc(it.o.txt)}</span>`).join("")}</div>` : ""}
     <p class="msg ${G.msgOk === true ? "ok" : G.msgOk === false ? "bad" : ""}">${esc(G.msg)}</p>`;
@@ -311,12 +312,12 @@ function togglePause() {
   if (G.state === "play" || G.state === "count") {
     G.prev = G.state;
     G.state = "hold";
-    $("#pz").textContent = "▶";
+    $("#pz").innerHTML = ui("play");
     $("#pz").setAttribute("aria-label", "Resume");
   } else if (G.state === "hold") {
     G.state = G.prev || "play";
     G.last = 0;
-    $("#pz").textContent = "❚❚";
+    $("#pz").innerHTML = ui("pause");
     $("#pz").setAttribute("aria-label", "Pause");
   }
 }

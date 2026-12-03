@@ -1,6 +1,8 @@
 // Reusable pieces of markup (strings). Values from users must go through esc().
 
-export const SPEAKER_ICON = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg>`;
+import { ui } from "./icons.js";
+
+export const SPEAKER_ICON = ui("speaker-high");
 
 const FLAME_PATH =
   "M60 8C70 38 98 50 98 88a38 38 0 0 1-76 0c0-20 10-30 18-40 2 12 8 18 14 20C52 46 50 28 60 8z";
@@ -18,7 +20,7 @@ export function flame(streak, lit) {
 export const mascotMini = () =>
   `<svg class="mini" viewBox="0 0 120 140" aria-hidden="true"><path d="${FLAME_PATH}" fill="#ff5a36"/><path d="${FLAME_INNER}" fill="#ffcf33"/>${FACE}</svg>`;
 
-const HILLS = `<svg class="hills" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70 L120 30 L210 62 L330 12 L470 66 L560 40 L700 78 L820 22 L960 70 L1060 44 L1200 74 V120 H0Z" fill="#2a9d8f"/><path d="M0 92 Q150 60 300 88 T600 86 T900 84 T1200 88 V120 H0Z" fill="#1f7a70"/><path d="M0 108 Q300 92 600 106 T1200 104 V120 H0Z" fill="var(--bg)"/></svg>`;
+const HILLS = `<svg class="hills" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 70 L120 30 L210 62 L330 12 L470 66 L560 40 L700 78 L820 22 L960 70 L1060 44 L1200 74 V120 H0Z" fill="#1f7a8c"/><path d="M0 92 Q150 60 300 88 T600 86 T900 84 T1200 88 V120 H0Z" fill="#155e6c"/><path d="M0 108 Q300 92 600 106 T1200 104 V120 H0Z" fill="var(--bg)"/></svg>`;
 
 const LOGO = `<span class="brand"><svg viewBox="0 0 40 46" aria-hidden="true"><path d="M20 2C24 12 34 17 34 30a14 14 0 0 1-28 0c0-7 4-11 7-15 1 4 3 6 5 7C17 15 16 9 20 2z" fill="#ff5a36"/><circle cx="20" cy="32" r="7" fill="#ffcf33"/></svg>Txinparta <b>English</b></span>`;
 

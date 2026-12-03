@@ -11,6 +11,7 @@ import { flame, SPEAKER_ICON } from "../components.js";
 import { say, canSay } from "../../services/speech.js";
 import { play } from "../../games/registry.js";
 import { renderHome } from "./home.js";
+import { emo, ui } from "../icons.js";
 
 /** "Words to practise": the words missed in this game, with their meaning and audio. */
 const missedList = (missed = []) =>
@@ -20,7 +21,7 @@ const missedList = (missed = []) =>
         .slice(0, 8)
         .map(
           (w, i) =>
-            `<li>${w.picture ? `<span class="pic">${w.picture}</span>` : ""}<span><b>${esc(w.word)}</b><small>${esc(w.clue)}</small></span>${canSay() ? `<button class="iconb" data-say="${i}" aria-label="Listen to ${esc(w.word)}">${SPEAKER_ICON}</button>` : ""}</li>`,
+            `<li>${w.picture ? `<span class="pic">${emo(w.picture)}</span>` : ""}<span><b>${esc(w.word)}</b><small>${esc(w.clue)}</small></span>${canSay() ? `<button class="iconb" data-say="${i}" aria-label="Listen to ${esc(w.word)}">${SPEAKER_ICON}</button>` : ""}</li>`,
         )
         .join("")}</ul></div>`
     : "";
@@ -53,10 +54,10 @@ export function finish(world, r) {
     <p class="bigstars" aria-label="${res.stars} of 3 stars">${[0, 1, 2].map((i) => `<span class="${i < res.stars ? "on" : ""}" style="animation-delay:${0.3 + i * 0.25}s">★</span>`).join("")}</p>
     <p class="note" style="margin-top:2px">${starLine}</p>
     ${res.missionLine ? `<p class="msg ok">${res.missionLine}</p>` : ""}
-    ${res.shieldUsed ? `<p class="msg ok">🛡️ Your streak shield saved your streak yesterday!</p>` : ""}
+    ${res.shieldUsed ? `<p class="msg ok">${ui("shield-check")} Your streak shield saved your streak yesterday!</p>` : ""}
     ${missedList(r.missed)}
     <p class="note">${res.streakUp ? "Today counts for your streak. Come back tomorrow!" : "Today already counts for your streak. Playing more gives you more points!"}</p>
-    ${nx ? `<p class="note" style="margin-bottom:6px">Next: ${gameById(nx.g).icon} ${gameById(nx.g).title} in ${worldById(nx.u).icon} ${esc(worldById(nx.u).title)}</p>` : ""}
+    ${nx ? `<p class="note" style="margin-bottom:6px">Next: ${ui(gameById(nx.g).icon)} ${gameById(nx.g).title} in ${emo(worldById(nx.u).icon)} ${esc(worldById(nx.u).title)}</p>` : ""}
     <p class="row" style="justify-content:center">
       ${nx ? `<button class="btn tom big" id="nxt">${nx.mission ? "Next mission ▶" : "Next challenge ▶"}</button>` : ""}
       <button class="btn ${nx ? "ghost" : "tom"}" id="again">Play again</button>

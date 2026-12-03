@@ -8,6 +8,7 @@ import { confetti } from "../services/fx.js";
 import { finish } from "../ui/screens/result.js";
 import { gameShell } from "./shell.js";
 import { createTracker } from "./tracker.js";
+import { emo } from "../ui/icons.js";
 
 export function playPairs(world) {
   const tracker = createTracker(world);
@@ -15,7 +16,12 @@ export function playPairs(world) {
   const words = pick(world.words, textMode ? 5 : 6);
   const cards = shuffle(
     words.flatMap((w, i) => [
-      { i, face: textMode ? `<span class="d">${esc(w.clue)}</span>` : `<span class="e">${w.picture}</span>` },
+      {
+        i,
+        face: textMode
+          ? `<span class="d">${esc(w.clue)}</span>`
+          : `<span class="e">${emo(w.picture, { label: w.word })}</span>`,
+      },
       { i, face: esc(w.word) },
     ]),
   );
@@ -32,7 +38,7 @@ export function playPairs(world) {
     <div class="mem${textMode ? " txt" : ""}">${cards.map((_, k) => `<button class="mc" data-k="${k}" aria-label="Card ${k + 1}">?</button>`).join("")}</div>
     <p class="msg" id="m"></p>`,
   );
-  const info = () => ($("#info").textContent = moves + " tries");
+  const info = () => ($("#info").textContent = moves + (moves === 1 ? " try" : " tries"));
   info();
 
   $$("[data-k]").forEach((b) => {
@@ -69,7 +75,7 @@ export function playPairs(world) {
                 ok: found,
                 total: words.length,
                 title: "All pairs found!",
-                line: `${moves} tries in ${Math.round((Date.now() - t0) / 1000)} seconds`,
+                line: `${moves} ${moves === 1 ? "try" : "tries"} in ${Math.round((Date.now() - t0) / 1000)} seconds`,
                 ...tracker.result(),
                 again: () => playPairs(world),
               }),

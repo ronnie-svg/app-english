@@ -27,6 +27,8 @@ export function renderFamilies(goBack) {
     <p>En <i>Settings → Copy my code</i> se genera un código con el progreso del juego. No contiene datos personales, pero es mejor no compartirlo fuera de la familia. Los códigos que se pegan en la app se revisan y limpian antes de usarse.</p>
     <h2>Cómo borrar los datos</h2>
     <p>Dentro del perfil: <i>Settings → Delete this player</i>. Para borrarlo todo, borra los datos de este sitio en el navegador.</p>
+    <h2>Créditos</h2>
+    <p>Dibujos: <a href="https://github.com/jdecked/twemoji" rel="noopener">Twemoji</a> © Twitter, Inc. y colaboradores, licencia <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>. Iconos de interfaz: <a href="https://phosphoricons.com" rel="noopener">Phosphor Icons</a> (MIT). Fuentes: Baloo 2 y Nunito (SIL Open Font License).</p>
     <h2>Menores de 14 años</h2>
     <p>La app está pensada para que no haga falta ningún dato personal. Recomendamos que los niños usen un apodo inventado y que un adulto supervise la creación del perfil.</p>
     </div>`;

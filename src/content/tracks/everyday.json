@@ -9,7 +9,7 @@
       "title": "Around the house",
       "description": "Things you use at home every day",
       "icon": "🏠",
-      "color": "#0e8082",
+      "color": "#3a6ea5",
       "cefr": "A1",
       "wordsOnly": false,
       "words": [
@@ -162,7 +162,7 @@
       "title": "Chores & phrasal verbs",
       "description": "What we really say at home: tidy up, put away, take out…",
       "icon": "🧹",
-      "color": "#7558f0",
+      "color": "#7a5c3e",
       "cefr": "A2",
       "wordsOnly": true,
       "words": [
@@ -300,7 +300,7 @@
       "title": "Feelings in depth",
       "description": "From annoyed to furious, from pleased to over the moon",
       "icon": "🤩",
-      "color": "#cd3e6e",
+      "color": "#2e7d6b",
       "cefr": "A2",
       "wordsOnly": false,
       "words": [
@@ -443,7 +443,7 @@
       "title": "Weather & what to wear",
       "description": "Talk about the weather and choose the right clothes",
       "icon": "🌦️",
-      "color": "#3172d9",
+      "color": "#8a4f7d",
       "cefr": "A1",
       "wordsOnly": false,
       "words": [
@@ -591,7 +591,7 @@
       "title": "Everyday phrases",
       "description": "Short phrases people use all the time",
       "icon": "💬",
-      "color": "#ad6500",
+      "color": "#a65e1a",
       "cefr": "A2",
       "wordsOnly": true,
       "words": [

@@ -1,0 +1,188 @@
+/* Itsasoa theme (Cantabrian sea): deep navy header, sea teal hills, foam backgrounds,
+   coral accents and a warm sand highlight. Chosen on 3 Dec 2026 (palette B).
+   This file overrides the tokens and colours of the earlier layers. */
+:root {
+  --bg: light-dark(#f4f8fb, #0b1726);
+  --ink: light-dark(#10243a, #eaf2f8);
+  --soft: light-dark(#4b6075, #a9bccd);
+  --sun: light-dark(#12355b, #0e2a47);
+  --sunInk: #ffffff;
+  --card: light-dark(#e6eef5, #132a40);
+  --line: light-dark(#cfdce8, #23415e);
+  --tom: #ff6b4a;
+  --tomStrong: #c0394b;
+  --sand: #ffd166;
+  --statText: light-dark(#c0394b, #ff8a80);
+}
+
+/* Header band: navy sea with sand highlights */
+.band,
+:root[data-theme="dark"] .band {
+  background: linear-gradient(180deg, #12355b 0%, #0f2c4c 100%);
+  color: #fff;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .band {
+    background: linear-gradient(180deg, #0e2a47, #0b2239);
+    color: #fff;
+  }
+}
+.brand b {
+  color: var(--sand);
+}
+.back {
+  background: rgba(255, 255, 255, 0.14);
+  color: #fff;
+}
+.game .back {
+  background: var(--card);
+  color: var(--ink);
+}
+.week,
+:root[data-theme="dark"] .week,
+.shields {
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+}
+.day.on i {
+  background: var(--tom);
+  border-color: var(--tom);
+}
+.day.frz i {
+  background: #8ecae6;
+  border-color: #8ecae6;
+}
+.xp {
+  background: rgba(255, 255, 255, 0.2);
+}
+.xp b {
+  background: var(--sand);
+}
+.band .pill {
+  background: rgba(255, 255, 255, 0.14);
+  color: #fff;
+}
+.cefr.big {
+  background: var(--sand);
+  color: #12355b;
+}
+.band .cefr.big {
+  box-shadow: none;
+}
+.pill.fire {
+  background: light-dark(#fde2e4, #3b1820);
+  color: light-dark(#a8323f, #ff9aa5);
+}
+.medal,
+.bd .medal {
+  background: var(--sand);
+}
+.review {
+  background: #1f7a8c;
+}
+.review .go2 {
+  color: #1f7a8c;
+}
+.tabb.on {
+  background: #12355b;
+  color: #fff;
+}
+:root[data-theme="dark"] .tabb.on {
+  background: var(--sand);
+  color: #12355b;
+}
+.bars i {
+  background: #1f7a8c;
+}
+.speak {
+  background: var(--sand);
+  color: #12355b;
+}
+.combo.hot {
+  background: var(--sand);
+  color: #12355b;
+}
+.combo.fire {
+  background: var(--tomStrong);
+  color: #fff;
+}
+.unit .em,
+.gcard .em,
+.worldem {
+  box-shadow: 0 4px 0 rgba(16, 36, 58, 0.15);
+}
+
+/* ---- Icons ---- */
+/* Twemoji pictures take the size of the surrounding text (1em) */
+img.emo {
+  width: 1em;
+  height: 1em;
+  vertical-align: -0.12em;
+  display: inline-block;
+}
+.pill img.emo,
+.mt small img.emo,
+.note img.emo,
+td img.emo,
+.hard img.emo {
+  width: 1.3em;
+  height: 1.3em;
+  vertical-align: -0.3em;
+}
+/* Phosphor line icons */
+svg.uic {
+  width: 1.15em;
+  height: 1.15em;
+  vertical-align: -0.2em;
+  flex: none;
+}
+.tabb svg.uic {
+  width: 22px;
+  height: 22px;
+}
+.gcard .em {
+  color: var(--c);
+}
+.gcard .em svg.uic {
+  width: 40px;
+  height: 40px;
+}
+.medal2 {
+  color: #fff;
+}
+.medal2 svg.uic {
+  width: 44px;
+  height: 44px;
+}
+.mi .mem2 {
+  color: var(--c);
+}
+.mi .mem2 svg.uic {
+  width: 30px;
+  height: 30px;
+}
+.review .big svg.uic {
+  width: 40px;
+  height: 40px;
+}
+.empty span svg.uic {
+  width: 56px;
+  height: 56px;
+  color: var(--soft);
+}
+.iconb svg.uic,
+.speak svg.uic {
+  width: 22px;
+  height: 22px;
+}
+.shields svg.uic {
+  color: #8ecae6;
+}
+
+/* Game screens keep side margins on phones */
+.wrap.game {
+  padding: 14px max(4vw, 16px) 20px;
+}
+.mc:not(.up):not(.done) {
+  font-size: 30px;
+}

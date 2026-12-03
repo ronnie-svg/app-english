@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.3.0 — 2026-12-03 (nuevo diseño)
+
+- Paleta **Itsasoa** (mar Cantábrico): cabecera azul marino, montes verde azulado, fondos espuma, acentos coral y arena. Nuevos colores para los 30 mundos y los 5 juegos, todos con contraste AA.
+- Dibujos con **Twemoji** (CC BY 4.0): avatares, mundos, palabras y medallas se ven iguales en todos los dispositivos y van incluidos en la app (`npm run icons`).
+- Iconos de interfaz **Phosphor** (MIT) para juegos, pestañas, racha, escudo, repaso, audio, pausa y ayuda.
+- Créditos en la pantalla _For families_ y en el README.
+- Corregido: las pantallas de juego quedaban pegadas al borde en el móvil; "1 try" en singular.
+
 ## 1.2.1 — 2026-12-02
 
 - Corregido: al hacer scroll dentro de Claude aparecía la pantalla "Oops!" por un aviso inofensivo del navegador (`ResizeObserver loop…`). Ahora la pantalla de error solo aparece con errores reales de la app.
