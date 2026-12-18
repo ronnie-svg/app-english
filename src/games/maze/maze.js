@@ -56,14 +56,16 @@ export function startMaze(world) {
     msg: "",
     msgOk: null,
   };
+  window.scrollTo(0, 0); // games start at the top, with Exit and Pause in view
   $("#app").innerHTML =
     `<div class="wrap game" style="--c:${world.color}"><h1 class="sr-only">Maze · ${esc(world.title)}</h1>
     <div class="hud"><button class="back" id="quit">← Exit</button><span class="pill" id="prog"></span><span class="pill" id="pts"></span><span class="hearts" id="hearts" aria-label="Lives"></span>
       <span class="row" style="gap:6px"><button class="iconb" id="pz" aria-label="Pause">${ui("pause")}</button><button class="iconb" id="hp" aria-label="How to play">${ui("question")}</button></span></div>
     <div class="q" id="q" aria-live="polite"></div>
     <div class="board" id="board"><canvas id="cv" aria-label="Maze. Use the arrow keys to move Txinpi."></canvas></div>
-    <div class="pad"><button class="u" data-d="u" aria-label="Up">▲</button><button class="l" data-d="l" aria-label="Left">◀</button><button class="d" data-d="d" aria-label="Down">▼</button><button class="r" data-d="r" aria-label="Right">▶</button></div>
-    <p class="note" style="text-align:center">Move with the arrow keys (or W A S D), click in the maze where you want to go, swipe, or use the buttons. Avoid the rain clouds!</p></div>`;
+    <div class="pad" id="pad"><button class="u" data-d="u" aria-label="Up">▲</button><button class="l" data-d="l" aria-label="Left">◀</button><button class="d" data-d="d" aria-label="Down">▼</button><button class="r" data-d="r" aria-label="Right">▶</button></div>
+    <p class="note mz-help">Move with the arrow keys (or W A S D) or click in the maze where you want to go. Avoid the rain clouds!</p>
+    <p class="note mz-help-touch">Swipe on the maze or slide your thumb on the arrows. Avoid the rain clouds!</p></div>`;
 
   $("#quit").onclick = () => {
     stop();
@@ -84,48 +86,71 @@ export function startMaze(world) {
   G.raf = requestAnimationFrame(loop);
 }
 
+// Touch controls, designed for phones:
+// - a big D-pad under the maze: press a button, or slide your thumb across the pad;
+// - swipe anywhere on the maze (a short flick is enough);
+// - with a mouse, clicking in the maze moves Txinpi towards that point.
+// A tap on the maze does nothing on touch screens, so it never fights a swipe.
+const dirOf = (dx, dy) => (Math.abs(dx) > Math.abs(dy) ? (dx > 0 ? "r" : "l") : dy > 0 ? "d" : "u");
+
+function turn(k) {
+  if (!G || !G.player || G.player.next === k) return;
+  setDir(k);
+  if (navigator.vibrate) navigator.vibrate(6);
+}
+
 function bindPointerControls() {
   const board = $("#board");
-  $$("[data-d]").forEach((b) => {
-    b.onpointerdown = (e) => {
-      e.preventDefault();
-      setDir(b.dataset.d);
-    };
-  });
-  // Click/tap in the maze: move towards that point.
+  const pad = $("#pad");
+
+  const padDir = (e) => {
+    const el = document.elementFromPoint(e.clientX, e.clientY);
+    const b = el && el.closest("[data-d]");
+    $$("#pad [data-d]").forEach((x) => x.classList.toggle("on", x === b));
+    if (b) turn(b.dataset.d);
+  };
+  pad.onpointerdown = (e) => {
+    e.preventDefault();
+    pad.setPointerCapture(e.pointerId);
+    padDir(e);
+  };
+  pad.onpointermove = (e) => {
+    if (pad.hasPointerCapture(e.pointerId)) padDir(e);
+  };
+  pad.onpointerup = pad.onpointercancel = () => $$("#pad [data-d]").forEach((x) => x.classList.remove("on"));
+  pad.oncontextmenu = (e) => e.preventDefault();
+
+  let start = null;
+  let lastTouch = 0;
+  board.onpointerdown = (e) => {
+    if (e.pointerType === "mouse") return;
+    lastTouch = Date.now();
+    e.preventDefault();
+    board.setPointerCapture(e.pointerId);
+    start = { x: e.clientX, y: e.clientY };
+  };
+  board.onpointermove = (e) => {
+    if (!start) return;
+    const dx = e.clientX - start.x;
+    const dy = e.clientY - start.y;
+    if (Math.max(Math.abs(dx), Math.abs(dy)) > 14) {
+      turn(dirOf(dx, dy));
+      start = { x: e.clientX, y: e.clientY };
+    }
+  };
+  board.onpointerup = board.onpointercancel = () => {
+    start = null;
+  };
   board.onclick = (e) => {
+    if (Date.now() - lastTouch < 800) return; // a tap on a touch screen is not a move
     const R = board.getBoundingClientRect();
     const s = R.width / COLS;
     const [px, py] = position(G.player);
     const dx = (e.clientX - R.left) / s - (px + 0.5);
     const dy = (e.clientY - R.top) / s - (py + 0.5);
     if (Math.abs(dx) < 0.5 && Math.abs(dy) < 0.5) return;
-    setDir(Math.abs(dx) > Math.abs(dy) ? (dx > 0 ? "r" : "l") : dy > 0 ? "d" : "u");
+    setDir(dirOf(dx, dy));
   };
-  // Swipe.
-  let sx = 0;
-  let sy = 0;
-  board.addEventListener(
-    "touchstart",
-    (e) => {
-      sx = e.touches[0].clientX;
-      sy = e.touches[0].clientY;
-    },
-    { passive: true },
-  );
-  board.addEventListener(
-    "touchmove",
-    (e) => {
-      const dx = e.touches[0].clientX - sx;
-      const dy = e.touches[0].clientY - sy;
-      if (Math.max(Math.abs(dx), Math.abs(dy)) > 18) {
-        setDir(Math.abs(dx) > Math.abs(dy) ? (dx > 0 ? "r" : "l") : dy > 0 ? "d" : "u");
-        sx = e.touches[0].clientX;
-        sy = e.touches[0].clientY;
-      }
-    },
-    { passive: true },
-  );
 }
 
 document.addEventListener("keydown", (e) => {
@@ -191,8 +216,10 @@ function newRound() {
 
 function drawQuestion() {
   const q = G.qs[G.i];
-  $("#prog").textContent = `Question ${Math.min(G.i + 1, G.qs.length)} of ${G.qs.length}`;
-  $("#pts").textContent = G.score + " points";
+  const n = Math.min(G.i + 1, G.qs.length);
+  $("#prog").innerHTML =
+    `<span class="long">Question </span>${n}<span class="long"> of</span><span class="short">/</span>${G.qs.length}`;
+  $("#pts").innerHTML = `${G.score}<span class="long"> points</span><span class="short"> pts</span>`;
   $("#hearts").textContent = "♥".repeat(G.hearts) + "♡".repeat(3 - G.hearts);
   const letters = !q.opts[0].pic;
   $("#q").innerHTML =

@@ -1,3 +1,54 @@
+# Auditoría 3 — 18 de diciembre de 2026 (v1.5)
+
+Revisión del proyecto completo tras probarlo en el móvil: estructura, contenido, calidad, dependencias y publicación.
+
+## Resumen
+
+El proyecto está bien organizado para su tamaño (unas 3.300 líneas de código, 38 mundos, 474 palabras, 383 preguntas de gramática y 306 frases). La lógica está separada de la interfaz, todo el contenido está en JSON, hay 321 pruebas unitarias, 7 pruebas de navegador con accesibilidad (axe) y CI en GitHub Actions. Lo que más pesa ahora no es el código sino **dónde vive la app** (hoy solo en un enlace de Claude que únicamente abre la cuenta de la madre) y **que una persona revise el contenido**.
+
+## 1. Arreglado en esta versión
+
+| #   | Problema                                                                                                                                                                                 | Solución                                                                                                                                                                                                                                                                          |
+| --- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| M1  | **Maze difícil de manejar en el móvil.** Un toque en el laberinto movía a Txinpi y peleaba con el deslizamiento; la cruceta quedaba debajo de la pantalla y la barra ocupaba dos líneas. | Cruceta grande justo debajo del laberinto en la que se puede **deslizar el pulgar** de una flecha a otra; deslizar sobre el laberinto con un gesto corto; los toques ya no mueven; todo cabe sin hacer scroll (probado a 360×640 y 390×664); vibración corta al girar en Android. |
+| M2  | **"Listen" sin sonido en el móvil.** Si la voz de Claude fallaba o no arrancaba, el error se ignoraba en silencio.                                                                       | Si la voz de Claude falla o no empieza en 2,5 s, habla la voz del propio dispositivo (eligiendo una voz en inglés). Si tampoco suena, aparece un aviso: "No sound? Turn the volume up and check the silent switch". 5 pruebas nuevas.                                             |
+| M3  | Los juegos podían abrirse con la página desplazada (sin ver Exit ni Pause).                                                                                                              | Cada juego empieza arriba.                                                                                                                                                                                                                                                        |
+| O1  | Dos scripts de un solo uso (`content-additions.mjs`, `deep-worlds.mjs`) duplicaban contenido que ya está en los JSON.                                                                    | Borrados (quedan en el historial de git). La única fuente del contenido son los JSON.                                                                                                                                                                                             |
+| O2  | El archivo de estilos del tema mezclaba tema, temas de Deep words, controles táctiles y avisos.                                                                                          | Lo táctil y el aviso pasan a `styles/09-touch.css`.                                                                                                                                                                                                                               |
+| O3  | CI con Node 20, que dejó de tener soporte en abril de 2026.                                                                                                                              | Node 22 en CI y en `engines`.                                                                                                                                                                                                                                                     |
+| O4  | Al publicar en la web, los buscadores podrían indexar la app.                                                                                                                            | Cabecera `X-Robots-Tag: noindex` en `vercel.json`.                                                                                                                                                                                                                                |
+
+## 2. De dónde sale el contenido
+
+- **No hay una base de datos externa.** Todo el contenido son ficheros JSON dentro del proyecto (`src/content/levels/a1…c2.json`, `tracks/everyday.json`, `tracks/deep.json`), escritos para la app por Claude.
+- Los niveles se basan en el **Marco Común Europeo (MCER)**, el **English Vocabulary Profile** como referencia de qué palabras son de cada nivel, y los temas habituales de los libros de texto de cada curso (Open Up, Active Minds, etc.). Deep words parte de las fichas _On the Farm_ y _At Home_.
+- Dibujos: **Twemoji** (CC BY 4.0). Iconos: **Phosphor** (MIT). Fuentes: Baloo 2 y Nunito (OFL). Todo va dentro de la app; no se descarga nada de fuera.
+- **El progreso de los niños** (apodo, avatar, puntos, racha) se guarda en el propio dispositivo (`localStorage`). Dentro de Claude, además, en la cuenta de la madre. No hay servidor propio ni se envía nada a terceros.
+
+## 3. Pendiente
+
+| #   | Hallazgo                                                                                                                                                                                                                                                                                                                                                                           | Prioridad |
+| --- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------- |
+| D1  | **La app solo se abre con la cuenta de Claude de la madre.** Para que los niños jueguen en su móvil o tablet hay que publicarla en la web (Vercel). Ver sección 4.                                                                                                                                                                                                                 | **P0**    |
+| D2  | Las confirmaciones (commits) llevan un autor genérico. Antes de subir a GitHub hay que poner el usuario y correo de GitHub de la dueña.                                                                                                                                                                                                                                            | P1        |
+| C1  | **Nadie ha revisado el contenido a mano.** Las pruebas comprueban la forma (que no se repitan respuestas, que las pistas no den la solución…), no que todo sea correcto y natural. Algún distractor es una forma inventada (p. ej. _dos_ en lugar de _does_), lo que es aceptable como error típico pero conviene revisar. Recomendado: que una profesora o la madre repase A1–B1. | P1        |
+| C2  | "My class" muestra los temas típicos del curso; falta meter las unidades del libro real de cada niño (con fotos del índice del libro).                                                                                                                                                                                                                                             | P1        |
+| T1  | Fuera de Claude, el progreso vive solo en ese dispositivo: si un niño cambia de tablet, hay que pasar el código de familia (ya existe). Una sincronización real necesitaría un servidor con cuentas, que **no recomendamos** con menores por privacidad.                                                                                                                           | P2        |
+| T2  | Vite 6 → 8 disponible. Sin vulnerabilidades en las dependencias de la app (`npm audit` = 0). Actualizar cuando haya tiempo, no es urgente.                                                                                                                                                                                                                                         | P2        |
+| T3  | La voz del dispositivo depende de que el móvil tenga una voz en inglés instalada (casi todos la tienen). En el iPhone, el interruptor de silencio puede silenciar la voz.                                                                                                                                                                                                          | P2        |
+
+## 4. Publicación recomendada
+
+**Vercel, plan gratuito (Hobby)**, que es para uso personal y no comercial, como este. La app es estática (no tiene servidor), así que encaja perfectamente.
+
+- **Por qué:** los niños abren un enlace normal en su móvil o tablet, sin cuenta de Claude; se puede **instalar como app** en la pantalla de inicio y funciona sin internet.
+- **Cómo, de forma profesional:** repositorio **privado** en GitHub → Vercel conectado al repositorio → cada cambio se publica solo, tras pasar las pruebas de CI.
+- **Qué se necesita:** usuario de GitHub y correo para los commits, y una cuenta de Vercel (se puede crear con el mismo GitHub).
+- **Privacidad:** la app no recoge datos; el enlace será público pero no aparecerá en buscadores (noindex). Una protección con contraseña en Vercel requiere el plan de pago.
+- El enlace de Claude puede seguir existiendo como versión con la voz de Claude.
+
+---
+
 # Auditoría 2 — 2 de diciembre de 2026
 
 Revisión completa de Txinparta English v1.0 (proyecto modular). Se ha combinado revisión manual del código con pruebas automáticas: **axe-core** (accesibilidad, 16 pantallas en modo claro y oscuro), un **intento de ataque** con un código de perfil manipulado, **contraste de color** de los 28 mundos, **análisis del contenido** (333 palabras, 143 preguntas de gramática, 112 frases) y tamaño del bundle.

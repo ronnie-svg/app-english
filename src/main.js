@@ -4,6 +4,8 @@ import "./styles/fonts.js";
 import "./styles/index.css";
 import { store, loadLocal } from "./core/store.js";
 import { initPlatform } from "./services/platform.js";
+import { onSpeechProblem } from "./services/speech.js";
+import { toast } from "./ui/components.js";
 import { renderWho } from "./ui/screens/who.js";
 import { renderHome } from "./ui/screens/home.js";
 import { showError, isAppError } from "./ui/errorScreen.js";
@@ -32,6 +34,9 @@ try {
 }
 
 // When running as a Claude artifact, use the Claude voice and sync progress.
+// If no voice can be heard, tell the player once what to check.
+onSpeechProblem(() => toast("No sound? Turn the volume up and check the silent switch. Tap to close."));
+
 initPlatform({
   onRemoteData: () => {
     if (document.querySelector("#cv")) return; // don't interrupt a running maze

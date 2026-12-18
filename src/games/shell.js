@@ -12,6 +12,7 @@ import { emo, ui } from "../ui/icons.js";
  * @param {{onQuit?:Function, onHelpOpen?:Function, onHelpClose?:Function}} [opts]
  */
 export function gameShell(world, game, body, opts = {}) {
+  window.scrollTo(0, 0); // games start at the top, with Exit and Pause in view
   $("#app").innerHTML =
     `<div class="wrap game" style="--c:${world.color}"><h1 class="sr-only">${esc(game.title)} · ${esc(world.title)}</h1>
     <div class="hud"><button class="back" id="quit">← Exit</button>

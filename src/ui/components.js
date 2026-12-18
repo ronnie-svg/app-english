@@ -30,3 +30,15 @@ export const band = (inner, backLabel, side) =>
 
 export const starsOf = (n) =>
   `<span class="stars" aria-label="${n} of 3 stars">${"★".repeat(n)}<i>${"★".repeat(3 - n)}</i></span>`;
+
+/** A short message at the bottom of the screen that goes away by itself. */
+export function toast(text, ms = 8000) {
+  document.querySelector(".toast")?.remove();
+  const t = document.createElement("div");
+  t.className = "toast";
+  t.setAttribute("role", "status");
+  t.textContent = text;
+  t.onclick = () => t.remove();
+  document.body.append(t);
+  setTimeout(() => t.remove(), ms);
+}

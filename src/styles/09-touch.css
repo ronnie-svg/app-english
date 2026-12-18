@@ -1,0 +1,145 @@
+/* Phones and tablets: maze touch controls, compact game bar, and the toast tip. */
+
+/* Maze on touch screens: the maze uses the full width and a big D-pad sits right under it,
+   so everything fits on a phone without scrolling. */
+.mz-help-touch {
+  display: none;
+}
+.note.mz-help,
+.note.mz-help-touch {
+  text-align: center;
+}
+.pad {
+  grid-template-columns: repeat(3, 84px);
+  grid-template-rows: repeat(2, 66px);
+  gap: 6px;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+.pad button {
+  font-size: 28px;
+  touch-action: none;
+}
+.pad button.on {
+  background: var(--c, var(--sun));
+  transform: scale(0.96);
+}
+@media (pointer: coarse) {
+  .mz-help {
+    display: none;
+  }
+  .mz-help-touch {
+    display: block;
+    margin: 6px 0 0;
+  }
+  .wrap.game .board {
+    width: min(100%, calc((100svh - 330px) * 15 / 11));
+    min-width: min(100%, 300px);
+  }
+}
+@media (max-width: 600px) and (pointer: coarse) {
+  .wrap.game:has(#pad) {
+    padding-left: 8px;
+    padding-right: 8px;
+  }
+  .wrap.game:has(#pad) .q {
+    padding: 10px 12px;
+    margin-bottom: 8px;
+  }
+  .pad {
+    margin-top: 10px;
+  }
+}
+
+.toast {
+  position: fixed;
+  left: 50%;
+  top: max(12px, env(safe-area-inset-top));
+  transform: translateX(-50%);
+  width: min(92vw, 460px);
+  padding: 12px 16px;
+  border-radius: 14px;
+  background: var(--ink);
+  color: var(--bg);
+  font-weight: 700;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+  z-index: 50;
+}
+@media (max-width: 600px) and (pointer: coarse) {
+  .wrap.game:has(#pad) .q {
+    min-height: 84px;
+  }
+  .wrap.game:has(#pad) .q .prompt {
+    font-size: 24px;
+  }
+  .wrap.game:has(#pad) .q .pic {
+    font-size: 40px;
+  }
+}
+.hud .short {
+  display: none;
+}
+@media (max-width: 600px) and (pointer: coarse) {
+  /* One-line game bar on phones. */
+  .wrap.game:has(#pad) .hud {
+    flex-wrap: nowrap;
+    gap: 6px;
+    padding: 6px 8px;
+    font-size: 14px;
+  }
+  .wrap.game:has(#pad) .hud .long {
+    display: none;
+  }
+  .wrap.game:has(#pad) .hud .short {
+    display: inline;
+  }
+  .wrap.game:has(#pad) .hud .back {
+    padding: 6px 8px;
+    white-space: nowrap;
+  }
+  .wrap.game:has(#pad) .hud .row {
+    flex-wrap: nowrap;
+  }
+  .wrap.game:has(#pad) .hud .pill {
+    padding: 4px 8px;
+    white-space: nowrap;
+  }
+  .wrap.game:has(#pad) .hearts {
+    font-size: 16px;
+    letter-spacing: 0;
+  }
+  .wrap.game:has(#pad) .hud .iconb {
+    width: 38px;
+    height: 38px;
+  }
+  .wrap.game:has(#pad) .speak {
+    padding: 6px 10px;
+  }
+}
+@media (max-width: 600px) and (pointer: coarse) {
+  /* The maze takes whatever height is left, so bar + question + maze + arrows fit the screen. */
+  .wrap.game:has(#pad) {
+    display: flex;
+    flex-direction: column;
+    height: 100svh;
+    padding-bottom: max(10px, env(safe-area-inset-bottom));
+  }
+  .wrap.game:has(#pad) .board {
+    flex: 1 1 0;
+    min-height: 150px;
+    width: auto;
+    min-width: 0;
+    max-width: 100%;
+    max-height: calc(100vw * 11 / 15);
+    align-self: center;
+  }
+  .wrap.game:has(#pad) .q .legend .chip {
+    padding: 2px 10px 2px 2px;
+    font-size: 15px;
+  }
+  .wrap.game:has(#pad) .mz-help-touch {
+    display: none;
+  }
+}

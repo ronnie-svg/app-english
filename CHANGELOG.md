@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.5.0 — 2026-12-18 (móvil)
+
+- **Maze en el móvil:** cruceta grande bajo el laberinto (se puede deslizar el pulgar entre flechas), deslizar sobre el laberinto, los toques ya no mueven por error, todo cabe en la pantalla sin scroll y barra de juego en una línea.
+- **Listen en el móvil:** si la voz de Claude falla o no arranca, habla la voz del dispositivo en inglés; si no se oye nada, aviso para subir el volumen o quitar el modo silencio.
+- Los juegos empiezan siempre arriba de la pantalla.
+- Orden: borrados los scripts de un solo uso, estilos táctiles en `09-touch.css`, Node 22, `noindex` para la web.
+- Auditoría 3 en `docs/AUDIT.md`.
+
 ## 1.4.0 — 2026-12-03 (temas y niveles)
 
 - **Deep words** con 8 mundos nuevos agrupados por temas: _People_ (feelings, health, jobs), _Sport & free time_ (sport, cooking, music & arts), _Our world_ (nature, space) y _Animals & the farm_.
