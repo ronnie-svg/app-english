@@ -149,7 +149,33 @@
         "My dad usually walks the dog.",
         "We have dinner at eight o'clock.",
         "Do you brush your teeth every night?"
-      ]
+      ],
+      "story": {
+        "title": "Ane's day",
+        "text": "Ane gets up at seven o'clock every morning. She has a shower and gets dressed. Then she has breakfast with her dad, usually cereal and milk. She goes to school by bus at eight. She has lunch at school at one o'clock. After school, she walks the dog and does her homework. She has dinner at eight and she goes to bed at half past nine.",
+        "questions": [
+          {
+            "q": "What time does Ane get up?",
+            "answer": "at seven",
+            "options": ["at seven", "at eight", "at nine"]
+          },
+          {
+            "q": "Who does she have breakfast with?",
+            "answer": "her dad",
+            "options": ["her dad", "her mum", "her brother"]
+          },
+          {
+            "q": "How does she go to school?",
+            "answer": "by bus",
+            "options": ["by bus", "on foot", "by car"]
+          },
+          {
+            "q": "What does she do after school?",
+            "answer": "She walks the dog and does her homework.",
+            "options": ["She walks the dog and does her homework.", "She goes swimming.", "She watches TV."]
+          }
+        ]
+      }
     },
     {
       "id": "p5town",
@@ -291,7 +317,33 @@
         "How do I get to the museum?",
         "There are two cinemas in my town.",
         "Go straight on and turn left."
-      ]
+      ],
+      "story": {
+        "title": "A walk in town",
+        "text": "On Saturday, Mikel walks around his town with his grandfather. First, they go to the bakery and buy some bread. Then they turn left and walk to the library, because Mikel wants a new book about dinosaurs. Next to the library there is a big park with a lake. They sit there and eat their bread. Finally, they go to the cinema to see a film about pirates.",
+        "questions": [
+          {
+            "q": "Who does Mikel walk with?",
+            "answer": "his grandfather",
+            "options": ["his grandfather", "his sister", "his friend"]
+          },
+          {
+            "q": "What do they buy at the bakery?",
+            "answer": "some bread",
+            "options": ["some bread", "a cake", "some milk"]
+          },
+          {
+            "q": "What is Mikel's new book about?",
+            "answer": "dinosaurs",
+            "options": ["dinosaurs", "pirates", "animals"]
+          },
+          {
+            "q": "What is next to the library?",
+            "answer": "a park",
+            "options": ["a park", "a hospital", "a museum"]
+          }
+        ]
+      }
     },
     {
       "id": "p5food",
@@ -433,7 +485,33 @@
         "How much milk is there?",
         "I don't like carrots.",
         "There are some apples on the table."
-      ]
+      ],
+      "story": {
+        "title": "The picnic",
+        "text": "It's a sunny day and Sara's class is having a picnic in the park. Sara has got cheese sandwiches, an apple and a bottle of water. Her friend Pablo has got pasta and two bananas. Pablo doesn't like apples, but he loves biscuits. Their teacher has got a big chocolate cake for everybody! After lunch, they play football and drink orange juice.",
+        "questions": [
+          {
+            "q": "Where is the picnic?",
+            "answer": "in the park",
+            "options": ["in the park", "at the beach", "at school"]
+          },
+          {
+            "q": "What has Sara got to drink?",
+            "answer": "water",
+            "options": ["water", "milk", "orange juice"]
+          },
+          {
+            "q": "What doesn't Pablo like?",
+            "answer": "apples",
+            "options": ["apples", "biscuits", "bananas"]
+          },
+          {
+            "q": "What has the teacher got?",
+            "answer": "a chocolate cake",
+            "options": ["a chocolate cake", "some pizza", "some eggs"]
+          }
+        ]
+      }
     },
     {
       "id": "p5xmas",
@@ -575,7 +653,710 @@
         "Can you help me with the decorations?",
         "Santa Claus brings presents.",
         "We are singing carols tonight."
-      ]
+      ],
+      "story": {
+        "title": "Christmas Eve",
+        "text": "It's Christmas Eve. Outside it's snowing, and the children are making a big snowman in the garden. Inside, there is a Christmas tree with lights, bells and a gold star on top. Before bed, Ibai puts his stocking near the fireplace. He leaves a gingerbread man and some milk for Santa Claus. In the morning, the biscuit isn't there, and there are presents under the tree!",
+        "questions": [
+          {
+            "q": "What's the weather like?",
+            "answer": "It's snowing.",
+            "options": ["It's snowing.", "It's sunny.", "It's raining."]
+          },
+          {
+            "q": "What is on top of the tree?",
+            "answer": "a gold star",
+            "options": ["a gold star", "a bell", "a candle"]
+          },
+          {
+            "q": "What does Ibai leave for Santa Claus?",
+            "answer": "a gingerbread man and some milk",
+            "options": ["a gingerbread man and some milk", "a carrot and some water", "a present"]
+          },
+          {
+            "q": "What is under the tree in the morning?",
+            "answer": "presents",
+            "options": ["presents", "a snowman", "a reindeer"]
+          }
+        ]
+      }
+    },
+    {
+      "id": "p5animals",
+      "title": "Animals",
+      "description": "Pets, farm and wild animals · has got, can / can't",
+      "icon": "🐶",
+      "words": [
+        {
+          "word": "dog",
+          "clue": "A pet that barks and loves to play.",
+          "picture": "🐶"
+        },
+        {
+          "word": "cat",
+          "clue": "A pet that says 'meow'.",
+          "picture": "🐱"
+        },
+        {
+          "word": "horse",
+          "clue": "A big animal you can ride on a farm.",
+          "picture": "🐴"
+        },
+        {
+          "word": "cow",
+          "clue": "A farm animal that gives us milk.",
+          "picture": "🐮"
+        },
+        {
+          "word": "rabbit",
+          "clue": "A small animal with long ears that eats carrots.",
+          "picture": "🐰"
+        },
+        {
+          "word": "bird",
+          "clue": "It has wings and feathers and it can fly.",
+          "picture": "🐦"
+        },
+        {
+          "word": "frog",
+          "clue": "A small green animal that jumps and lives near water.",
+          "picture": "🐸"
+        },
+        {
+          "word": "lion",
+          "clue": "A big wild cat. It is the king of the jungle.",
+          "picture": "🦁"
+        },
+        {
+          "word": "monkey",
+          "clue": "It lives in trees and loves bananas.",
+          "picture": "🐵"
+        },
+        {
+          "word": "elephant",
+          "clue": "A very big grey animal with a long nose.",
+          "picture": "🐘"
+        },
+        {
+          "word": "duck",
+          "clue": "A bird that swims and says 'quack'.",
+          "picture": "🦆"
+        },
+        {
+          "word": "snake",
+          "clue": "A long animal with no legs.",
+          "picture": "🐍"
+        },
+        {
+          "word": "giraffe",
+          "clue": "A very tall animal with a long neck.",
+          "picture": "🦒"
+        }
+      ],
+      "grammar": [
+        {
+          "sentence": "A giraffe ___ a long neck.",
+          "answer": "has",
+          "distractors": ["have", "is"],
+          "tip": "He, she, it: has."
+        },
+        {
+          "sentence": "Birds ___ fly.",
+          "answer": "can",
+          "distractors": ["cans", "are"],
+          "tip": "can + verb: birds can fly."
+        },
+        {
+          "sentence": "Fish can't ___.",
+          "answer": "walk",
+          "distractors": ["walks", "walking"],
+          "tip": "After can / can't, use the verb with no -s."
+        },
+        {
+          "sentence": "I've got two ___.",
+          "answer": "rabbits",
+          "distractors": ["rabbit", "rabbites"],
+          "tip": "Plural: add -s."
+        },
+        {
+          "sentence": "Look! The monkey ___ eating a banana.",
+          "answer": "is",
+          "distractors": ["are", "am"],
+          "tip": "The monkey (it) is…"
+        },
+        {
+          "sentence": "___ you got a pet?",
+          "answer": "Have",
+          "distractors": ["Has", "Are"],
+          "tip": "Have you got…? Has he got…?"
+        },
+        {
+          "sentence": "Elephants ___ very big.",
+          "answer": "are",
+          "distractors": ["is", "am"],
+          "tip": "They are…"
+        },
+        {
+          "sentence": "A snake ___ got legs.",
+          "answer": "hasn't",
+          "distractors": ["haven't", "isn't"],
+          "tip": "It hasn't got…"
+        },
+        {
+          "sentence": "This is ___ elephant.",
+          "answer": "an",
+          "distractors": ["a", "some"],
+          "tip": "an before a, e, i, o, u sounds."
+        },
+        {
+          "sentence": "Where ___ ducks live? Near water.",
+          "answer": "do",
+          "distractors": ["does", "are"],
+          "tip": "Questions with they: do."
+        }
+      ],
+      "sentences": [
+        "My dog can run very fast.",
+        "The cat is sleeping on the sofa.",
+        "A giraffe has got a long neck.",
+        "Monkeys love bananas.",
+        "Fish live in the water.",
+        "I've got two rabbits.",
+        "The lion is a big wild cat.",
+        "Can a duck swim? Yes, it can."
+      ],
+      "color": "#2e7d6b",
+      "wordsOnly": false,
+      "story": {
+        "title": "A day at the zoo",
+        "text": "Today Ana goes to the zoo with her class. First, she sees the elephants. They are very big and grey. Then she sees a giraffe. It has got a very long neck and it eats leaves from a tall tree. Ana's favourite animals are the monkeys. They jump and play, and one monkey takes a banana from a boy! At home, Ana has got a cat called Luna. Luna can't climb trees like a monkey, but she is very funny.",
+        "questions": [
+          {
+            "q": "Who does Ana go to the zoo with?",
+            "answer": "her class",
+            "options": ["her class", "her family", "her cat"]
+          },
+          {
+            "q": "What colour are the elephants?",
+            "answer": "grey",
+            "options": ["grey", "brown", "white"]
+          },
+          {
+            "q": "What does the giraffe eat?",
+            "answer": "leaves",
+            "options": ["leaves", "bananas", "fish"]
+          },
+          {
+            "q": "What are Ana's favourite animals?",
+            "answer": "the monkeys",
+            "options": ["the monkeys", "the elephants", "the lions"]
+          }
+        ]
+      }
+    },
+    {
+      "id": "p5clothes",
+      "title": "Clothes",
+      "description": "What are you wearing? · present continuous, this / these",
+      "icon": "👕",
+      "words": [
+        {
+          "word": "T-shirt",
+          "clue": "You wear it on top in summer. It has short sleeves.",
+          "picture": "👕"
+        },
+        {
+          "word": "jeans",
+          "clue": "Blue trousers made of strong cotton.",
+          "picture": "👖"
+        },
+        {
+          "word": "dress",
+          "clue": "Girls and women wear it. It's a skirt and a top in one.",
+          "picture": "👗"
+        },
+        {
+          "word": "trainers",
+          "clue": "Sports shoes.",
+          "picture": "👟"
+        },
+        {
+          "word": "cap",
+          "clue": "A hat with a peak. People wear it for sport.",
+          "picture": "🧢"
+        },
+        {
+          "word": "jacket",
+          "clue": "A short coat.",
+          "picture": "🧥"
+        },
+        {
+          "word": "socks",
+          "clue": "You wear them on your feet, inside your shoes.",
+          "picture": "🧦"
+        },
+        {
+          "word": "hat",
+          "clue": "You wear it on your head.",
+          "picture": "👒"
+        },
+        {
+          "word": "shorts",
+          "clue": "Trousers that stop above your knees. You wear them in summer.",
+          "picture": "🩳"
+        },
+        {
+          "word": "swimsuit",
+          "clue": "You wear it at the swimming pool.",
+          "picture": "🩱"
+        },
+        {
+          "word": "glasses",
+          "clue": "You wear them to see better.",
+          "picture": "👓"
+        },
+        {
+          "word": "tie",
+          "clue": "Men wear it with a shirt for work.",
+          "picture": "👔"
+        }
+      ],
+      "grammar": [
+        {
+          "sentence": "She ___ wearing a red dress.",
+          "answer": "is",
+          "distractors": ["are", "am"],
+          "tip": "She is wearing…"
+        },
+        {
+          "sentence": "I'm ___ my new trainers.",
+          "answer": "wearing",
+          "distractors": ["wear", "wears"],
+          "tip": "Present continuous: am / is / are + -ing."
+        },
+        {
+          "sentence": "___ socks are blue.",
+          "answer": "These",
+          "distractors": ["This", "That"],
+          "tip": "These + plural (socks)."
+        },
+        {
+          "sentence": "___ T-shirt is too small.",
+          "answer": "This",
+          "distractors": ["These", "Those"],
+          "tip": "This + one thing."
+        },
+        {
+          "sentence": "Are you wearing a cap? Yes, I ___.",
+          "answer": "am",
+          "distractors": ["is", "are"],
+          "tip": "Short answer: Yes, I am."
+        },
+        {
+          "sentence": "He isn't ___ a jacket.",
+          "answer": "wearing",
+          "distractors": ["wear", "wore"],
+          "tip": "isn't + -ing."
+        },
+        {
+          "sentence": "Put ___ your coat, it's cold!",
+          "answer": "on",
+          "distractors": ["in", "at"],
+          "tip": "put on = start wearing."
+        },
+        {
+          "sentence": "Take ___ your shoes, please.",
+          "answer": "off",
+          "distractors": ["of", "out"],
+          "tip": "take off = stop wearing."
+        },
+        {
+          "sentence": "My jeans ___ blue.",
+          "answer": "are",
+          "distractors": ["is", "am"],
+          "tip": "Jeans is plural: they are."
+        },
+        {
+          "sentence": "Whose cap is this? It's ___.",
+          "answer": "mine",
+          "distractors": ["my", "me"],
+          "tip": "It's mine = it's my cap."
+        }
+      ],
+      "sentences": [
+        "I'm wearing a blue T-shirt.",
+        "These socks are very warm.",
+        "She is wearing a beautiful dress.",
+        "Put on your jacket, it's cold.",
+        "My trainers are new.",
+        "He is wearing a cap and shorts.",
+        "This hat is too big for me.",
+        "Take off your shoes, please."
+      ],
+      "color": "#8a4f7d",
+      "wordsOnly": false,
+      "story": {
+        "title": "Ready for the party",
+        "text": "It's Saturday and Leo is going to a party. He opens his wardrobe. 'What can I wear?' he asks. His jeans are dirty, so he puts on his black shorts. Then he chooses a green T-shirt and his new trainers. His sister Maia is wearing a yellow dress and a hat. 'You look great!' says Mum. 'But take your jacket. It's windy today!'",
+        "questions": [
+          {
+            "q": "What day is it?",
+            "answer": "Saturday",
+            "options": ["Saturday", "Sunday", "Friday"]
+          },
+          {
+            "q": "Why doesn't Leo wear his jeans?",
+            "answer": "They are dirty.",
+            "options": ["They are dirty.", "They are too small.", "They are wet."]
+          },
+          {
+            "q": "What colour is Maia's dress?",
+            "answer": "yellow",
+            "options": ["yellow", "green", "black"]
+          },
+          {
+            "q": "What does Mum tell Leo to take?",
+            "answer": "his jacket",
+            "options": ["his jacket", "his cap", "an umbrella"]
+          }
+        ]
+      }
+    },
+    {
+      "id": "p5body",
+      "title": "My body",
+      "description": "Parts of the body · have got, plurals (teeth, feet)",
+      "icon": "💪",
+      "words": [
+        {
+          "word": "eye",
+          "clue": "You see with it.",
+          "picture": "👁️"
+        },
+        {
+          "word": "ear",
+          "clue": "You hear with it.",
+          "picture": "👂"
+        },
+        {
+          "word": "nose",
+          "clue": "You smell with it.",
+          "picture": "👃"
+        },
+        {
+          "word": "mouth",
+          "clue": "You eat and speak with it.",
+          "picture": "👄"
+        },
+        {
+          "word": "tooth",
+          "clue": "It's white and you brush it every day.",
+          "picture": "🦷"
+        },
+        {
+          "word": "hand",
+          "clue": "It's at the end of your arm.",
+          "picture": "✋"
+        },
+        {
+          "word": "foot",
+          "clue": "You walk on it. It's at the end of your leg.",
+          "picture": "🦶"
+        },
+        {
+          "word": "leg",
+          "clue": "You have two and you run with them.",
+          "picture": "🦵"
+        },
+        {
+          "word": "arm",
+          "clue": "You have two. You can lift things with them.",
+          "picture": "💪"
+        },
+        {
+          "word": "hair",
+          "clue": "It grows on your head. It can be long or short.",
+          "picture": "💇"
+        },
+        {
+          "word": "tongue",
+          "clue": "It's pink and it's inside your mouth.",
+          "picture": "👅"
+        },
+        {
+          "word": "finger",
+          "clue": "You have five on each hand.",
+          "picture": "☝️"
+        }
+      ],
+      "grammar": [
+        {
+          "sentence": "I've got two blue ___.",
+          "answer": "eyes",
+          "distractors": ["eye", "an eye"],
+          "tip": "Plural: two eyes."
+        },
+        {
+          "sentence": "Brush your ___ twice a day.",
+          "answer": "teeth",
+          "distractors": ["tooths", "tooth"],
+          "tip": "One tooth, two teeth."
+        },
+        {
+          "sentence": "My ___ hurt after the long walk.",
+          "answer": "feet",
+          "distractors": ["foots", "foot"],
+          "tip": "One foot, two feet."
+        },
+        {
+          "sentence": "She ___ got long hair.",
+          "answer": "has",
+          "distractors": ["have", "is"],
+          "tip": "She has got…"
+        },
+        {
+          "sentence": "His hair ___ short.",
+          "answer": "is",
+          "distractors": ["are", "have"],
+          "tip": "Hair is singular: it is."
+        },
+        {
+          "sentence": "Touch your nose ___ your finger.",
+          "answer": "with",
+          "distractors": ["on", "at"],
+          "tip": "with = using."
+        },
+        {
+          "sentence": "My eyes ___ brown.",
+          "answer": "are",
+          "distractors": ["is", "am"],
+          "tip": "Eyes are…"
+        },
+        {
+          "sentence": "How many fingers ___ you got?",
+          "answer": "have",
+          "distractors": ["has", "do"],
+          "tip": "Have you got…?"
+        },
+        {
+          "sentence": "Wash ___ hands before lunch.",
+          "answer": "your",
+          "distractors": ["you", "yours"],
+          "tip": "your + noun."
+        },
+        {
+          "sentence": "Does he have blue eyes? No, he ___.",
+          "answer": "doesn't",
+          "distractors": ["don't", "isn't"],
+          "tip": "Does…? No, he doesn't."
+        }
+      ],
+      "sentences": [
+        "I've got brown eyes and short hair.",
+        "Brush your teeth after dinner.",
+        "My feet hurt after the walk.",
+        "She has got long, curly hair.",
+        "We hear with our ears.",
+        "Wash your hands before lunch.",
+        "Elephants have got big ears.",
+        "Touch your nose with your finger."
+      ],
+      "color": "#a65e1a",
+      "wordsOnly": false,
+      "story": {
+        "title": "Jon's monster",
+        "text": "In Art class, Jon draws a funny monster. It has got three eyes, two big ears and a very long nose. It's got four arms and six legs, so it can run very fast! Its hair is green and very long. The monster has got only one tooth, but it smiles all the time. Jon calls his monster Mo. His teacher puts the drawing on the wall.",
+        "questions": [
+          {
+            "q": "How many eyes has the monster got?",
+            "answer": "three",
+            "options": ["three", "two", "four"]
+          },
+          {
+            "q": "What colour is its hair?",
+            "answer": "green",
+            "options": ["green", "blue", "red"]
+          },
+          {
+            "q": "How many teeth has it got?",
+            "answer": "one",
+            "options": ["one", "three", "none"]
+          },
+          {
+            "q": "Where does the teacher put the drawing?",
+            "answer": "on the wall",
+            "options": ["on the wall", "in a book", "on the door"]
+          }
+        ]
+      }
+    },
+    {
+      "id": "p5family",
+      "title": "My family",
+      "description": "Family members · my / his / her, 's",
+      "icon": "👪",
+      "words": [
+        {
+          "word": "mother",
+          "clue": "Your mum.",
+          "picture": "👩"
+        },
+        {
+          "word": "father",
+          "clue": "Your dad.",
+          "picture": "👨"
+        },
+        {
+          "word": "sister",
+          "clue": "A girl with the same parents as you.",
+          "picture": "👧"
+        },
+        {
+          "word": "brother",
+          "clue": "A boy with the same parents as you.",
+          "picture": "👦"
+        },
+        {
+          "word": "grandmother",
+          "clue": "Your mum's mum or your dad's mum.",
+          "picture": "👵"
+        },
+        {
+          "word": "grandfather",
+          "clue": "Your mum's dad or your dad's dad.",
+          "picture": "👴"
+        },
+        {
+          "word": "baby",
+          "clue": "A very young child who can't walk or talk yet.",
+          "picture": "👶"
+        },
+        {
+          "word": "uncle",
+          "clue": "Your mum's or dad's brother.",
+          "picture": "🧔"
+        },
+        {
+          "word": "aunt",
+          "clue": "Your mum's or dad's sister.",
+          "picture": "👩‍🦰"
+        },
+        {
+          "word": "cousin",
+          "clue": "The child of your aunt and uncle.",
+          "picture": "🧒"
+        },
+        {
+          "word": "parents",
+          "clue": "Your mum and dad together.",
+          "picture": "👫"
+        },
+        {
+          "word": "twins",
+          "clue": "Two children born on the same day to the same mum.",
+          "picture": "👭"
+        }
+      ],
+      "grammar": [
+        {
+          "sentence": "This is ___ sister. Her name is Eva.",
+          "answer": "my",
+          "distractors": ["me", "I"],
+          "tip": "my + noun."
+        },
+        {
+          "sentence": "Tom is ___ brother.",
+          "answer": "Ana's",
+          "distractors": ["Ana", "Anas"],
+          "tip": "Ana's brother = the brother of Ana."
+        },
+        {
+          "sentence": "___ name is Peter. He is my dad.",
+          "answer": "His",
+          "distractors": ["Her", "He"],
+          "tip": "He → his."
+        },
+        {
+          "sentence": "___ name is Lucy. She is my aunt.",
+          "answer": "Her",
+          "distractors": ["His", "She"],
+          "tip": "She → her."
+        },
+        {
+          "sentence": "I ___ got two cousins.",
+          "answer": "have",
+          "distractors": ["has", "am"],
+          "tip": "I have got…"
+        },
+        {
+          "sentence": "My grandparents ___ in a village.",
+          "answer": "live",
+          "distractors": ["lives", "living"],
+          "tip": "They live…"
+        },
+        {
+          "sentence": "How old ___ your brother?",
+          "answer": "is",
+          "distractors": ["are", "has"],
+          "tip": "How old is he?"
+        },
+        {
+          "sentence": "My parents ___ teachers.",
+          "answer": "are",
+          "distractors": ["is", "am"],
+          "tip": "They are…"
+        },
+        {
+          "sentence": "Who's that? It's ___ uncle.",
+          "answer": "our",
+          "distractors": ["we", "us"],
+          "tip": "we → our."
+        },
+        {
+          "sentence": "My baby brother ___ walk yet.",
+          "answer": "can't",
+          "distractors": ["don't", "isn't"],
+          "tip": "can't + verb."
+        }
+      ],
+      "sentences": [
+        "This is my sister. Her name is Eva.",
+        "My grandparents live in a village.",
+        "I have got two cousins.",
+        "My dad's brother is my uncle.",
+        "Our baby can't walk yet.",
+        "His name is Peter.",
+        "My parents are teachers.",
+        "How old is your brother?"
+      ],
+      "color": "#33608c",
+      "wordsOnly": false,
+      "story": {
+        "title": "Sunday lunch",
+        "text": "Every Sunday, Irene's family has lunch at her grandparents' house. Her grandmother makes paella and her grandfather tells funny stories. Irene's aunt and uncle come too, with her cousin Marco. Marco is six and he loves football. Irene's baby sister, Nora, sleeps after lunch. Then everybody goes for a walk in the park. Irene loves Sundays!",
+        "questions": [
+          {
+            "q": "Where does the family have lunch on Sundays?",
+            "answer": "at the grandparents' house",
+            "options": ["at the grandparents' house", "at a restaurant", "at school"]
+          },
+          {
+            "q": "Who makes paella?",
+            "answer": "her grandmother",
+            "options": ["her grandmother", "her aunt", "her father"]
+          },
+          {
+            "q": "How old is Marco?",
+            "answer": "six",
+            "options": ["six", "ten", "two"]
+          },
+          {
+            "q": "What does Nora do after lunch?",
+            "answer": "She sleeps.",
+            "options": ["She sleeps.", "She plays football.", "She makes paella."]
+          }
+        ]
+      }
     }
   ]
 }

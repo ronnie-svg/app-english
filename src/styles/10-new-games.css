@@ -1,0 +1,235 @@
+/* Story time, Word guess and Crossword. */
+
+/* Story time */
+.story h2 {
+  margin: 0;
+  font-size: 22px;
+}
+.storytext {
+  font-size: 19px;
+  line-height: 1.6;
+  margin: 10px 0 0;
+}
+.qtext {
+  font-size: 19px;
+  margin: 0 0 10px;
+}
+.opts {
+  display: grid;
+  gap: 8px;
+}
+.opt {
+  text-align: left;
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: 2px solid var(--line, #c9d6e2);
+  background: var(--card);
+  color: var(--ink);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+.opt:hover:not(:disabled) {
+  border-color: var(--c, var(--sun));
+}
+.opt.good {
+  background: #2e7d6b;
+  border-color: #2e7d6b;
+  color: #fff;
+}
+.opt.wrong {
+  background: #c0394b;
+  border-color: #c0394b;
+  color: #fff;
+}
+.opt:disabled {
+  cursor: default;
+}
+.tag.dict {
+  display: inline-block;
+  margin: 0 0 8px;
+}
+
+/* Word guess */
+.ggrid {
+  display: grid;
+  gap: 6px;
+  margin: 14px auto 6px;
+  width: min(100%, calc(var(--n) * 52px));
+}
+.grow {
+  display: grid;
+  grid-template-columns: repeat(var(--n), 1fr);
+  gap: 6px;
+}
+.gcell {
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  border: 2px solid var(--line, #c9d6e2);
+  border-radius: 10px;
+  font:
+    800 clamp(18px, 6vw, 26px) / 1 "Baloo 2",
+    sans-serif;
+  text-transform: uppercase;
+  background: var(--card);
+}
+.gcell.typed {
+  border-color: var(--ink);
+}
+.gcell.ok,
+.key.ok {
+  background: #2e7d6b;
+  border-color: #2e7d6b;
+  color: #fff;
+}
+.gcell.near,
+.key.near {
+  background: #ffd166;
+  border-color: #ffd166;
+  color: #10243a;
+}
+.gcell.no,
+.key.no {
+  background: #5b6b7b;
+  border-color: #5b6b7b;
+  color: #fff;
+}
+.kb {
+  display: grid;
+  gap: 6px;
+  margin-top: 8px;
+  user-select: none;
+}
+.kbr {
+  display: flex;
+  gap: 4px;
+  justify-content: center;
+}
+.key {
+  flex: 1 1 0;
+  max-width: 44px;
+  min-height: 46px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--card);
+  color: var(--ink);
+  font:
+    800 17px / 1 "Nunito",
+    sans-serif;
+  text-transform: uppercase;
+  cursor: pointer;
+  touch-action: manipulation;
+  box-shadow: inset 0 0 0 2px var(--line, #c9d6e2);
+}
+.key.wide {
+  flex: 1.6 1 0;
+  max-width: 72px;
+  font-size: 14px;
+  text-transform: none;
+}
+
+/* Crossword */
+.xwrap {
+  display: grid;
+  gap: 16px;
+  align-items: start;
+}
+@media (min-width: 760px) {
+  .xwrap {
+    grid-template-columns: auto 1fr;
+  }
+}
+.xgrid {
+  display: grid;
+  grid-template-columns: repeat(var(--w), minmax(0, 40px));
+  gap: 2px;
+  justify-content: center;
+  max-width: 100%;
+}
+.xblank {
+  aspect-ratio: 1;
+}
+.xcell {
+  position: relative;
+  aspect-ratio: 1;
+}
+.xcell input {
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  border: 2px solid var(--ink);
+  border-radius: 6px;
+  background: #fff;
+  color: #10243a;
+  text-align: center;
+  font:
+    800 clamp(14px, 4.5vw, 22px) / 1 "Baloo 2",
+    sans-serif;
+  text-transform: uppercase;
+  padding: 0;
+  caret-color: transparent;
+}
+.xcell input.on {
+  background: #fff3cf;
+}
+.xcell input:focus {
+  outline: 3px solid var(--c, var(--sun));
+  outline-offset: 0;
+  background: #ffd166;
+}
+.xcell input.good {
+  background: #d6f0e8;
+  border-color: #2e7d6b;
+}
+.xcell input.bad {
+  background: #f9d7dc;
+  border-color: #c0394b;
+}
+.xn {
+  position: absolute;
+  top: 1px;
+  left: 3px;
+  font-size: 10px;
+  font-weight: 800;
+  color: #10243a;
+  pointer-events: none;
+}
+.xclues h3 {
+  margin: 10px 0 4px;
+  font-size: 17px;
+}
+.xclues ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 4px;
+}
+.clue {
+  width: 100%;
+  text-align: left;
+  border: 0;
+  border-radius: 10px;
+  padding: 6px 10px;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  cursor: pointer;
+}
+.clue.on {
+  background: #fff3cf;
+  color: #10243a;
+}
+.xnow {
+  position: sticky;
+  top: 0;
+  margin: 0;
+  padding: 8px 10px;
+  border-radius: 10px;
+  background: var(--card);
+  min-height: 1.5em;
+}
+.rep td.na {
+  color: var(--soft);
+}

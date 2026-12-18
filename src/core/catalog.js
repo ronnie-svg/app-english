@@ -1,4 +1,5 @@
-// Static description of the five games (no behaviour here — see src/games).
+// Static description of the games (no behaviour here — see src/games).
+// Which games a world offers depends on its level and content: see gamesFor() in content.js.
 // Game ids are stored in saved progress, so do not rename them.
 
 export const GAMES = [
@@ -42,6 +43,30 @@ export const GAMES = [
     description: "60 seconds: do the picture and the word match?",
     difficulty: "Challenge",
   },
+  {
+    id: "story",
+    color: "#2e7d6b",
+    icon: "book-bookmark",
+    title: "Story time",
+    description: "Read or listen to a short story and answer.",
+    difficulty: "Reading",
+  },
+  {
+    id: "guess",
+    color: "#33608c",
+    icon: "lightbulb",
+    title: "Word guess",
+    description: "Guess the word in six tries, with a clue.",
+    difficulty: "Puzzle",
+  },
+  {
+    id: "cross",
+    color: "#7a5c3e",
+    icon: "grid-nine",
+    title: "Crossword",
+    description: "Fill the crossword with the meanings as clues.",
+    difficulty: "Puzzle",
+  },
 ];
 
 export const gameById = (id) => GAMES.find((g) => g.id === id);
@@ -58,6 +83,7 @@ export const HOW_TO = {
     "Look at the picture and read the clue.",
     "Press Listen if you need help.",
     "Write the word. Hint shows one letter (fewer points).",
+    "The last three words are a dictation: listen and write!",
   ],
   sent: [
     "Tap the words in the right order.",
@@ -68,6 +94,21 @@ export const HOW_TO = {
     "Look at the picture and the word. Do they match?",
     "Press Yes or No (or the → and ← keys) before the small bar runs out.",
     "Green ✓ = right. Red ✗ = wrong (−2 seconds). Answer fast for more points. Too fast or too slow? Change the game speed in Settings.",
+  ],
+  story: [
+    "Read the story. Press Listen to hear it.",
+    "Answer the questions. You can read the story again any time.",
+    "Every right answer = 10 points.",
+  ],
+  guess: [
+    "Read the clue and write a word with the right number of letters.",
+    "Green = right letter, right place. Yellow = in the word, wrong place. Grey = not in the word.",
+    "You have six tries. Fewer tries = more points!",
+  ],
+  cross: [
+    "Tap a clue or a square and write the word.",
+    "Across words go → and down words go ↓. Tap the square again to change direction.",
+    "Press Check to see your mistakes. Finish when you are ready.",
   ],
 };
 

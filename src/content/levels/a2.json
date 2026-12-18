@@ -149,7 +149,33 @@
         "She is really good at Maths.",
         "We don't have school on Saturdays.",
         "My favourite subject is Art."
-      ]
+      ],
+      "story": {
+        "title": "A new timetable",
+        "text": "Ekaitz is in his first year at secondary school. On Mondays, he has Maths first, then Geography and English. At eleven o'clock there is a break, and he plays basketball with his friends. After the break he has Science, his favourite subject, because they do experiments in the lab. He doesn't like History very much, because there are a lot of dates to learn. On Friday he has a Maths exam, so he is a bit nervous.",
+        "questions": [
+          {
+            "q": "What is his first lesson on Mondays?",
+            "answer": "Maths",
+            "options": ["Maths", "Science", "History"]
+          },
+          {
+            "q": "What does he do at break?",
+            "answer": "He plays basketball.",
+            "options": ["He plays basketball.", "He reads a book.", "He does his homework."]
+          },
+          {
+            "q": "Why does he like Science?",
+            "answer": "They do experiments.",
+            "options": ["They do experiments.", "The teacher is funny.", "It's easy."]
+          },
+          {
+            "q": "What happens on Friday?",
+            "answer": "He has a Maths exam.",
+            "options": ["He has a Maths exam.", "He has a party.", "He doesn't go to school."]
+          }
+        ]
+      }
     },
     {
       "id": "e1free",
@@ -291,7 +317,33 @@
         "She is very good at skateboarding.",
         "What do you do at the weekend?",
         "We are going fishing on Sunday."
-      ]
+      ],
+      "story": {
+        "title": "Different hobbies",
+        "text": "Naia and her brother Aitor like different things. Naia loves sport: she goes swimming on Tuesdays and rides her bike at the weekend. Aitor prefers staying at home. He plays video games, reads comics and plays the guitar. But on Sundays they both do the same thing: they go fishing with their grandfather at the river. They never catch a big fish, but they always have fun.",
+        "questions": [
+          {
+            "q": "When does Naia go swimming?",
+            "answer": "on Tuesdays",
+            "options": ["on Tuesdays", "at the weekend", "every day"]
+          },
+          {
+            "q": "What instrument does Aitor play?",
+            "answer": "the guitar",
+            "options": ["the guitar", "the piano", "the drums"]
+          },
+          {
+            "q": "What do they do on Sundays?",
+            "answer": "They go fishing.",
+            "options": ["They go fishing.", "They go shopping.", "They watch TV."]
+          },
+          {
+            "q": "Who do they go with?",
+            "answer": "their grandfather",
+            "options": ["their grandfather", "their mum", "their friends"]
+          }
+        ]
+      }
     },
     {
       "id": "e1feel",
@@ -434,7 +486,539 @@
         "This film is really boring.",
         "Has she got any brothers or sisters?"
       ],
-      "withClue": true
+      "withClue": true,
+      "story": {
+        "title": "The school concert",
+        "text": "Today is the school concert and Amaia is very nervous. She has to sing alone in front of everybody! Before the concert she is worried, because she can't remember the first line. Her friend Jon helps her. When she starts to sing, she isn't scared any more. At the end, everybody claps and Amaia is so happy. Her parents are very proud of her. After the concert she is tired, but excited about next year.",
+        "questions": [
+          {
+            "q": "Why is Amaia nervous?",
+            "answer": "She has to sing alone.",
+            "options": ["She has to sing alone.", "She has an exam.", "She is ill."]
+          },
+          {
+            "q": "Who helps her?",
+            "answer": "her friend Jon",
+            "options": ["her friend Jon", "her teacher", "her mum"]
+          },
+          {
+            "q": "How do her parents feel?",
+            "answer": "proud",
+            "options": ["proud", "angry", "bored"]
+          },
+          {
+            "q": "How does she feel after the concert?",
+            "answer": "tired but excited",
+            "options": ["tired but excited", "sad", "confused"]
+          }
+        ]
+      }
+    },
+    {
+      "id": "e1past",
+      "title": "Last weekend",
+      "description": "Past simple: was / were, regular and irregular verbs",
+      "icon": "🗓️",
+      "withClue": true,
+      "words": [
+        {
+          "word": "went",
+          "clue": "Past of 'go'.",
+          "picture": "🚶"
+        },
+        {
+          "word": "ate",
+          "clue": "Past of 'eat'.",
+          "picture": "🍽️"
+        },
+        {
+          "word": "saw",
+          "clue": "Past of 'see'.",
+          "picture": "👀"
+        },
+        {
+          "word": "drank",
+          "clue": "Past of 'drink'.",
+          "picture": "🥤"
+        },
+        {
+          "word": "swam",
+          "clue": "Past of 'swim'.",
+          "picture": "🏊"
+        },
+        {
+          "word": "rode",
+          "clue": "Past of 'ride'.",
+          "picture": "🚲"
+        },
+        {
+          "word": "bought",
+          "clue": "Past of 'buy'.",
+          "picture": "🛍️"
+        },
+        {
+          "word": "wrote",
+          "clue": "Past of 'write'.",
+          "picture": "✍️"
+        },
+        {
+          "word": "slept",
+          "clue": "Past of 'sleep'.",
+          "picture": "😴"
+        },
+        {
+          "word": "made",
+          "clue": "Past of 'make'.",
+          "picture": "🧁"
+        },
+        {
+          "word": "took",
+          "clue": "Past of 'take'.",
+          "picture": "📸"
+        },
+        {
+          "word": "won",
+          "clue": "Past of 'win'.",
+          "picture": "🏆"
+        }
+      ],
+      "grammar": [
+        {
+          "sentence": "Yesterday I ___ football with my friends.",
+          "answer": "played",
+          "distractors": ["play", "plaied"],
+          "tip": "Regular verbs: add -ed."
+        },
+        {
+          "sentence": "We ___ to Bilbao last weekend.",
+          "answer": "went",
+          "distractors": ["goed", "go"],
+          "tip": "go → went (irregular)."
+        },
+        {
+          "sentence": "She ___ a pizza for dinner.",
+          "answer": "ate",
+          "distractors": ["eated", "eat"],
+          "tip": "eat → ate (irregular)."
+        },
+        {
+          "sentence": "___ you see the film? Yes, I did.",
+          "answer": "Did",
+          "distractors": ["Do", "Were"],
+          "tip": "Past questions: Did + verb."
+        },
+        {
+          "sentence": "I ___ go to school on Saturday.",
+          "answer": "didn't",
+          "distractors": ["don't", "wasn't"],
+          "tip": "Past negative: didn't + verb."
+        },
+        {
+          "sentence": "Last summer they ___ in the sea every day.",
+          "answer": "swam",
+          "distractors": ["swimmed", "swim"],
+          "tip": "swim → swam."
+        },
+        {
+          "sentence": "It ___ very cold yesterday.",
+          "answer": "was",
+          "distractors": ["were", "is"],
+          "tip": "I / he / she / it was."
+        },
+        {
+          "sentence": "We ___ at the cinema on Friday.",
+          "answer": "were",
+          "distractors": ["was", "are"],
+          "tip": "we / you / they were."
+        },
+        {
+          "sentence": "What ___ you do last weekend?",
+          "answer": "did",
+          "distractors": ["do", "was"],
+          "tip": "What did you do?"
+        },
+        {
+          "sentence": "He ___ a new bike last month.",
+          "answer": "bought",
+          "distractors": ["buyed", "buy"],
+          "tip": "buy → bought."
+        }
+      ],
+      "sentences": [
+        "Last weekend I went to the beach.",
+        "We played football in the park.",
+        "Did you see the match yesterday?",
+        "She didn't go to school on Monday.",
+        "It was very cold last night.",
+        "They swam in the sea every day.",
+        "My dad made pancakes for breakfast.",
+        "I slept for ten hours!"
+      ],
+      "color": "#7a5c3e",
+      "wordsOnly": false,
+      "story": {
+        "title": "A weekend in the mountains",
+        "text": "Last weekend, Unai and his family went to the mountains. On Saturday morning, they walked for three hours and they saw some horses near a lake. At lunchtime, they ate sandwiches and drank hot chocolate. In the afternoon it rained, so they played cards in their cabin. On Sunday, Unai's dad made pancakes for breakfast. They didn't want to go home!",
+        "questions": [
+          {
+            "q": "Where did Unai's family go?",
+            "answer": "to the mountains",
+            "options": ["to the mountains", "to the beach", "to the city"]
+          },
+          {
+            "q": "What did they see near the lake?",
+            "answer": "some horses",
+            "options": ["some horses", "some cows", "a bear"]
+          },
+          {
+            "q": "What did they do when it rained?",
+            "answer": "They played cards.",
+            "options": ["They played cards.", "They swam.", "They went home."]
+          },
+          {
+            "q": "Who made pancakes?",
+            "answer": "Unai's dad",
+            "options": ["Unai's dad", "Unai's mum", "Unai"]
+          }
+        ]
+      }
+    },
+    {
+      "id": "e1compare",
+      "title": "Animal records",
+      "description": "Comparatives and superlatives: faster than, the biggest",
+      "icon": "🐆",
+      "withClue": true,
+      "words": [
+        {
+          "word": "big",
+          "clue": "The opposite of small.",
+          "picture": "🐘"
+        },
+        {
+          "word": "small",
+          "clue": "The opposite of big.",
+          "picture": "🐭"
+        },
+        {
+          "word": "fast",
+          "clue": "A cheetah runs like this: very quickly.",
+          "picture": "🐆"
+        },
+        {
+          "word": "slow",
+          "clue": "A tortoise moves like this.",
+          "picture": "🐢"
+        },
+        {
+          "word": "tall",
+          "clue": "Giraffes and basketball players are like this.",
+          "picture": "🦒"
+        },
+        {
+          "word": "heavy",
+          "clue": "Difficult to lift because it weighs a lot.",
+          "picture": "🏋️"
+        },
+        {
+          "word": "light",
+          "clue": "The opposite of heavy, like a feather.",
+          "picture": "🪶"
+        },
+        {
+          "word": "long",
+          "clue": "A snake's body is like this.",
+          "picture": "🐍"
+        },
+        {
+          "word": "strong",
+          "clue": "With a lot of power, like a weightlifter.",
+          "picture": "💪"
+        },
+        {
+          "word": "dangerous",
+          "clue": "It can hurt you, like a shark.",
+          "picture": "🦈"
+        },
+        {
+          "word": "beautiful",
+          "clue": "Very nice to look at, like a peacock.",
+          "picture": "🦚"
+        },
+        {
+          "word": "noisy",
+          "clue": "Making a lot of sound.",
+          "picture": "📢"
+        }
+      ],
+      "grammar": [
+        {
+          "sentence": "A cheetah is ___ than a horse.",
+          "answer": "faster",
+          "distractors": ["fast", "more fast"],
+          "tip": "Short adjectives: add -er."
+        },
+        {
+          "sentence": "The blue whale is the ___ animal in the world.",
+          "answer": "biggest",
+          "distractors": ["bigger", "most big"],
+          "tip": "the + -est (big → biggest)."
+        },
+        {
+          "sentence": "A tortoise is ___ than a rabbit.",
+          "answer": "slower",
+          "distractors": ["slowest", "more slow"],
+          "tip": "slow → slower than."
+        },
+        {
+          "sentence": "Giraffes are ___ than elephants.",
+          "answer": "taller",
+          "distractors": ["tallest", "more tall"],
+          "tip": "tall → taller than."
+        },
+        {
+          "sentence": "A shark is more ___ than a dolphin.",
+          "answer": "dangerous",
+          "distractors": ["dangerouser", "danger"],
+          "tip": "Long adjectives: more + adjective."
+        },
+        {
+          "sentence": "The peacock is the most ___ bird.",
+          "answer": "beautiful",
+          "distractors": ["beautifuler", "beauty"],
+          "tip": "the most + long adjective."
+        },
+        {
+          "sentence": "An elephant is heavier ___ a horse.",
+          "answer": "than",
+          "distractors": ["that", "then"],
+          "tip": "Comparative + than."
+        },
+        {
+          "sentence": "Who is the ___ person in your class?",
+          "answer": "tallest",
+          "distractors": ["taller", "most tall"],
+          "tip": "the + -est."
+        },
+        {
+          "sentence": "My dog is ___ than my cat.",
+          "answer": "noisier",
+          "distractors": ["noisyer", "more noisy"],
+          "tip": "-y → -ier (noisy → noisier)."
+        },
+        {
+          "sentence": "This is the ___ day of the year!",
+          "answer": "best",
+          "distractors": ["goodest", "better"],
+          "tip": "good → better → the best."
+        }
+      ],
+      "sentences": [
+        "A cheetah is faster than a horse.",
+        "The blue whale is the biggest animal in the world.",
+        "Giraffes are taller than elephants.",
+        "A tortoise is slower than a rabbit.",
+        "Sharks are more dangerous than dolphins.",
+        "The peacock is the most beautiful bird.",
+        "My dog is noisier than my cat.",
+        "This is the best day of the year!"
+      ],
+      "color": "#2e7d6b",
+      "wordsOnly": false,
+      "story": {
+        "title": "The Animal Olympics",
+        "text": "In the Animal Olympics, the cheetah won the running race. It is faster than all the other animals. The elephant won the weightlifting, because it is the strongest. The giraffe was the best at basketball: it is taller than everybody! The tortoise was the slowest in the race, but it was the happiest animal at the party, because it finished. 'The most important thing is to try,' said the tortoise.",
+        "questions": [
+          {
+            "q": "Who won the running race?",
+            "answer": "the cheetah",
+            "options": ["the cheetah", "the giraffe", "the tortoise"]
+          },
+          {
+            "q": "Why did the elephant win the weightlifting?",
+            "answer": "It is the strongest.",
+            "options": ["It is the strongest.", "It is the fastest.", "It is the tallest."]
+          },
+          {
+            "q": "Which sport was the giraffe best at?",
+            "answer": "basketball",
+            "options": ["basketball", "swimming", "running"]
+          },
+          {
+            "q": "Why was the tortoise happy?",
+            "answer": "It finished the race.",
+            "options": ["It finished the race.", "It won the race.", "It ate a cake."]
+          }
+        ]
+      }
+    },
+    {
+      "id": "e1plans",
+      "title": "Holiday plans",
+      "description": "Future: going to and will · travel words",
+      "icon": "🧳",
+      "words": [
+        {
+          "word": "holiday",
+          "clue": "Time with no school or work, when you can travel or rest.",
+          "picture": "🏖️"
+        },
+        {
+          "word": "suitcase",
+          "clue": "You put your clothes in it when you travel.",
+          "picture": "🧳"
+        },
+        {
+          "word": "ticket",
+          "clue": "You need it to get on a train or a plane, or to see a film.",
+          "picture": "🎫"
+        },
+        {
+          "word": "passport",
+          "clue": "A small book with your photo. You need it to travel to other countries.",
+          "picture": "🛂"
+        },
+        {
+          "word": "airport",
+          "clue": "Planes leave and arrive here.",
+          "picture": "✈️"
+        },
+        {
+          "word": "hotel",
+          "clue": "You pay for a room and sleep here on holiday.",
+          "picture": "🏨"
+        },
+        {
+          "word": "tent",
+          "clue": "You sleep in it when you go camping.",
+          "picture": "⛺"
+        },
+        {
+          "word": "map",
+          "clue": "It shows you where places are.",
+          "picture": "🗺️"
+        },
+        {
+          "word": "camera",
+          "clue": "You take photos with it.",
+          "picture": "📷"
+        },
+        {
+          "word": "sun cream",
+          "clue": "You put it on your skin so the sun doesn't burn you.",
+          "picture": "🧴"
+        },
+        {
+          "word": "backpack",
+          "clue": "A bag you carry on your back.",
+          "picture": "🎒"
+        },
+        {
+          "word": "boat",
+          "clue": "It travels on water.",
+          "picture": "⛵"
+        }
+      ],
+      "grammar": [
+        {
+          "sentence": "Next summer we ___ going to visit London.",
+          "answer": "are",
+          "distractors": ["is", "will"],
+          "tip": "we are going to…"
+        },
+        {
+          "sentence": "I'm going ___ buy a new swimsuit.",
+          "answer": "to",
+          "distractors": ["for", "at"],
+          "tip": "going to + verb."
+        },
+        {
+          "sentence": "Look at those clouds! It's going to ___.",
+          "answer": "rain",
+          "distractors": ["raining", "rains"],
+          "tip": "going to + verb (no -s, no -ing)."
+        },
+        {
+          "sentence": "I think it ___ be sunny tomorrow.",
+          "answer": "will",
+          "distractors": ["is", "going"],
+          "tip": "I think… will (a prediction)."
+        },
+        {
+          "sentence": "___ you going to travel by plane?",
+          "answer": "Are",
+          "distractors": ["Do", "Will"],
+          "tip": "Are you going to…?"
+        },
+        {
+          "sentence": "She ___ going to stay in a hotel.",
+          "answer": "isn't",
+          "distractors": ["don't", "not"],
+          "tip": "She isn't going to…"
+        },
+        {
+          "sentence": "I'm tired. I think I ___ go to bed early.",
+          "answer": "will",
+          "distractors": ["am", "going"],
+          "tip": "A decision now: I'll (I will)."
+        },
+        {
+          "sentence": "What ___ you going to do this weekend?",
+          "answer": "are",
+          "distractors": ["do", "will"],
+          "tip": "What are you going to do?"
+        },
+        {
+          "sentence": "Don't worry, I ___ help you with your suitcase.",
+          "answer": "will",
+          "distractors": ["am", "do"],
+          "tip": "An offer: I'll help you."
+        },
+        {
+          "sentence": "We're going to ___ in a tent.",
+          "answer": "sleep",
+          "distractors": ["sleeping", "slept"],
+          "tip": "going to + verb."
+        }
+      ],
+      "sentences": [
+        "Next summer we are going to visit London.",
+        "I'm going to buy a new swimsuit.",
+        "I think it will be sunny tomorrow.",
+        "Are you going to travel by plane?",
+        "Don't forget your passport!",
+        "We are going to sleep in a tent.",
+        "I will help you with your suitcase.",
+        "Look at those clouds! It's going to rain."
+      ],
+      "color": "#8a4f7d",
+      "wordsOnly": false,
+      "story": {
+        "title": "Laura's holiday plans",
+        "text": "Next July, Laura and her family are going to travel to Ireland. They are going to fly from Bilbao airport. In Dublin, they are going to stay in a hotel for three nights. Then they are going to rent a car and go camping near the sea. Laura is going to take her camera, because she wants to take photos of the green fields. 'I think it will rain a lot,' says her brother. 'Don't forget your umbrella!'",
+        "questions": [
+          {
+            "q": "When are they going to travel?",
+            "answer": "next July",
+            "options": ["next July", "next week", "at Christmas"]
+          },
+          {
+            "q": "Where are they going to stay in Dublin?",
+            "answer": "in a hotel",
+            "options": ["in a hotel", "in a tent", "with friends"]
+          },
+          {
+            "q": "Why is Laura going to take her camera?",
+            "answer": "to take photos of the fields",
+            "options": ["to take photos of the fields", "to make a film", "to sell it"]
+          },
+          {
+            "q": "What does her brother think?",
+            "answer": "It will rain a lot.",
+            "options": ["It will rain a lot.", "It will be very hot.", "The plane will be late."]
+          }
+        ]
+      }
     }
   ]
 }

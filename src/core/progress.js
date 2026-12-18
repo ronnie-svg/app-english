@@ -3,10 +3,9 @@
 // the caller decides when to save().
 
 import { ymd, addDays } from "./utils.js";
-import { GAMES } from "./catalog.js";
-import { allWorlds, levelOf, playableWorlds } from "./content.js";
+import { allWorlds, gamesFor, levelOf, playableWorlds } from "./content.js";
 
-export const MISSIONS_VERSION = 2;
+export const MISSIONS_VERSION = 3; // 3: new games (Story time, Word guess, Crossword)
 
 /** A new, empty profile. */
 export const newProfile = ({ id, nick, ava, level }) => ({
@@ -47,7 +46,8 @@ export function stat(p, worldId, gameId) {
   return p.stats[worldId][gameId];
 }
 
-export const worldStars = (p, world) => GAMES.reduce((sum, g) => sum + stat(p, world.id, g.id).stars, 0);
+export const worldStars = (p, world) =>
+  gamesFor(world).reduce((sum, g) => sum + stat(p, world.id, g.id).stars, 0);
 
 /** Stars for a result given as a percentage (0–100). */
 export const starsFor = (pct) => (pct >= 90 ? 3 : pct >= 65 ? 2 : pct >= 35 ? 1 : 0);
@@ -61,7 +61,7 @@ export function missions(p, today = ymd()) {
     return p.mis.list;
   const combos = [];
   playableWorlds(p).forEach((w) =>
-    GAMES.forEach((g) => {
+    gamesFor(w).forEach((g) => {
       const s = stat(p, w.id, g.id);
       combos.push({ u: w.id, g: g.id, plays: s.plays, stars: s.stars, r: Math.random() });
     }),
@@ -91,7 +91,7 @@ export function nextUp(p, today = ymd()) {
   if (m) return { ...m, mission: true };
   let best = null;
   playableWorlds(p).forEach((w) =>
-    GAMES.forEach((g) => {
+    gamesFor(w).forEach((g) => {
       const s = stat(p, w.id, g.id);
       if (s.stars < 3 && (!best || s.stars < best.s)) best = { u: w.id, g: g.id, s: s.stars };
     }),
@@ -105,7 +105,7 @@ export function badges(p) {
   const gamesPlayed = new Set();
   const worldsPlayed = new Set();
   all.forEach((w) =>
-    GAMES.forEach((g) => {
+    gamesFor(w).forEach((g) => {
       const s = stat(p, w.id, g.id);
       totalStars += s.stars;
       if (s.plays) {
@@ -115,7 +115,7 @@ export function badges(p) {
     }),
   );
   return [
-    { icon: "🧭", title: "Explorer", description: "Play all 5 games", on: gamesPlayed.size >= GAMES.length },
+    { icon: "🧭", title: "Explorer", description: "Play 6 different games", on: gamesPlayed.size >= 6 },
     {
       icon: "🌍",
       title: "Traveller",
@@ -127,7 +127,7 @@ export function badges(p) {
       icon: "👑",
       title: "World master",
       description: "Get 3 stars in every game of one world",
-      on: all.some((w) => GAMES.every((g) => stat(p, w.id, g.id).stars === 3)),
+      on: all.some((w) => gamesFor(w).every((g) => stat(p, w.id, g.id).stars === 3)),
     },
     { icon: "🔥", title: "On fire", description: "7-day streak", on: p.best >= 7 },
     { icon: "🎯", title: "Mission hero", description: "Finish all daily missions", on: !!p.misHero },

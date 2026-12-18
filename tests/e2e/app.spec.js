@@ -5,7 +5,7 @@ test("create a player and see home with missions and worlds", async ({ page }) =
   const errors = watchErrors(page);
   await createPlayer(page);
   await expect(page.locator(".mi")).toHaveCount(3);
-  await expect(page.locator(".unit")).toHaveCount(4);
+  await expect(page.locator(".unit")).toHaveCount(8);
   await page.reload();
   await expect(page.locator("[data-p]")).toHaveCount(1);
   expect(errors).toEqual([]);
@@ -20,7 +20,9 @@ test("every game opens in a picture world and a words-only world", async ({ page
   ]) {
     await page.click(`[data-t="${tab}"]`);
     await page.click(`[data-u="${index}"]`);
-    for (const g of ["maze", "mem", "spell", "sent", "rush"]) {
+    const games = await page.locator("[data-g]").evaluateAll((els) => els.map((e) => e.dataset.g));
+    expect(games.length).toBeGreaterThanOrEqual(5);
+    for (const g of games) {
       await page.click(`[data-g="${g}"]`);
       await gotIt(page);
       await expect(page.locator("#quit")).toBeVisible();
@@ -28,6 +30,49 @@ test("every game opens in a picture world and a words-only world", async ({ page
     }
     await page.click("#back");
   }
+  expect(errors).toEqual([]);
+});
+
+test("story time, word guess and crossword can be played to the end", async ({ page }) => {
+  const errors = watchErrors(page);
+  await createPlayer(page);
+  // Story time and Word guess in an A1 world
+  await page.click('[data-t="school"]');
+  await page.locator(".unit", { hasText: "Animals" }).click();
+  await page.click('[data-g="story"]');
+  await gotIt(page);
+  for (let i = 0; i < 4; i++) {
+    await page.locator("#qa .opt").first().click();
+    await page.waitForTimeout(2600);
+  }
+  await expect(page.locator(".result")).toBeVisible();
+  await page.goto("/");
+  await page.locator("[data-p]").first().click();
+  await page.click('[data-t="school"]');
+  await page.locator(".unit", { hasText: "Animals" }).click();
+  await page.click('[data-g="guess"]');
+  await gotIt(page);
+  const n = Number(await page.locator("#gg").evaluate((e) => getComputedStyle(e).getPropertyValue("--n")));
+  for (let t = 0; t < 6; t++) {
+    await page.keyboard.type("q".repeat(n));
+    await page.keyboard.press("Enter");
+  }
+  await expect(page.locator("#m")).toContainText("The word was");
+  // Crossword in a B1 world
+  await page.goto("/");
+  await page.locator("[data-p]").first().click();
+  await page.evaluate(() => document.querySelectorAll("details").forEach((d) => (d.open = true)));
+  await page.selectOption("#lvl", "b1");
+  await page.click('[data-t="school"]');
+  await page.click('[data-u="0"]');
+  await page.click('[data-g="cross"]');
+  await gotIt(page);
+  await page.locator(".xgrid input").first().click();
+  await page.keyboard.type("abc");
+  await page.click("#chk");
+  await expect(page.locator("#m")).toContainText("wrong");
+  await page.click("#fin");
+  await expect(page.locator(".result")).toBeVisible({ timeout: 6000 });
   expect(errors).toEqual([]);
 });
 

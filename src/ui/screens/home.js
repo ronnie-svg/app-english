@@ -13,6 +13,7 @@ import {
   cefrOf,
   levelGap,
   DEEP_TOPICS,
+  gamesFor,
 } from "../../core/content.js";
 import { GAMES, gameById, MAZE_SPEEDS } from "../../core/catalog.js";
 import { liveStreak, missions, nextUp, badges, rankOf, stat, worldStars } from "../../core/progress.js";
@@ -94,13 +95,14 @@ const gapTag = (gap) =>
 
 const worldTile = (p, w, i) => {
   const stars = worldStars(p, w);
-  const max = GAMES.length * 3;
-  const tried = GAMES.filter((g) => stat(p, w.id, g.id).plays).length;
+  const games = gamesFor(w);
+  const max = games.length * 3;
+  const tried = games.filter((g) => stat(p, w.id, g.id).plays).length;
   return `<button class="unit" data-u="${i}" style="--c:${w.color}"><span class="em">${emo(w.icon)}</span><span>
     <h3>${esc(w.title)}</h3>
     <span class="row" style="gap:6px;margin:2px 0 4px"><span class="cefr">${cefrOf(w)}</span>${w.wordsOnly ? `<span class="wtag">words only</span>` : ""}${gapTag(levelGap(p, w))}</span>
     <small>${esc(w.description)}</small>
-    <small><b>${stars} / ${max} stars</b> · ${tried} of ${GAMES.length} games tried</small>
+    <small><b>${stars} / ${max} stars</b> · ${tried} of ${games.length} games tried</small>
     <span class="prog"><b style="width:${Math.round((100 * stars) / max)}%"></b></span></span><span class="go">Play</span></button>`;
 };
 
@@ -164,6 +166,7 @@ const parentReport = (p) =>
     .map(
       (w) =>
         `<tr><td>${emo(w.icon)} ${esc(w.title)}</td>${GAMES.map((g) => {
+          if (!gamesFor(w).includes(g)) return `<td class="na" aria-label="Not in this world">–</td>`;
           const s = stat(p, w.id, g.id);
           return `<td>${s.plays ? "★".repeat(s.stars) + (s.stars ? "" : "–") + "<br><small>" + s.plays + "×</small>" : "<small>not yet</small>"}</td>`;
         }).join("")}</tr>`,

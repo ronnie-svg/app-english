@@ -66,3 +66,32 @@ El nivel de un mundo es el de sus palabras **más difíciles**, no el de la medi
 - **C1–C2**: registro formal, conectores avanzados, idioms poco transparentes.
 
 No metas idioms en mundos A1–A2. Las misiones nunca mandan a un niño a un mundo por encima de su nivel; esos mundos se ven en las pestañas con la etiqueta _challenge_.
+
+## Historias (Story time)
+
+Un mundo tiene el juego Story time si tiene `story`:
+
+```json
+"story": {
+  "title": "A day at the zoo",
+  "text": "Today Ana goes to the zoo with her class. …",
+  "questions": [
+    { "q": "Who does Ana go to the zoo with?", "answer": "her class", "options": ["her class", "her family", "her cat"] }
+  ]
+}
+```
+
+- Entre 50 y 120 palabras, usando las palabras y la gramática del mundo, al nivel del mundo.
+- 3–4 preguntas; la respuesta debe estar en `options` (el juego las mezcla).
+- Las preguntas se contestan **leyendo** el texto, no con conocimientos de fuera.
+
+## Qué juegos tiene cada mundo
+
+Lo decide `gamesFor()` en `src/core/content.js`:
+
+- Maze, Spelling, Sentences y Speed run: siempre.
+- Story time: si el mundo tiene `story`.
+- Word guess: si hay al menos 4 palabras sueltas de 3–8 letras (sin espacios ni signos).
+- Crossword: desde B1, si hay al menos 6 palabras sueltas. Sustituye a Pairs.
+- Pairs: hasta A2, o si no se puede hacer crucigrama.
+- `withClue: true` (sentimientos, pasados, adjetivos): la imagen siempre va con su pista, porque sola sería ambigua.

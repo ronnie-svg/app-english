@@ -2,7 +2,7 @@
 
 Juegos para aprender inglés (niveles **A1 → C2** del MCER), pensados para niños y niñas de 10-12 años y más. Todo en inglés, con racha diaria, misiones, estrellas y medallas.
 
-**Juegos:** Maze (comecocos), Pairs, Spelling, Sentences y Speed run.
+**Juegos:** Maze (comecocos), Pairs (A1–A2), Spelling (con dictado), Sentences, Speed run, Story time (leer o escuchar una historia y contestar), Word guess (tipo Wordle) y Crossword (B1 en adelante). Cada mundo ofrece los juegos que encajan con su nivel y su contenido (`gamesFor()` en `src/core/content.js`).
 **Contenido:** mundos de _School_ por nivel, _Everyday English_, _Deep words_ y, próximamente, _My class_ (el libro de clase de cada niño).
 
 ## Empezar

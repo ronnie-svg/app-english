@@ -9,6 +9,7 @@ import c1 from "../content/levels/c1.json";
 import c2 from "../content/levels/c2.json";
 import everyday from "../content/tracks/everyday.json";
 import deep from "../content/tracks/deep.json";
+import { GAMES } from "./catalog.js";
 
 /** School levels keyed by id (p5, e1, b1…), in CEFR order. */
 export const LEVELS = Object.fromEntries(
@@ -72,6 +73,30 @@ export const worldById = (id) => ALL_WORLDS.find((w) => w.id === id);
 export const allWorlds = () => ALL_WORLDS;
 
 /** CEFR level of a world: its own tag, or the level it belongs to. */
+/** Single words (letters only) of a world, for Word guess and Crossword. */
+export const singleWords = (world, min = 3, max = 10) =>
+  world.words.filter((w) => new RegExp(`^[A-Za-z]{${min},${max}}$`).test(w.word));
+
+/**
+ * The games a world offers:
+ * - Maze, Spelling, Sentences and Speed run everywhere;
+ * - Story time where the world has a story;
+ * - Word guess where there are at least 4 single words of 3–8 letters;
+ * - Crossword from B1 (it replaces Pairs, which is mostly memory); Pairs up to A2,
+ *   or when a world has too few single words for a crossword.
+ */
+export function gamesFor(world) {
+  const advanced = ["B1", "B2", "C1", "C2"].includes(cefrOf(world));
+  const cross = advanced && singleWords(world).length >= 6;
+  return GAMES.filter((g) => {
+    if (g.id === "mem") return !cross;
+    if (g.id === "cross") return cross;
+    if (g.id === "story") return !!world.story;
+    if (g.id === "guess") return singleWords(world, 3, 8).length >= 4;
+    return true;
+  });
+}
+
 export const cefrOf = (world) =>
   world.cefr || (Object.values(LEVELS).find((l) => l.worlds.includes(world)) || {}).cefr || "";
 

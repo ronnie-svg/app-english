@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.7.0 — 2026-12-18 (juegos nuevos y más contenido)
+
+- **Story time:** leer o escuchar una historia corta y contestar preguntas. 19 historias en los mundos A1–A2.
+- **Word guess:** adivinar la palabra en seis intentos (tipo Wordle) con una pista en inglés y teclado en pantalla.
+- **Crossword:** crucigrama con las definiciones como pistas. Sustituye a Pairs desde B1.
+- **Spelling:** las tres últimas palabras son un dictado.
+- **A1:** mundos nuevos Animals, Clothes, My body y My family.
+- **A2:** Last weekend (past simple), Animal records (comparativos y superlativos) y Holiday plans (going to / will).
+- Cada mundo ofrece los juegos que encajan con su nivel; estrellas, misiones e informe para familias se adaptan.
+
 ## 1.6.0 — 2026-12-18 (sentimientos y seguridad)
 
 - **Sentimientos:** las caras ya no van solas; siempre aparecen con su situación (_You feel like this before a difficult exam_) y se elige la palabra. En Maze, Pairs y Speed run.

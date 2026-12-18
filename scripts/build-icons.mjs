@@ -15,6 +15,9 @@ const PHOSPHOR = path.join(ROOT, "node_modules/@phosphor-icons/core/assets/duoto
 export const UI_ICONS = [
   "path",
   "cards",
+  "book-bookmark",
+  "lightbulb",
+  "grid-nine",
   "pencil-simple-line",
   "puzzle-piece",
   "timer",

@@ -1,4 +1,6 @@
 // Spelling: see the picture and the clue, listen, and write the word.
+// The last three words are a dictation (when the device can speak): you only hear the word.
+// The first Hint then shows the clue and picture; more hints show letters.
 
 import { $, esc, norm, pick } from "../core/utils.js";
 import { gameById } from "../core/catalog.js";
@@ -39,10 +41,14 @@ export function playSpelling(world) {
     const w = list[i];
     let tries = 0;
     let hints = 0;
+    const dictation = canSay() && list.length >= 6 && i >= list.length - 3;
+    let clueShown = !dictation;
+    let cluePenalty = 0;
     $("#info").textContent = `${i + 1} of ${list.length} · ${score} points`;
     $("#pn").innerHTML =
-      `<div class="row" style="justify-content:space-between"><span class="pic">${emo(w.picture || world.icon)}</span>${canSay() ? `<button class="speak" id="sp">${SPEAKER_ICON}Listen</button>` : ""}</div>
-      <p style="margin:4px 0"><b>Clue:</b> ${esc(w.clue)}</p><div class="blanks" id="bl"></div>
+      `${dictation ? `<p class="tag dict">Dictation: listen and write the word you hear</p>` : ""}
+      <div class="row" style="justify-content:space-between"><span class="pic" id="pc"${clueShown ? "" : " hidden"}>${emo(w.picture || world.icon)}</span>${canSay() ? `<button class="speak" id="sp">${SPEAKER_ICON}Listen</button>` : ""}</div>
+      <p style="margin:4px 0" id="cl"${clueShown ? "" : " hidden"}><b>Clue:</b> ${esc(w.clue)}</p><div class="blanks" id="bl"></div>
       <form id="f" class="row"><input class="txt" id="in" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Write the word in English"><button class="btn tom">Check</button><button type="button" class="btn ghost" id="hint">Hint</button></form>
       <p class="msg" id="m"></p>`;
     const blanks = () => {
@@ -52,8 +58,16 @@ export function playSpelling(world) {
     };
     blanks();
     if ($("#sp")) $("#sp").onclick = () => say(w.word);
+    if (dictation) setTimeout(() => say(w.word), 400);
     $("#in").focus();
     $("#hint").onclick = () => {
+      if (!clueShown) {
+        clueShown = true;
+        $("#pc").hidden = false;
+        $("#cl").hidden = false;
+        cluePenalty = 2; // showing the clue costs as much as one letter
+        return;
+      }
       if (hints < w.word.length) {
         hints++;
         if (w.word[hints - 1] === " ") hints++;
@@ -68,10 +82,13 @@ export function playSpelling(world) {
       if (v === norm(w.word)) {
         sfx("ok");
         confetti(30);
-        const pts = Math.max(2, (tries ? 5 : 10) - hints * 2);
+        const pts = Math.max(
+          2,
+          (tries ? 5 : 10) - hints * 2 - cluePenalty + (dictation && !cluePenalty ? 5 : 0),
+        );
         score += pts;
-        if (!tries && !hints) ok++;
-        tracker.answer(w, !tries && !hints);
+        if (!tries && !hints && !cluePenalty) ok++;
+        tracker.answer(w, !tries && !hints && !cluePenalty);
         say(w.word);
         m.textContent = `Perfect! +${pts}`;
         m.className = "msg ok";

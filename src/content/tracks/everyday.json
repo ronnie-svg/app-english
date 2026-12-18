@@ -155,7 +155,33 @@
         "Plug in the kettle, please.",
         "The broom is behind the door.",
         "There is no milk in the fridge."
-      ]
+      ],
+      "story": {
+        "title": "A bad Saturday",
+        "text": "On Saturday morning, nothing worked in Gorka's house. First, the light bulb in the kitchen broke. Then Gorka wanted a cup of tea, but the kettle wasn't working: the plug was broken. His mum got the ladder to change the bulb, and Gorka cleaned the floor with a broom. Finally, his dad couldn't find his keys. They were in the laundry basket, inside his jeans!",
+        "questions": [
+          {
+            "q": "What broke first?",
+            "answer": "the light bulb in the kitchen",
+            "options": ["the light bulb in the kitchen", "the kettle", "the tap"]
+          },
+          {
+            "q": "Why wasn't the kettle working?",
+            "answer": "The plug was broken.",
+            "options": ["The plug was broken.", "There was no water.", "Gorka dropped it."]
+          },
+          {
+            "q": "What did Gorka clean the floor with?",
+            "answer": "a broom",
+            "options": ["a broom", "a sponge", "a bucket"]
+          },
+          {
+            "q": "Where were Dad's keys?",
+            "answer": "in his jeans, in the laundry basket",
+            "options": ["in his jeans, in the laundry basket", "under the sofa", "in the bin"]
+          }
+        ]
+      }
     },
     {
       "id": "evchores",
@@ -293,7 +319,37 @@
         "Throw away the old magazines.",
         "Hang up your coat, please.",
         "Can you take out the rubbish?"
-      ]
+      ],
+      "story": {
+        "title": "Everybody helps",
+        "text": "In Maite's house, everybody helps. Before dinner, Maite sets the table and her brother puts the glasses on it. After dinner, Dad clears the table and Mum does the washing-up. On Saturdays, Maite makes her bed and tidies up her bedroom. She picks up her clothes from the floor and hangs up her coat. Her brother's job is to take out the rubbish. And the dog's job? Sleeping!",
+        "questions": [
+          {
+            "q": "Who sets the table?",
+            "answer": "Maite",
+            "options": ["Maite", "Dad", "Mum"]
+          },
+          {
+            "q": "Who does the washing-up?",
+            "answer": "Mum",
+            "options": ["Mum", "Maite", "her brother"]
+          },
+          {
+            "q": "What does Maite do on Saturdays?",
+            "answer": "She makes her bed and tidies her bedroom.",
+            "options": [
+              "She makes her bed and tidies her bedroom.",
+              "She takes out the rubbish.",
+              "She cooks dinner."
+            ]
+          },
+          {
+            "q": "What is the dog's job?",
+            "answer": "sleeping",
+            "options": ["sleeping", "picking up clothes", "helping Dad"]
+          }
+        ]
+      }
     },
     {
       "id": "evfeel",
@@ -585,7 +641,33 @@
         "Tomorrow it will be sunny.",
         "Put on your coat, it's cold.",
         "It is so foggy that I can't see."
-      ]
+      ],
+      "story": {
+        "title": "A funny day",
+        "text": "In the morning it is sunny, so Lucia puts on her sunglasses and goes to the park. At lunchtime it is cloudy and windy, and her hat flies away! In the afternoon it starts to rain. Lucia has got her umbrella, so she is happy. When the rain stops, she sees a beautiful rainbow over the mountains. 'What a funny day!' she says.",
+        "questions": [
+          {
+            "q": "What's the weather like in the morning?",
+            "answer": "sunny",
+            "options": ["sunny", "rainy", "foggy"]
+          },
+          {
+            "q": "What happens to her hat?",
+            "answer": "It flies away.",
+            "options": ["It flies away.", "It gets wet.", "She gives it to a friend."]
+          },
+          {
+            "q": "What has Lucia got for the rain?",
+            "answer": "an umbrella",
+            "options": ["an umbrella", "a coat", "boots"]
+          },
+          {
+            "q": "What does she see after the rain?",
+            "answer": "a rainbow",
+            "options": ["a rainbow", "a storm", "the moon"]
+          }
+        ]
+      }
     },
     {
       "id": "evphrases",
@@ -717,7 +799,33 @@
         "Watch out, there's a car!",
         "Well done, you won!",
         "No worries, it happens to everyone."
-      ]
+      ],
+      "story": {
+        "title": "Late for the train",
+        "text": "Iker and his mum are late for the train. 'Hurry up!' says Mum. They run to the station. 'Watch out!' shouts Iker, because there is a man with a big suitcase. 'Excuse me, which platform is the train to Donostia?' asks Mum. 'Platform two,' says a woman. They get on the train just in time. 'I'm starving!' says Iker. 'Just a minute,' says Mum, and she gives him a sandwich.",
+        "questions": [
+          {
+            "q": "Why are they running?",
+            "answer": "They are late for the train.",
+            "options": ["They are late for the train.", "It is raining.", "They are playing a game."]
+          },
+          {
+            "q": "Why does Iker shout 'Watch out!'?",
+            "answer": "There is a man with a big suitcase.",
+            "options": ["There is a man with a big suitcase.", "A dog is coming.", "The train is leaving."]
+          },
+          {
+            "q": "Which platform is the train on?",
+            "answer": "two",
+            "options": ["two", "one", "three"]
+          },
+          {
+            "q": "What does Mum give Iker?",
+            "answer": "a sandwich",
+            "options": ["a sandwich", "some water", "a ticket"]
+          }
+        ]
+      }
     }
   ]
 }

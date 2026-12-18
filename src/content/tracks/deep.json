@@ -426,7 +426,33 @@
         "She has been a teacher for ten years.",
         "The mechanic is repairing our car.",
         "Builders wear helmets at work."
-      ]
+      ],
+      "story": {
+        "title": "A family of jobs",
+        "text": "In Ander's family, everybody has a different job. His mum is a doctor at the hospital and she sometimes works at night. His dad is a chef in a restaurant, so he cooks amazing food. His aunt is a pilot: she flies to London and Paris every week. His uncle is a farmer and he has got cows and sheep. Ander doesn't know what he wants to be. Maybe a scientist, because he loves experiments!",
+        "questions": [
+          {
+            "q": "Where does Ander's mum work?",
+            "answer": "at the hospital",
+            "options": ["at the hospital", "in a restaurant", "at a school"]
+          },
+          {
+            "q": "What is his dad's job?",
+            "answer": "chef",
+            "options": ["chef", "pilot", "farmer"]
+          },
+          {
+            "q": "Who flies to London every week?",
+            "answer": "his aunt",
+            "options": ["his aunt", "his uncle", "his mum"]
+          },
+          {
+            "q": "What might Ander be?",
+            "answer": "a scientist",
+            "options": ["a scientist", "a teacher", "a firefighter"]
+          }
+        ]
+      }
     },
     {
       "id": "dpsport",
@@ -575,7 +601,33 @@
         "Have you ever been surfing?",
         "They lost the final, but they played well.",
         "Tennis is faster than golf."
-      ]
+      ],
+      "story": {
+        "title": "Sports Day",
+        "text": "At Sports Day, Iratxe tried lots of sports. In the morning she played volleyball with her team and they won. Then she played table tennis against her best friend, but she lost. After lunch, she went climbing on the climbing wall. It was difficult, but she got to the top! At the end of the day, the head teacher gave her a gold medal for climbing. Iratxe was very proud.",
+        "questions": [
+          {
+            "q": "Which game did her team win?",
+            "answer": "volleyball",
+            "options": ["volleyball", "basketball", "football"]
+          },
+          {
+            "q": "Who did she play table tennis against?",
+            "answer": "her best friend",
+            "options": ["her best friend", "her brother", "her teacher"]
+          },
+          {
+            "q": "What did she do after lunch?",
+            "answer": "climbing",
+            "options": ["climbing", "swimming", "cycling"]
+          },
+          {
+            "q": "What did she get at the end of the day?",
+            "answer": "a gold medal",
+            "options": ["a gold medal", "a trophy", "a new ball"]
+          }
+        ]
+      }
     },
     {
       "id": "dpcooking",
@@ -859,7 +911,33 @@
         "He is learning to play the trumpet.",
         "The singer has a beautiful voice.",
         "Ballet dancers dance on tiptoe."
-      ]
+      ],
+      "story": {
+        "title": "The school show",
+        "text": "Every year, Uxue's school has a big show in the theatre. This year, Uxue is going to play the violin and her friend Mikel is going to play the drums. Some students are going to dance ballet and others are going to sing. The art class made the posters with paint and paintbrushes. The best singer is Ainhoa: when she takes the microphone, everybody is quiet.",
+        "questions": [
+          {
+            "q": "Where is the show?",
+            "answer": "in the theatre",
+            "options": ["in the theatre", "in the park", "in the classroom"]
+          },
+          {
+            "q": "What instrument is Uxue going to play?",
+            "answer": "the violin",
+            "options": ["the violin", "the drums", "the piano"]
+          },
+          {
+            "q": "Who made the posters?",
+            "answer": "the art class",
+            "options": ["the art class", "Uxue", "the teachers"]
+          },
+          {
+            "q": "Who is the best singer?",
+            "answer": "Ainhoa",
+            "options": ["Ainhoa", "Mikel", "Uxue"]
+          }
+        ]
+      }
     },
     {
       "id": "dpnature",
@@ -1143,7 +1221,33 @@
         "We looked at the Moon with a telescope.",
         "There are eight planets in our solar system.",
         "One day people will live on Mars."
-      ]
+      ],
+      "story": {
+        "title": "A night with the telescope",
+        "text": "Last Friday, Oier's dad bought a telescope. At night they went into the garden to look at the sky. First they looked at the Moon. They could see its big grey craters! Then Oier's dad found a planet: Jupiter, the biggest planet. Suddenly, Oier saw a shooting star and made a wish. He wants to be an astronaut and travel in a rocket one day.",
+        "questions": [
+          {
+            "q": "What did Oier's dad buy?",
+            "answer": "a telescope",
+            "options": ["a telescope", "a rocket", "a camera"]
+          },
+          {
+            "q": "What did they look at first?",
+            "answer": "the Moon",
+            "options": ["the Moon", "Jupiter", "the Sun"]
+          },
+          {
+            "q": "Which planet did they find?",
+            "answer": "Jupiter",
+            "options": ["Jupiter", "Mars", "Earth"]
+          },
+          {
+            "q": "What does Oier want to be?",
+            "answer": "an astronaut",
+            "options": ["an astronaut", "a pilot", "a scientist"]
+          }
+        ]
+      }
     },
     {
       "id": "dpbabies",
