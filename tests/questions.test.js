@@ -12,3 +12,14 @@ describe("maze questions", () => {
     });
   });
 });
+
+describe("feelings worlds (withClue)", () => {
+  const feelings = allWorlds().filter((w) => w.withClue);
+  it("exist", () => expect(feelings.length).toBeGreaterThanOrEqual(2));
+  it.each(feelings.map((w) => [w.id, w]))("never ask to pick a face alone in %s", (_id, w) => {
+    for (const q of makeQuestions(w, true)) {
+      expect(q.opts.every((o) => !o.pic)).toBe(true); // answers are words, not faces
+      if (q.pic) expect(q.sub).toBeTruthy(); // a face always comes with its situation
+    }
+  });
+});

@@ -436,7 +436,8 @@
         "Don't be disappointed, you did your best.",
         "There's no need to be nervous.",
         "He was furious about the broken window."
-      ]
+      ],
+      "withClue": true
     },
     {
       "id": "evweather",

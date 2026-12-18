@@ -82,7 +82,7 @@
         {
           "sentence": "She ___ Maths on Mondays.",
           "answer": "has",
-          "distractors": ["have", "haves"],
+          "distractors": ["have", "having"],
           "tip": "He, she, it: have → has."
         },
         {
@@ -130,7 +130,7 @@
         {
           "sentence": "She is ___ good at Maths.",
           "answer": "really",
-          "distractors": ["real", "reals"],
+          "distractors": ["real", "much"],
           "tip": "Really + adjective."
         },
         {
@@ -433,7 +433,8 @@
         "Why are you so happy today?",
         "This film is really boring.",
         "Has she got any brothers or sisters?"
-      ]
+      ],
+      "withClue": true
     }
   ]
 }

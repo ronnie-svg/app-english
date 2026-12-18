@@ -46,7 +46,9 @@ export function playSpelling(world) {
       <form id="f" class="row"><input class="txt" id="in" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Write the word in English"><button class="btn tom">Check</button><button type="button" class="btn ghost" id="hint">Hint</button></form>
       <p class="msg" id="m"></p>`;
     const blanks = () => {
-      $("#bl").textContent = [...w.word].map((ch, k) => (ch === " " ? "  " : k < hints ? ch : "_")).join(" ");
+      $("#bl").textContent = [...w.word]
+        .map((ch, k) => (ch === " " ? "  " : k < hints || !/\p{L}/u.test(ch) ? ch : "_"))
+        .join(" ");
     };
     blanks();
     if ($("#sp")) $("#sp").onclick = () => say(w.word);

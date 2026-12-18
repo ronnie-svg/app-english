@@ -94,7 +94,7 @@
         {
           "sentence": "My brother ___ his homework after school.",
           "answer": "does",
-          "distractors": ["do", "dos"],
+          "distractors": ["do", "doing"],
           "tip": "He, she, it: do → does."
         },
         {

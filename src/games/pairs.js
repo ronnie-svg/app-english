@@ -12,14 +12,15 @@ import { emo } from "../ui/icons.js";
 
 export function playPairs(world) {
   const tracker = createTracker(world);
-  const textMode = world.wordsOnly;
+  // Faces are hard to read on their own (worried? nervous?), so "withClue" worlds show the face and its situation.
+  const textMode = world.wordsOnly || world.withClue;
   const words = pick(world.words, textMode ? 5 : 6);
   const cards = shuffle(
     words.flatMap((w, i) => [
       {
         i,
         face: textMode
-          ? `<span class="d">${esc(w.clue)}</span>`
+          ? `${world.withClue ? `<span class="e mini">${emo(w.picture)}</span>` : ""}<span class="d">${esc(w.clue)}</span>`
           : `<span class="e">${emo(w.picture, { label: w.word })}</span>`,
       },
       { i, face: esc(w.word) },

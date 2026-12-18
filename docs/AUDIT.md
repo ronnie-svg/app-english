@@ -37,6 +37,26 @@ El proyecto está bien organizado para su tamaño (unas 3.300 líneas de código
 | T2  | Vite 6 → 8 disponible. Sin vulnerabilidades en las dependencias de la app (`npm audit` = 0). Actualizar cuando haya tiempo, no es urgente.                                                                                                                                                                                                                                         | P2        |
 | T3  | La voz del dispositivo depende de que el móvil tenga una voz en inglés instalada (casi todos la tienen). En el iPhone, el interruptor de silencio puede silenciar la voz.                                                                                                                                                                                                          | P2        |
 
+## 3b. Juegos, niveles y contenido
+
+**Contenido:** 38 mundos · 474 palabras · 383 preguntas de gramática · 306 frases. Revisadas a mano las de A1 y A2: correctas y adecuadas al nivel. Corregidos tres distractores que eran palabras inventadas (_dos_, _haves_, _reals_).
+
+| #   | Hallazgo                                                                                                                                                                                                                                                       | Prioridad |
+| --- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------- |
+| N1  | **Pocos mundos para A1.** "My class" A1 tiene 4 mundos (My day, My town, Food, Christmas) y solo hay 1 mundo extra A1 (Weather). La niña tiene 5 mundos en sus misiones. Faltan temas típicos de 5º Primaria: animales, ropa, cuerpo, familia, casa, deportes. | **P1**    |
+| N2  | **A2 sin pasado.** Los 3 mundos A2 practican presente, _have got_ y adjetivos. Falta lo central de 1º–2º ESO: **past simple** (_was/were_, verbos regulares e irregulares), **comparativos y superlativos**, **going to / will**.                              | **P1**    |
+| N3  | "Christmas" es de temporada: bien en diciembre, raro en mayo. Podría mostrarse solo de noviembre a enero.                                                                                                                                                      | P2        |
+| N4  | Los mundos de sentimientos usaban caras sueltas: _worried_, _nervous_ o _confused_ eran casi imposibles de distinguir. **Arreglado:** la cara siempre va con su situación y se elige la palabra, no la cara.                                                   | hecho     |
+| N5  | En Spelling, los signos (_Hurry up!_) salían como huecos. **Arreglado.**                                                                                                                                                                                       | hecho     |
+
+**Juegos:** cinco (Maze, Pairs, Spelling, Sentences, Speed run). Cubren vocabulario (reconocer, recordar, escribir) y gramática en frases. **No hay nada de comprensión de un texto** (leer o escuchar algo más largo que una frase), que es justo lo que piden los exámenes Cambridge A2/B1. Pairs es el que menos inglés enseña en niveles altos (es sobre todo memoria). Propuestas: _Story time_ (texto corto + preguntas), _Word guess_ (tipo Wordle con pista en inglés) y _Crossword_ (crucigrama con definiciones).
+
+## 3c. Seguridad
+
+Revisado: secretos en el código (ninguno), HTML sin escapar (todo dato de fuera pasa por `esc()` o el saneador), `eval` (no hay), recursos externos (ninguno: fuentes, dibujos e iconos van dentro), ataque con código de familia manipulado (bloqueado), dependencias (`npm audit --omit=dev` = 0; 4 avisos moderados solo en herramientas de build, no llegan a la app).
+
+Añadido en esta versión: permisos mínimos para GitHub Actions (`contents: read`), Dependabot mensual, cabeceras `Strict-Transport-Security` y `Cross-Origin-Opener-Policy`, enlaces externos con `noreferrer`, y `SECURITY.md`. Repositorio en GitHub **privado**.
+
 ## 4. Publicación recomendada
 
 **Vercel, plan gratuito (Hobby)**, que es para uso personal y no comercial, como este. La app es estática (no tiene servidor), así que encaja perfectamente.

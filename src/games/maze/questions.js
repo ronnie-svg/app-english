@@ -35,10 +35,13 @@ export function makeQuestions(world, canListen) {
       ok: o === x,
     }));
 
-  if (world.wordsOnly) {
+  if (world.wordsOnly || world.withClue) {
+    // withClue worlds (feelings): the face comes with its situation, and you eat the word.
     const meaning = (x) => ({
-      kind: "Read the meaning. Eat the right word!",
-      show: x.clue,
+      kind: world.withClue
+        ? "How do you feel? Read and eat the right word!"
+        : "Read the meaning. Eat the right word!",
+      ...(world.withClue ? { pic: x.picture, sub: x.clue, show: "" } : { show: x.clue }),
       opts: options(x, false),
       say: x.word,
       ans: x.word,
@@ -48,7 +51,13 @@ export function makeQuestions(world, canListen) {
     for (let i = 5; i < 7; i++)
       q.push(
         canListen
-          ? { ...meaning(w[i]), kind: "Listen. Eat the words you hear!", show: "", listen: true }
+          ? {
+              ...meaning(w[i]),
+              kind: "Listen. Eat the words you hear!",
+              show: "",
+              pic: undefined,
+              listen: true,
+            }
           : meaning(w[i]),
       );
     pick(world.grammar, 3).forEach((g) => q.push(grammarQuestion(g)));

@@ -35,7 +35,7 @@ document.addEventListener("keydown", (e) => {
 export function playSpeedRun(world) {
   const p = me();
   p.rush = p.rush || {};
-  const textMode = world.wordsOnly;
+  const textMode = world.wordsOnly || world.withClue;
   const tracker = createTracker(world);
   const T = (run = {
     world,
@@ -87,7 +87,9 @@ export function playSpeedRun(world) {
     T.qDur = questionSeconds({ word: shown.word, clue: w.clue, textMode, combo: T.combo, pace: p.speed });
     T.qEnd = Date.now() + T.qDur * 1000;
     T.lock = false;
-    if (textMode) $("#pic").innerHTML = `<span class="deftext">${esc(w.clue)}</span>`;
+    if (textMode)
+      $("#pic").innerHTML =
+        `${world.withClue ? `<span class="e mini">${emo(w.picture)}</span>` : ""}<span class="deftext">${esc(w.clue)}</span>`;
     else $("#pic").innerHTML = emo(w.picture, { label: "picture" });
     $("#wd").textContent = shown.word;
     $("#rp").className = "rpanel";

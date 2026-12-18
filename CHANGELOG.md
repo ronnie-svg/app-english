@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.6.0 — 2026-12-18 (sentimientos y seguridad)
+
+- **Sentimientos:** las caras ya no van solas; siempre aparecen con su situación (_You feel like this before a difficult exam_) y se elige la palabra. En Maze, Pairs y Speed run.
+- Spelling muestra los signos (_Hurry up!_) en vez de huecos.
+- Corregidos tres distractores inventados en A1–A2.
+- Seguridad: permisos mínimos en CI, Dependabot, más cabeceras en Vercel, `SECURITY.md`.
+- Auditoría de juegos, niveles y seguridad en `docs/AUDIT.md`.
+
 ## 1.5.0 — 2026-12-18 (móvil)
 
 - **Maze en el móvil:** cruceta grande bajo el laberinto (se puede deslizar el pulgar entre flechas), deslizar sobre el laberinto, los toques ya no mueven por error, todo cabe en la pantalla sin scroll y barra de juego en una línea.
