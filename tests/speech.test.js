@@ -83,3 +83,16 @@ describe("speech", () => {
     expect(tip).toHaveBeenCalledTimes(1);
   });
 });
+
+describe("which voice was heard", () => {
+  afterEach(() => {
+    delete globalThis.window;
+    delete globalThis.SpeechSynthesisUtterance;
+  });
+  it("reports the device voice after it speaks", async () => {
+    fakeDevice();
+    const s = await load();
+    s.say("hello");
+    expect(s.lastVoice()).toBe("device");
+  });
+});

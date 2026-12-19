@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.7.1 — 2026-12-19 (sonido)
+
+- El sonido se activa con el primer toque y, en iPhone (Safari 17+), suena aunque el interruptor de silencio esté puesto.
+- Ajustes: control de **volumen** y botón **Test sound**, que dice qué voz funciona (Claude, la del dispositivo o ninguna).
+- Auditoría de ejercicios frente a los exámenes Cambridge en `docs/AUDIT.md`.
+
 ## 1.7.0 — 2026-12-18 (juegos nuevos y más contenido)
 
 - **Story time:** leer o escuchar una historia corta y contestar preguntas. 19 historias en los mundos A1–A2.

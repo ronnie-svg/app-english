@@ -15,12 +15,17 @@ let claudeFailures = 0;
 let onProblem = () => {};
 let warned = false;
 let turn = 0; // the newest say() call; older ones never trigger a fallback
+let engine = "none"; // which voice was last heard: "claude", "device" or "none"
+
+/** Which voice spoke last ("claude", "device" or "none"), for the sound test in Settings. */
+export const lastVoice = () => engine;
 
 export const setClaudeVoice = (tts) => {
   claudeVoice = tts;
   if (tts && typeof tts.onState === "function") {
     tts.onState(({ state }) => {
       claudeSpeaking = state === "speaking";
+      if (claudeSpeaking) engine = "claude";
     });
   }
 };
@@ -31,6 +36,7 @@ export const onSpeechProblem = (fn) => {
 };
 
 const problem = () => {
+  engine = "none";
   if (warned) return;
   warned = true;
   onProblem();
@@ -66,8 +72,10 @@ function sayWithDevice(text) {
     u.lang = v ? v.lang : "en-GB";
     u.rate = 0.9;
     let started = false;
+    u.volume = 1;
     u.onstart = () => {
       started = true;
+      engine = "device";
     };
     u.onerror = (e) => {
       if (e.error !== "interrupted" && e.error !== "canceled") problem();
@@ -103,6 +111,7 @@ export function say(text) {
     .then(() => {
       done = true;
       claudeFailures = 0;
+      engine = "claude";
       clearTimeout(timer);
     })
     .catch((err) => {

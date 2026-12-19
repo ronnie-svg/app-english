@@ -47,3 +47,6 @@ export function replaceData(d) {
 export const me = () => store.data.profiles[store.currentId];
 
 export const soundOn = () => store.data.sound !== false;
+/** Effects and device-voice volume, 0–1 (default 0.8). */
+export const volume = () =>
+  typeof store.data.volume === "number" ? Math.min(1, Math.max(0, store.data.volume)) : 0.8;

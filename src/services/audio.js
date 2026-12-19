@@ -1,6 +1,6 @@
 // Short sound effects generated with the Web Audio API (no audio files needed).
 
-import { soundOn } from "../core/store.js";
+import { soundOn, volume } from "../core/store.js";
 
 const SOUNDS = {
   ok: [
@@ -28,19 +28,45 @@ const SOUNDS = {
 
 let ctx = null;
 
+/**
+ * Phones only play sound after a touch, and iPhones mute web sound with the silent switch.
+ * On the first touch we create/resume the audio and ask for "playback" audio (Safari 17+),
+ * which plays like a video: with the switch on silent too, and at full media volume.
+ */
+export function unlockAudio() {
+  try {
+    if (navigator.audioSession) navigator.audioSession.type = "playback";
+  } catch {}
+  try {
+    ctx = ctx || new (window.AudioContext || window.webkitAudioContext)();
+    if (ctx.state !== "running") ctx.resume();
+  } catch {}
+}
+if (typeof window !== "undefined") {
+  const once = () => {
+    unlockAudio();
+    window.removeEventListener("pointerdown", once, true);
+    window.removeEventListener("keydown", once, true);
+  };
+  window.addEventListener("pointerdown", once, true);
+  window.addEventListener("keydown", once, true);
+}
+
 /** Play a named effect: ok, bad, eat, win, hurt, tap, flip. */
 export function sfx(kind) {
   if (!soundOn()) return;
   try {
     ctx = ctx || new (window.AudioContext || window.webkitAudioContext)();
+    if (ctx.state !== "running") ctx.resume();
     const t = ctx.currentTime;
+    const peak = Math.max(0.0002, 0.25 * volume());
     (SOUNDS[kind] || []).forEach(([freq, delay, length, wave]) => {
       const o = ctx.createOscillator();
       const g = ctx.createGain();
       o.type = wave || "triangle";
       o.frequency.value = freq;
       g.gain.setValueAtTime(0.0001, t + delay);
-      g.gain.exponentialRampToValueAtTime(0.18, t + delay + 0.01);
+      g.gain.exponentialRampToValueAtTime(peak, t + delay + 0.01);
       g.gain.exponentialRampToValueAtTime(0.0001, t + delay + length);
       o.connect(g).connect(ctx.destination);
       o.start(t + delay);

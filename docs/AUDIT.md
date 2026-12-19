@@ -57,6 +57,24 @@ Revisado: secretos en el código (ninguno), HTML sin escapar (todo dato de fuera
 
 Añadido en esta versión: permisos mínimos para GitHub Actions (`contents: read`), Dependabot mensual, cabeceras `Strict-Transport-Security` y `Cross-Origin-Opener-Policy`, enlaces externos con `noreferrer`, y `SECURITY.md`. Repositorio en GitHub **privado**.
 
+## 3d. Ejercicios frente a los exámenes Cambridge (dic 2026)
+
+Exámenes que encajan: **A1 Movers** (niña, A1), **A2 Flyers** o **A2 Key for Schools** (niño, A2). Fuente: formatos oficiales en cambridgeenglish.org.
+
+| Tarea del examen                                     | Dónde sale                         | En la app                                                                                                |
+| ---------------------------------------------------- | ---------------------------------- | -------------------------------------------------------------------------------------------------------- |
+| Definición → palabra                                 | Movers R1, Flyers R1               | ✅ Maze, Spelling, Word guess, Crossword, Speed run                                                      |
+| Elegir la respuesta en un diálogo                    | Movers R2, Flyers R2               | ❌ Falta (solo frases sueltas en Everyday phrases)                                                       |
+| Huecos en un texto (caja de palabras o 3 opciones)   | Movers R3–R4, Flyers R3–R4, Key R4 | 🟡 Solo huecos en frases sueltas (Sentences)                                                             |
+| Leer una historia y contestar                        | Movers R5, Flyers R5, Key R3       | 🟡 Story time, pero con opciones; el examen pide **escribir** 1–4 palabras                               |
+| Hueco sin opciones (open cloze)                      | Flyers R6, Key R5                  | ❌ Falta                                                                                                 |
+| Escribir una historia con 3 dibujos / un email corto | Flyers R7, Key W6–W7               | ❌ Falta                                                                                                 |
+| Escuchar y elegir dibujo o respuesta                 | Movers/Flyers L4, Key L1, L3, L4   | 🟡 Solo palabras sueltas; Story time se puede leer, no es solo escucha                                   |
+| Escuchar y escribir nombres deletreados y números    | Movers/Flyers L2, Key L2           | ❌ Falta                                                                                                 |
+| Hablar (preguntas personales, describir dibujos)     | Speaking                           | ❌ Fuera a propósito (privacidad del micrófono); se puede preparar con tarjetas para hacer con un adulto |
+
+Propuestas por prioridad: (1) Story time en modo **solo escucha** (dos veces, como en el examen); (2) juego de **diálogos** (elegir la respuesta); (3) **texto con huecos** usando las historias; (4) **open cloze** en Sentences desde A2; (5) dictado de **nombres deletreados y números**; (6) **escritura guiada** con contador de palabras y lista de comprobación para revisar con un adulto.
+
 ## 4. Publicación recomendada
 
 **Vercel, plan gratuito (Hobby)**, que es para uso personal y no comercial, como este. La app es estática (no tiene servidor), así que encaja perfectamente.

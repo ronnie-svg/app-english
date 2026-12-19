@@ -124,6 +124,7 @@ export function sanitizeData(raw) {
   if (!raw || typeof raw !== "object") return out;
   out.updated = int(raw.updated, 1e15);
   out.sound = raw.sound !== false;
+  if (typeof raw.volume === "number" && raw.volume >= 0 && raw.volume <= 1) out.volume = raw.volume;
   const profiles = raw.profiles && typeof raw.profiles === "object" ? raw.profiles : {};
   for (const [key, p] of Object.entries(profiles)) {
     try {

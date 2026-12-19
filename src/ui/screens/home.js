@@ -1,7 +1,7 @@
 // Screen: a player's home — streak, next mission, missions, worlds, badges, report, settings.
 
 import { $, $$, esc, ymd } from "../../core/utils.js";
-import { store, me, save, soundOn } from "../../core/store.js";
+import { store, me, save, soundOn, volume } from "../../core/store.js";
 import {
   LEVELS,
   TRACKS,
@@ -19,7 +19,8 @@ import { GAMES, gameById, MAZE_SPEEDS } from "../../core/catalog.js";
 import { liveStreak, missions, nextUp, badges, rankOf, stat, worldStars } from "../../core/progress.js";
 import { exportCode } from "../../core/profileCode.js";
 import { makeReviewWorld, hardestWords, learnedCount } from "../../core/practice.js";
-import { sfx } from "../../services/audio.js";
+import { sfx, unlockAudio } from "../../services/audio.js";
+import { say, lastVoice } from "../../services/speech.js";
 import { band, flame, mascotMini } from "../components.js";
 import { play } from "../../games/registry.js";
 import { renderWho } from "./who.js";
@@ -175,7 +176,9 @@ const parentReport = (p) =>
 
 const settings = (p) =>
   `<details><summary>Settings</summary>
-  <p class="row"><label class="switch"><input type="checkbox" id="snd" ${soundOn() ? "checked" : ""}> Sound effects</label></p>
+  <p class="row"><label class="switch"><input type="checkbox" id="snd" ${soundOn() ? "checked" : ""}> Sound effects</label>
+    <label class="row" style="gap:8px">Volume <input type="range" id="vol" min="0" max="1" step="0.1" value="${volume()}" aria-label="Sound effects volume"></label></p>
+  <p class="row"><button class="btn ghost" id="sndtest">${ui("speaker-high")} Test sound</button><span class="note" id="sndres" aria-live="polite"></span></p>
   <p class="row"><label>Game speed (Maze and Speed run) <select id="spd" class="txt" style="width:auto">${Object.keys(
     MAZE_SPEEDS,
   )
@@ -243,6 +246,26 @@ export function renderHome() {
   $("#snd").onchange = (e) => {
     store.data.sound = e.target.checked;
     save();
+  };
+  $("#vol").onchange = (e) => {
+    store.data.volume = +e.target.value;
+    save();
+    sfx("ok");
+  };
+  $("#sndtest").onclick = () => {
+    unlockAudio();
+    sfx("win");
+    say("Hello! Can you hear me?");
+    $("#sndres").textContent = "Listening…";
+    setTimeout(() => {
+      const v = lastVoice();
+      $("#sndres").textContent =
+        v === "claude"
+          ? "Voice: Claude ✓"
+          : v === "device"
+            ? "Voice: this device ✓"
+            : "No voice heard. Turn the volume up and check the silent switch, or open the app in the phone's browser.";
+    }, 3500);
   };
   $("#spd").onchange = (e) => {
     p.speed = e.target.value;

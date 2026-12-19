@@ -63,3 +63,11 @@ describe("profile codes", () => {
     expect(() => importCode("hello")).toThrow();
   });
 });
+
+describe("volume setting", () => {
+  it("keeps a valid volume and drops a broken one", () => {
+    expect(sanitizeData({ profiles: {}, volume: 0.4 }).volume).toBe(0.4);
+    expect(sanitizeData({ profiles: {}, volume: 7 }).volume).toBeUndefined();
+    expect(sanitizeData({ profiles: {}, volume: "<b>" }).volume).toBeUndefined();
+  });
+});
