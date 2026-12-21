@@ -4,6 +4,7 @@
 
 - Cada jugador puede elegir cómo se ven las letras de su apodo: Classic, Bubbly, Fancy, Marker, Block o Pixel. Las fuentes van dentro de la app (sin internet) y tienen licencia libre (OFL).
 - 16 combinaciones de colores para la app (nuevas: Sky, Mint, Candy, Gold, Grape, Galaxy, Reef, Jungle, Cherry y Storm), con una prueba que comprueba que todas se leen bien.
+- 8 colores claros (Peach, Lilac, Pistachio, Lemon, Cloud, Blossom, Pearl y Sand): cabecera pálida con texto oscuro, también en modo oscuro.
 
 ## 1.9.0 — 2026-12-21 (personalización)
 

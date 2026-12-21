@@ -166,6 +166,15 @@ export const SKINS = [
   { id: "jungle", title: "Jungle", band: "#234d20", accent: "#ffb703", glow: "#c5f277" },
   { id: "cherry", title: "Cherry", band: "#6a0f2a", accent: "#ff99ac", glow: "#ffe5ec" },
   { id: "storm", title: "Storm", band: "#2b2d42", accent: "#ef233c", glow: "#edf2f4" },
+  // Light ones: pale header with dark text (tone: "light").
+  { id: "peach", title: "Peach", tone: "light", band: "#ffe1d6", accent: "#d1495b", glow: "#9a3412" },
+  { id: "lilac", title: "Lilac", tone: "light", band: "#ece4ff", accent: "#7b2cbf", glow: "#5a189a" },
+  { id: "pistachio", title: "Pistachio", tone: "light", band: "#dcf5ec", accent: "#0f7b6c", glow: "#14532d" },
+  { id: "lemon", title: "Lemon", tone: "light", band: "#fff4c2", accent: "#c2410c", glow: "#7c4a03" },
+  { id: "cloud", title: "Cloud", tone: "light", band: "#dbeefe", accent: "#1d4ed8", glow: "#1e3a8a" },
+  { id: "blossom", title: "Blossom", tone: "light", band: "#ffe0ec", accent: "#c2185b", glow: "#880e4f" },
+  { id: "pearl", title: "Pearl", tone: "light", band: "#eef1f5", accent: "#3a6ea5", glow: "#12355b" },
+  { id: "sand", title: "Sand", tone: "light", band: "#f6ead7", accent: "#a65e1a", glow: "#6b3d0e" },
 ];
 
 /** Background colours for the avatar circle (all pass contrast checks with the emoji). */

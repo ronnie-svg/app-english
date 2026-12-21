@@ -120,10 +120,12 @@ describe("app colours are readable", () => {
   it.each(SKINS.map((s) => [s.id, s]))(
     "%s: white text, highlights and accents stand out on the header",
     (_id, s) => {
-      expect(ratio("#ffffff", s.band)).toBeGreaterThanOrEqual(7);
+      expect(ratio(s.tone === "light" ? "#10243a" : "#ffffff", s.band)).toBeGreaterThanOrEqual(7);
       expect(ratio(s.glow, s.band)).toBeGreaterThanOrEqual(4.5);
       expect(ratio(s.accent, s.band)).toBeGreaterThanOrEqual(3);
     },
   );
+  it("has light colours too", () =>
+    expect(SKINS.filter((s) => s.tone === "light").length).toBeGreaterThanOrEqual(6));
   it("has unique ids", () => expect(new Set(SKINS.map((s) => s.id)).size).toBe(SKINS.length));
 });

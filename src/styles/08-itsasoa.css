@@ -358,3 +358,43 @@ svg.uic {
     0 0 0 3px var(--bg),
     0 0 0 6px var(--tom);
 }
+
+/* Light app colours: pale header, dark text. Applies in light and dark mode. */
+:root[data-tone="light"] .band,
+:root[data-tone="light"][data-theme="dark"] .band {
+  background: linear-gradient(180deg, var(--band) 0%, color-mix(in srgb, var(--band) 88%, #10243a) 100%);
+  color: #10243a;
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-tone="light"]:not([data-theme="light"]) .band {
+    background: linear-gradient(180deg, var(--band) 0%, color-mix(in srgb, var(--band) 88%, #10243a) 100%);
+    color: #10243a;
+  }
+}
+:root[data-tone="light"] .band .back,
+:root[data-tone="light"] .band .week,
+:root[data-tone="light"] .band .shields,
+:root[data-tone="light"] .band .pill {
+  background: rgba(16, 36, 58, 0.08);
+  color: #10243a;
+}
+:root[data-tone="light"] .band .xp {
+  background: rgba(16, 36, 58, 0.12);
+}
+:root[data-tone="light"] .band .brand b,
+:root[data-tone="light"] .band .streakN {
+  color: var(--sand);
+}
+:root[data-tone="light"] .band .day i {
+  border-color: rgba(16, 36, 58, 0.35);
+}
+:root[data-tone="light"] .band .day.on i {
+  border-color: var(--tom);
+}
+:root[data-tone="light"] .band .cefr.big {
+  color: #fff;
+  background: var(--sand);
+}
+:root[data-tone="light"] .shields svg.uic {
+  color: #3a6ea5;
+}

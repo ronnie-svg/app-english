@@ -7,6 +7,7 @@ export function applySkin(p) {
   const root = document.documentElement;
   const s = SKINS.find((x) => x.id === (p && p.skin)) || SKINS[0];
   root.dataset.skin = s.id;
+  root.dataset.tone = s.tone || "dark";
   root.style.setProperty("--band", s.band);
   root.style.setProperty("--tom", s.accent);
   root.style.setProperty("--sand", s.glow);
