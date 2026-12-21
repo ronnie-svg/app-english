@@ -71,3 +71,27 @@ describe("volume setting", () => {
     expect(sanitizeData({ profiles: {}, volume: "<b>" }).volume).toBeUndefined();
   });
 });
+
+describe("personal look", () => {
+  const base = { id: "abcdef12", nick: "Rayo", ava: "🦊", level: "p5" };
+  const pic = "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQ==";
+  it("keeps a small own picture, a known skin and bigger text", () => {
+    const p = sanitizeProfile({ ...base, photo: pic, skin: "forest", bigText: true });
+    expect([p.photo, p.skin, p.bigText]).toEqual([pic, "forest", true]);
+  });
+  it("drops anything that is not a safe small picture", () => {
+    for (const photo of [
+      "javascript:alert(1)",
+      "data:image/svg+xml;base64,PHN2Zz48L3N2Zz4=",
+      'data:image/png;base64,AAA" onerror="alert(1)',
+      "data:image/png;base64," + "A".repeat(90000),
+    ])
+      expect(sanitizeProfile({ ...base, photo }).photo).toBeUndefined();
+    expect(sanitizeProfile({ ...base, skin: "<b>" }).skin).toBeUndefined();
+  });
+  it("never puts the own picture in a family code", () => {
+    const code = exportCode({ ...base, photo: pic, xp: 5 });
+    expect(importCode(code).photo).toBeUndefined();
+    expect(importCode(code).xp).toBe(5);
+  });
+});

@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.9.0 — 2026-12-21 (personalización)
+
+- **Imagen propia** como avatar: se recorta a 160×160 y se guarda solo eso (sin el archivo original ni sus datos, como la ubicación). Nunca va en los códigos de familia. Aviso para usar un dibujo y no una foto de la cara.
+- **Colores de la app** por jugador: Sea, Forest, Sunset, Berry, Night y Lava (cabecera, acentos y detalles; contraste comprobado).
+- **Letra más grande** opcional.
+- La pantalla de elegir jugador usa siempre los colores por defecto.
+
 ## 1.8.0 — 2026-12-21 (perfil y Story time por niveles)
 
 - **Editar el jugador:** botón ✏️ junto al nombre y en Settings. Se puede cambiar el dibujo (ahora 24), el color de fondo, el apodo y el nivel sin perder puntos ni racha.

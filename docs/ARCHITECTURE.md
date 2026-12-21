@@ -100,3 +100,8 @@ En España, por debajo de **14 años** el tratamiento de datos personales necesi
 
 1. Ahora: **GitHub + Vercel** (Opción A), con PWA.
 2. Cuando haya más familias o una clase: **Supabase** con cuentas de adultos (Opción B).
+
+## Personalización del jugador
+
+- `profile.photo` (opcional): imagen propia, convertida en `ui/skin.js#pictureFromFile` a un JPEG de 160×160. El saneador (`core/schema.js#isPhoto`) solo acepta `data:image/(jpeg|png|webp);base64,…` de menos de 80 KB. No se incluye en los códigos TX1.
+- `profile.skin` (uno de `SKINS` en `core/catalog.js`) y `profile.bigText`: `ui/skin.js#applySkin` los aplica con variables CSS (`--band`, `--tom`, `--sand`) y `data-text="big"` en `<html>`.

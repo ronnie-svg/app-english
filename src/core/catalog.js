@@ -138,6 +138,16 @@ export const AVATARS = [
   "🐺",
   "🦝",
 ];
+/** App colours a player can choose (header, accents, highlights). Checked for contrast. */
+export const SKINS = [
+  { id: "sea", title: "Sea", band: "#12355b", accent: "#ff6b4a", glow: "#ffd166" },
+  { id: "forest", title: "Forest", band: "#1f4d3a", accent: "#e76f51", glow: "#f4d35e" },
+  { id: "sunset", title: "Sunset", band: "#6b2d5c", accent: "#ff7b3a", glow: "#ffd166" },
+  { id: "berry", title: "Berry", band: "#4a2c7a", accent: "#ff5d8f", glow: "#ffe066" },
+  { id: "night", title: "Night", band: "#1b1f3b", accent: "#3fb6dc", glow: "#c3f584" },
+  { id: "lava", title: "Lava", band: "#5a1f1f", accent: "#ff9f1c", glow: "#ffe8a3" },
+];
+
 /** Background colours for the avatar circle (all pass contrast checks with the emoji). */
 export const AVATAR_COLORS = [
   "#ffd166",

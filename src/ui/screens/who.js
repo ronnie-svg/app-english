@@ -9,8 +9,10 @@ import { band, flame } from "../components.js";
 import { renderHome } from "./home.js";
 import { renderFamilies } from "./families.js";
 import { avatar, renderCreate } from "./create.js";
+import { applySkin } from "../skin.js";
 
 export function renderWho() {
+  applySkin(null);
   const profiles = Object.entries(store.data.profiles);
   $("#app").innerHTML =
     band(

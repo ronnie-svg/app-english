@@ -27,6 +27,7 @@ import { renderWho } from "./who.js";
 import { renderWorld } from "./world.js";
 import { renderFamilies } from "./families.js";
 import { avatar, renderCreate } from "./create.js";
+import { applySkin } from "../skin.js";
 import { emo, ui } from "../icons.js";
 
 const WEEKDAYS = ["M", "T", "W", "T", "F", "S", "S"];
@@ -196,13 +197,14 @@ const settings = (p) =>
     .join("")}</select></label></p>
   <p class="note">To play with this profile on another device, copy your code and paste it there in "Do you have a profile on another device?".</p>
   <p class="row"><button class="btn ghost" id="cp">Copy my code</button><span class="msg" id="cpMsg"></span></p>
-  <p class="row"><button class="btn ghost" id="edit2">${ui("pencil-simple-line")} Edit player (picture, colour, nickname, level)</button></p>
+  <p class="row"><button class="btn ghost" id="edit2">${ui("pencil-simple-line")} Edit player (picture, colours, text size, nickname, level)</button></p>
   <p><button class="link" id="del">Delete this player</button></p><div id="delBox"></div></details>`;
 
 export function renderHome() {
   window.scrollTo(0, 0);
   const p = me();
   if (!p) return renderWho();
+  applySkin(p);
   const before = p.mis;
   $("#app").innerHTML =
     header(p) +

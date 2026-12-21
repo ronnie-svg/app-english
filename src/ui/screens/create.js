@@ -1,9 +1,11 @@
-// Screen: create or edit a player (picture, colour, nickname, CEFR level). No personal data.
+// Screen: create or edit a player (picture or own image, colour, app colours, nickname, level).
+// No personal data: the own image is shrunk to 160×160 and stays with the player on this device.
 
 import { $, $$, cleanNick, esc, newId } from "../../core/utils.js";
 import { store, save } from "../../core/store.js";
 import { LEVELS, DEFAULT_LEVEL } from "../../core/content.js";
-import { AVATARS, AVATAR_COLORS } from "../../core/catalog.js";
+import { AVATARS, AVATAR_COLORS, SKINS } from "../../core/catalog.js";
+import { applySkin, pictureFromFile } from "../skin.js";
 import { newProfile } from "../../core/progress.js";
 import { band } from "../components.js";
 import { renderHome } from "./home.js";
@@ -12,13 +14,18 @@ import { emo } from "../icons.js";
 
 /** The avatar circle, with the player's colour. */
 export const avatar = (p, size = "") =>
-  `<span class="avac${size ? " " + size : ""}" style="background:${p.color || "#fff"}">${emo(p.ava)}</span>`;
+  `<span class="avac${size ? " " + size : ""}" style="background:${p.color || "#fff"}">${
+    p.photo ? `<img src="${p.photo}" alt="">` : emo(p.ava)
+  }</span>`;
 
 /** @param {object} [editing] the profile to edit; without it, a new player is created. */
 export function renderCreate(editing) {
   let ava = editing ? editing.ava : AVATARS[Math.floor(Math.random() * AVATARS.length)];
   let color = editing ? editing.color || "" : AVATAR_COLORS[Math.floor(Math.random() * AVATAR_COLORS.length)];
   let level = editing ? editing.level : DEFAULT_LEVEL;
+  let photo = editing ? editing.photo || "" : "";
+  let skin = editing ? editing.skin || SKINS[0].id : SKINS[0].id;
+  let bigText = editing ? !!editing.bigText : false;
 
   window.scrollTo(0, 0);
   $("#app").innerHTML =
@@ -32,11 +39,22 @@ export function renderCreate(editing) {
     <p class="row" style="margin-top:18px"><span id="preview"></span><span class="note">This is how you look.</span></p>
     <h2 class="h3">1. Your picture</h2>
     <div class="avas">${AVATARS.map((a) => `<button data-a="${a}" class="${a === ava ? "sel" : ""}" aria-label="Avatar ${a}" aria-pressed="${a === ava}">${emo(a)}</button>`).join("")}</div>
+    <div class="photo"><label class="btn ghost" for="file">📷 Use my own picture</label>
+      <input type="file" id="file" accept="image/*" hidden>
+      <button class="btn ghost" id="nophoto"${photo ? "" : " hidden"}>Remove my picture</button></div>
+    <p class="note" style="margin-top:-8px">Use a drawing or a picture of something you like, not a photo of your face. It stays on this device.</p>
+    <span class="msg bad" id="perr"></span>
     <h2 class="h3">2. Your colour</h2>
     <div class="cols">${AVATAR_COLORS.map((c, i) => `<button data-c="${c}" class="${c === color ? "sel" : ""}" style="background:${c}" aria-label="Colour ${i + 1}" aria-pressed="${c === color}"></button>`).join("")}</div>
     <h2 class="h3">3. Your nickname</h2><p class="note">Make up a nickname. Don't use your real name.</p>
     <input class="txt" id="nick" maxlength="12" placeholder="For example: Thunder" autocomplete="off" value="${editing ? esc(editing.nick) : ""}">
-    <h2 class="h3" style="margin-top:22px">4. ${editing ? "Your level" : "Choose your level"}</h2>
+    <h2 class="h3" style="margin-top:22px">4. App colours</h2>
+    <div class="skins">${SKINS.map(
+      (s) =>
+        `<button data-s="${s.id}" class="${s.id === skin ? "sel" : ""}" aria-pressed="${s.id === skin}"><i style="background:${s.band}"><b style="background:${s.accent}"></b><b style="background:${s.glow}"></b></i><span>${s.title}</span></button>`,
+    ).join("")}</div>
+    <p class="row"><label class="switch"><input type="checkbox" id="big"${bigText ? " checked" : ""}> Bigger text</label></p>
+    <h2 class="h3" style="margin-top:22px">5. ${editing ? "Your level" : "Choose your level"}</h2>
     <p class="note">Levels follow the CEFR (Common European Framework): A1 = beginner → C2 = near-native. Not sure? Start with the level of your school year. You can change it later.</p>
     <div class="grid">${Object.values(LEVELS)
       .map(
@@ -49,13 +67,51 @@ export function renderCreate(editing) {
       .join("")}</div>
     <p class="row"><button class="btn tom" id="go"${editing ? "" : " disabled"}>${editing ? "Save changes" : "Let's play!"}</button><span class="msg bad" id="err"></span></p></div>`;
 
-  const preview = () => ($("#preview").innerHTML = avatar({ ava, color }));
+  const preview = () => ($("#preview").innerHTML = avatar({ ava, color, photo }));
   preview();
+  const look = () => applySkin({ skin, bigText });
+  look();
 
-  $("#back").onclick = () => (editing ? renderHome() : renderWho());
+  $("#back").onclick = () => {
+    applySkin(editing);
+    if (editing) renderHome();
+    else renderWho();
+  };
+  $("#file").onchange = async (e) => {
+    $("#perr").textContent = "";
+    try {
+      photo = await pictureFromFile(e.target.files[0]);
+      $("#nophoto").hidden = false;
+      preview();
+    } catch {
+      $("#perr").textContent = "That file is not a picture. Try another one.";
+    }
+    e.target.value = "";
+  };
+  $("#nophoto").onclick = () => {
+    photo = "";
+    $("#nophoto").hidden = true;
+    preview();
+  };
+  $$("[data-s]").forEach((b) => {
+    b.onclick = () => {
+      skin = b.dataset.s;
+      $$("[data-s]").forEach((x) => {
+        x.classList.toggle("sel", x === b);
+        x.setAttribute("aria-pressed", x === b);
+      });
+      look();
+    };
+  });
+  $("#big").onchange = (e) => {
+    bigText = e.target.checked;
+    look();
+  };
   $$("[data-a]").forEach((b) => {
     b.onclick = () => {
       ava = b.dataset.a;
+      photo = "";
+      $("#nophoto").hidden = true;
       $$("[data-a]").forEach((x) => {
         x.classList.toggle("sel", x === b);
         x.setAttribute("aria-pressed", x === b);
@@ -93,15 +149,24 @@ export function renderCreate(editing) {
       $("#err").textContent = "That nickname is already on this device.";
       return;
     }
+    const style = { skin, ...(bigText ? { bigText } : {}), ...(photo ? { photo } : {}) };
     if (editing) {
-      Object.assign(editing, { nick, ava, level });
+      Object.assign(editing, { nick, ava, level, skin });
       if (color) editing.color = color;
+      if (photo) editing.photo = photo;
+      else delete editing.photo;
+      if (bigText) editing.bigText = true;
+      else delete editing.bigText;
       save();
       renderHome();
       return;
     }
     const id = newId();
-    store.data.profiles[id] = { ...newProfile({ id, nick, ava, level }), ...(color ? { color } : {}) };
+    store.data.profiles[id] = {
+      ...newProfile({ id, nick, ava, level }),
+      ...(color ? { color } : {}),
+      ...style,
+    };
     save();
     store.currentId = id;
     renderHome();

@@ -223,3 +223,76 @@ svg.uic {
   box-shadow: 0 3px 0 rgba(0, 0, 0, 0.25);
   cursor: pointer;
 }
+
+/* Player colours (skins): the header follows --band, accents --tom, highlights --sand. */
+.band,
+:root[data-theme="dark"] .band {
+  background: linear-gradient(
+    180deg,
+    var(--band, #12355b) 0%,
+    color-mix(in srgb, var(--band, #12355b) 82%, #000) 100%
+  );
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .band {
+    background: linear-gradient(
+      180deg,
+      color-mix(in srgb, var(--band, #12355b) 85%, #000),
+      color-mix(in srgb, var(--band, #12355b) 70%, #000)
+    );
+  }
+}
+:root[data-text="big"] #app {
+  zoom: 1.15;
+}
+.avac img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.skins {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(96px, 1fr));
+  gap: 10px;
+  margin: 12px 0 18px;
+}
+.skins button {
+  border: 2px solid var(--line);
+  border-radius: 16px;
+  padding: 0;
+  overflow: hidden;
+  background: var(--card);
+  color: var(--ink);
+  font: inherit;
+  font-weight: 800;
+  cursor: pointer;
+}
+.skins button i {
+  display: flex;
+  height: 40px;
+  align-items: flex-end;
+  gap: 6px;
+  padding: 6px 8px;
+}
+.skins button i b {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+}
+.skins button span {
+  display: block;
+  padding: 6px;
+}
+.skins button.sel {
+  box-shadow:
+    0 0 0 3px var(--bg),
+    0 0 0 6px var(--tom);
+}
+.photo {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin: 4px 0 18px;
+}
