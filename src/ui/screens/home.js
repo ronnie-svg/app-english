@@ -26,7 +26,7 @@ import { play } from "../../games/registry.js";
 import { renderWho } from "./who.js";
 import { renderWorld } from "./world.js";
 import { renderFamilies } from "./families.js";
-import { avatar, renderCreate } from "./create.js";
+import { avatar, nickHtml, renderCreate } from "./create.js";
 import { applySkin } from "../skin.js";
 import { emo, ui } from "../icons.js";
 
@@ -47,7 +47,7 @@ const header = (p) => {
   const playedToday = p.last === ymd();
   const r = rankOf(p.xp);
   return band(
-    `<div><h1>${avatar(p, "sm")} Hi, ${esc(p.nick)}! <button class="iconb edit" id="edit" aria-label="Edit your player">${ui("pencil-simple-line")}</button></h1>
+    `<div><h1>${avatar(p, "sm")} Hi, ${nickHtml(p)}! <button class="iconb edit" id="edit" aria-label="Edit your player">${ui("pencil-simple-line")}</button></h1>
     <p style="margin:6px 0 0"><span class="streakN">${n}</span> <b>${n === 1 ? "day in a row" : "days in a row"}</b></p>
     <p style="margin:4px 0 0">${playedToday ? "You played today! Come back tomorrow to keep your streak." : n > 0 ? "Play a game today so you don't lose your streak." : "Play a game to light your spark."}</p>
     <div class="week">${lastSevenDays()

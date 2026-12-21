@@ -138,6 +138,16 @@ export const AVATARS = [
   "🐺",
   "🦝",
 ];
+/** Letter styles for a player's nickname (fonts are inside the app, no internet needed). */
+export const NAME_FONTS = [
+  { id: "classic", title: "Classic", family: "'Baloo 2', sans-serif" },
+  { id: "round", title: "Bubbly", family: "'Fredoka', sans-serif" },
+  { id: "script", title: "Fancy", family: "'Pacifico', cursive" },
+  { id: "marker", title: "Marker", family: "'Permanent Marker', cursive" },
+  { id: "block", title: "Block", family: "'Bungee', sans-serif" },
+  { id: "pixel", title: "Pixel", family: "'Press Start 2P', monospace" },
+];
+
 /** App colours a player can choose (header, accents, highlights). Checked for contrast. */
 export const SKINS = [
   { id: "sea", title: "Sea", band: "#12355b", accent: "#ff6b4a", glow: "#ffd166" },

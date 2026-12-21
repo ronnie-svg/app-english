@@ -4,7 +4,7 @@
 // Unknown fields are dropped and every value is forced to the expected type,
 // so nothing unexpected can end up in the HTML.
 
-import { AVATARS, AVATAR_COLORS, GAMES, SKINS } from "./catalog.js";
+import { AVATARS, AVATAR_COLORS, GAMES, NAME_FONTS, SKINS } from "./catalog.js";
 
 /** A player's own picture: a small JPEG/PNG/WebP made by the app (max ~60 KB), nothing else. */
 export const isPhoto = (v) =>
@@ -107,6 +107,9 @@ export function sanitizeProfile(raw, fallbackId) {
     ...(isPhoto(raw.photo) ? { photo: raw.photo } : {}),
     ...(SKINS.some((s) => s.id === raw.skin) ? { skin: raw.skin } : {}),
     ...(raw.bigText === true ? { bigText: true } : {}),
+    ...(NAME_FONTS.some((f) => f.id === raw.nameFont && f.id !== "classic")
+      ? { nameFont: raw.nameFont }
+      : {}),
     level: LEVELS[raw.level] ? raw.level : DEFAULT_LEVEL,
     xp: int(raw.xp),
     streak: int(raw.streak, 10000),

@@ -296,3 +296,65 @@ svg.uic {
   align-items: center;
   margin: 4px 0 18px;
 }
+
+/* Nickname letter styles */
+.nf-classic {
+  font-family: "Baloo 2", sans-serif;
+  font-weight: 800;
+}
+.nf-round {
+  font-family: "Fredoka", sans-serif;
+  font-weight: 600;
+}
+.nf-script {
+  font-family: "Pacifico", cursive;
+  font-weight: 400;
+}
+.nf-marker {
+  font-family: "Permanent Marker", cursive;
+  font-weight: 400;
+}
+.nf-block {
+  font-family: "Bungee", sans-serif;
+  font-weight: 400;
+}
+.nf-pixel {
+  font-family: "Press Start 2P", monospace;
+  font-weight: 400;
+  font-size: 0.62em;
+  line-height: 1.6;
+}
+.fonts {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 10px;
+  margin: 10px 0 4px;
+}
+.fonts button {
+  display: grid;
+  gap: 2px;
+  padding: 10px 8px;
+  border: 2px solid var(--line);
+  border-radius: 14px;
+  background: var(--card);
+  color: var(--ink);
+  cursor: pointer;
+  overflow: hidden;
+}
+.fonts button span {
+  font-size: 22px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.fonts button small {
+  font:
+    700 12px "Nunito",
+    sans-serif;
+  color: var(--soft);
+}
+.fonts button.sel {
+  box-shadow:
+    0 0 0 3px var(--bg),
+    0 0 0 6px var(--tom);
+}

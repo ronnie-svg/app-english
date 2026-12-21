@@ -1,6 +1,6 @@
 {
   "name": "txinparta-english",
-  "version": "1.9.0",
+  "version": "1.9.1",
   "private": true,
   "description": "English learning games for kids (A1–C2): maze, pairs, spelling, sentences and speed run, with daily streaks and missions.",
   "type": "module",
@@ -23,6 +23,11 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
+    "@fontsource/bungee": "^5.3.1",
+    "@fontsource/fredoka": "^5.3.1",
+    "@fontsource/pacifico": "^5.3.1",
+    "@fontsource/permanent-marker": "^5.3.1",
+    "@fontsource/press-start-2p": "^5.3.1",
     "@phosphor-icons/core": "^2.1.1",
     "@playwright/test": "^1.65.2",
     "@twemoji/svg": "^15.0.0",

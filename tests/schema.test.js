@@ -95,3 +95,12 @@ describe("personal look", () => {
     expect(importCode(code).xp).toBe(5);
   });
 });
+
+describe("name letter style", () => {
+  const base = { id: "abcdef12", nick: "Rayo", ava: "🦊", level: "p5" };
+  it("keeps a known style and drops unknown ones", () => {
+    expect(sanitizeProfile({ ...base, nameFont: "pixel" }).nameFont).toBe("pixel");
+    expect(sanitizeProfile({ ...base, nameFont: "comic<script>" }).nameFont).toBeUndefined();
+    expect(sanitizeProfile({ ...base, nameFont: "classic" }).nameFont).toBeUndefined();
+  });
+});

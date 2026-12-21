@@ -162,7 +162,9 @@ test("a player can change picture, colour, nickname and level and keep their poi
   await page.click('[data-l="e1"]');
   await page.click('[data-s="forest"]');
   await page.check("#big");
+  await page.click('[data-f="script"]');
   await page.click("#go");
+  await expect(page.locator("h1 .nf-script")).toHaveText("Dino");
   await expect(page.locator("h1")).toContainText("Hi, Dino!");
   const p = await page.evaluate(() => Object.values(JSON.parse(localStorage["txinparta-v2"]).profiles)[0]);
   expect([p.ava, p.color, p.level, p.skin, p.bigText]).toEqual(["🦖", "#bfe3ef", "e1", "forest", true]);

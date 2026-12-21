@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.9.1 — 2026-12-21 (estilo de letra del nombre)
+
+- Cada jugador puede elegir cómo se ven las letras de su apodo: Classic, Bubbly, Fancy, Marker, Block o Pixel. Las fuentes van dentro de la app (sin internet) y tienen licencia libre (OFL).
+
 ## 1.9.0 — 2026-12-21 (personalización)
 
 - **Imagen propia** como avatar: se recorta a 160×160 y se guarda solo eso (sin el archivo original ni sus datos, como la ubicación). Nunca va en los códigos de familia. Aviso para usar un dibujo y no una foto de la cara.

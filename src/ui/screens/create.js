@@ -4,7 +4,7 @@
 import { $, $$, cleanNick, esc, newId } from "../../core/utils.js";
 import { store, save } from "../../core/store.js";
 import { LEVELS, DEFAULT_LEVEL } from "../../core/content.js";
-import { AVATARS, AVATAR_COLORS, SKINS } from "../../core/catalog.js";
+import { AVATARS, AVATAR_COLORS, NAME_FONTS, SKINS } from "../../core/catalog.js";
 import { applySkin, pictureFromFile } from "../skin.js";
 import { newProfile } from "../../core/progress.js";
 import { band } from "../components.js";
@@ -18,6 +18,12 @@ export const avatar = (p, size = "") =>
     p.photo ? `<img src="${p.photo}" alt="">` : emo(p.ava)
   }</span>`;
 
+/** The nickname in the player's chosen letter style. */
+export const nickHtml = (p) => {
+  const f = NAME_FONTS.find((x) => x.id === p.nameFont);
+  return f && f.id !== "classic" ? `<span class="nick nf-${f.id}">${esc(p.nick)}</span>` : esc(p.nick);
+};
+
 /** @param {object} [editing] the profile to edit; without it, a new player is created. */
 export function renderCreate(editing) {
   let ava = editing ? editing.ava : AVATARS[Math.floor(Math.random() * AVATARS.length)];
@@ -26,6 +32,7 @@ export function renderCreate(editing) {
   let photo = editing ? editing.photo || "" : "";
   let skin = editing ? editing.skin || SKINS[0].id : SKINS[0].id;
   let bigText = editing ? !!editing.bigText : false;
+  let nameFont = editing ? editing.nameFont || "classic" : "classic";
 
   window.scrollTo(0, 0);
   $("#app").innerHTML =
@@ -48,6 +55,8 @@ export function renderCreate(editing) {
     <div class="cols">${AVATAR_COLORS.map((c, i) => `<button data-c="${c}" class="${c === color ? "sel" : ""}" style="background:${c}" aria-label="Colour ${i + 1}" aria-pressed="${c === color}"></button>`).join("")}</div>
     <h2 class="h3">3. Your nickname</h2><p class="note">Make up a nickname. Don't use your real name.</p>
     <input class="txt" id="nick" maxlength="12" placeholder="For example: Thunder" autocomplete="off" value="${editing ? esc(editing.nick) : ""}">
+    <p class="note" style="margin:14px 0 0">Choose a letter style for your nickname:</p>
+    <div class="fonts" id="fonts"></div>
     <h2 class="h3" style="margin-top:22px">4. App colours</h2>
     <div class="skins">${SKINS.map(
       (s) =>
@@ -69,6 +78,20 @@ export function renderCreate(editing) {
 
   const preview = () => ($("#preview").innerHTML = avatar({ ava, color, photo }));
   preview();
+  const drawFonts = () => {
+    const sample = cleanNick($("#nick").value) || "Your name";
+    $("#fonts").innerHTML = NAME_FONTS.map(
+      (f) =>
+        `<button data-f="${f.id}" class="${f.id === nameFont ? "sel" : ""}" aria-pressed="${f.id === nameFont}"><span class="nf-${f.id}">${esc(sample)}</span><small>${f.title}</small></button>`,
+    ).join("");
+    $$("[data-f]").forEach((b) => {
+      b.onclick = () => {
+        nameFont = b.dataset.f;
+        drawFonts();
+      };
+    });
+  };
+  drawFonts();
   const look = () => applySkin({ skin, bigText });
   look();
 
@@ -136,6 +159,7 @@ export function renderCreate(editing) {
     };
   });
   $("#nick").oninput = (e) => {
+    drawFonts();
     $("#go").disabled = !cleanNick(e.target.value);
     $("#err").textContent = "";
   };
@@ -149,7 +173,12 @@ export function renderCreate(editing) {
       $("#err").textContent = "That nickname is already on this device.";
       return;
     }
-    const style = { skin, ...(bigText ? { bigText } : {}), ...(photo ? { photo } : {}) };
+    const style = {
+      skin,
+      ...(bigText ? { bigText } : {}),
+      ...(photo ? { photo } : {}),
+      ...(nameFont !== "classic" ? { nameFont } : {}),
+    };
     if (editing) {
       Object.assign(editing, { nick, ava, level, skin });
       if (color) editing.color = color;
@@ -157,6 +186,8 @@ export function renderCreate(editing) {
       else delete editing.photo;
       if (bigText) editing.bigText = true;
       else delete editing.bigText;
+      if (nameFont !== "classic") editing.nameFont = nameFont;
+      else delete editing.nameFont;
       save();
       renderHome();
       return;

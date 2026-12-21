@@ -57,7 +57,7 @@ Más detalle en [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md). Para añadir palab
 
 - Dibujos (avatares, mundos, palabras, medallas): [Twemoji](https://github.com/jdecked/twemoji) © Twitter, Inc. y colaboradores, licencia CC BY 4.0. Se copian a `src/assets/emoji` con `npm run icons`.
 - Iconos de interfaz: [Phosphor Icons](https://phosphoricons.com), licencia MIT (`src/assets/ui`).
-- Fuentes: Baloo 2 y Nunito (SIL Open Font License), vía Fontsource.
+- Fuentes: Baloo 2, Nunito, Fredoka, Pacifico, Permanent Marker, Bungee y Press Start 2P (SIL Open Font License), vía Fontsource.
 
 ## Privacidad
 

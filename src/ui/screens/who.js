@@ -1,6 +1,6 @@
 // Screen: "Who is playing today?" — pick a profile, create one or import one.
 
-import { $, $$, esc } from "../../core/utils.js";
+import { $, $$ } from "../../core/utils.js";
 import { store, save } from "../../core/store.js";
 import { LEVELS, DEFAULT_LEVEL } from "../../core/content.js";
 import { liveStreak } from "../../core/progress.js";
@@ -8,7 +8,7 @@ import { importCode } from "../../core/profileCode.js";
 import { band, flame } from "../components.js";
 import { renderHome } from "./home.js";
 import { renderFamilies } from "./families.js";
-import { avatar, renderCreate } from "./create.js";
+import { avatar, nickHtml, renderCreate } from "./create.js";
 import { applySkin } from "../skin.js";
 
 export function renderWho() {
@@ -23,7 +23,7 @@ export function renderWho() {
     `<div class="wrap"><div class="grid">${profiles
       .map(
         ([id, p]) => `<button class="card" data-p="${id}">${avatar(p)}
-        <span class="big" style="font-size:26px">${esc(p.nick)}</span>
+        <span class="big" style="font-size:26px">${nickHtml(p)}</span>
         <span class="row" style="gap:8px"><span class="pill">${(LEVELS[p.level] || LEVELS[DEFAULT_LEVEL]).short}</span><span class="pill fire">${liveStreak(p)}-day streak</span></span></button>`,
       )
       .join("")}
