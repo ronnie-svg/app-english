@@ -156,6 +156,16 @@ export const SKINS = [
   { id: "berry", title: "Berry", band: "#4a2c7a", accent: "#ff5d8f", glow: "#ffe066" },
   { id: "night", title: "Night", band: "#1b1f3b", accent: "#3fb6dc", glow: "#c3f584" },
   { id: "lava", title: "Lava", band: "#5a1f1f", accent: "#ff9f1c", glow: "#ffe8a3" },
+  { id: "sky", title: "Sky", band: "#1e4f8a", accent: "#ff8a3d", glow: "#ffe066" },
+  { id: "mint", title: "Mint", band: "#0b4a45", accent: "#ff7fa0", glow: "#b8f2e6" },
+  { id: "candy", title: "Candy", band: "#7a2852", accent: "#ffb3c6", glow: "#ffe066" },
+  { id: "gold", title: "Gold", band: "#4a3500", accent: "#ffbe0b", glow: "#fff3b0" },
+  { id: "grape", title: "Grape", band: "#3c1f5c", accent: "#c77dff", glow: "#ffd166" },
+  { id: "galaxy", title: "Galaxy", band: "#0d0b26", accent: "#f72585", glow: "#4cc9f0" },
+  { id: "reef", title: "Reef", band: "#164e63", accent: "#ff7f50", glow: "#ffd6a5" },
+  { id: "jungle", title: "Jungle", band: "#234d20", accent: "#ffb703", glow: "#c5f277" },
+  { id: "cherry", title: "Cherry", band: "#6a0f2a", accent: "#ff99ac", glow: "#ffe5ec" },
+  { id: "storm", title: "Storm", band: "#2b2d42", accent: "#ef233c", glow: "#edf2f4" },
 ];
 
 /** Background colours for the avatar circle (all pass contrast checks with the emoji). */

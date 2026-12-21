@@ -1,8 +1,9 @@
 # Changelog
 
-## 1.9.1 — 2026-12-21 (estilo de letra del nombre)
+## 1.9.1 — 2026-12-21 (estilo de letra del nombre y más colores)
 
 - Cada jugador puede elegir cómo se ven las letras de su apodo: Classic, Bubbly, Fancy, Marker, Block o Pixel. Las fuentes van dentro de la app (sin internet) y tienen licencia libre (OFL).
+- 16 combinaciones de colores para la app (nuevas: Sky, Mint, Candy, Gold, Grape, Galaxy, Reef, Jungle, Cherry y Storm), con una prueba que comprueba que todas se leen bien.
 
 ## 1.9.0 — 2026-12-21 (personalización)
 

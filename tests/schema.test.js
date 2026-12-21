@@ -1,4 +1,5 @@
 import { describe, it, expect } from "vitest";
+import { SKINS } from "../src/core/catalog.js";
 import { sanitizeProfile, sanitizeData } from "../src/core/schema.js";
 import { importCode, exportCode } from "../src/core/profileCode.js";
 
@@ -103,4 +104,26 @@ describe("name letter style", () => {
     expect(sanitizeProfile({ ...base, nameFont: "comic<script>" }).nameFont).toBeUndefined();
     expect(sanitizeProfile({ ...base, nameFont: "classic" }).nameFont).toBeUndefined();
   });
+});
+
+describe("app colours are readable", () => {
+  const lum = (h) => {
+    const c = [1, 3, 5]
+      .map((i) => parseInt(h.slice(i, i + 2), 16) / 255)
+      .map((v) => (v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4));
+    return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2];
+  };
+  const ratio = (a, b) => {
+    const [x, y] = [lum(a), lum(b)].sort((m, n) => n - m);
+    return (x + 0.05) / (y + 0.05);
+  };
+  it.each(SKINS.map((s) => [s.id, s]))(
+    "%s: white text, highlights and accents stand out on the header",
+    (_id, s) => {
+      expect(ratio("#ffffff", s.band)).toBeGreaterThanOrEqual(7);
+      expect(ratio(s.glow, s.band)).toBeGreaterThanOrEqual(4.5);
+      expect(ratio(s.accent, s.band)).toBeGreaterThanOrEqual(3);
+    },
+  );
+  it("has unique ids", () => expect(new Set(SKINS.map((s) => s.id)).size).toBe(SKINS.length));
 });
