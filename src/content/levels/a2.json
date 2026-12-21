@@ -151,28 +151,45 @@
         "My favourite subject is Art."
       ],
       "story": {
-        "title": "A new timetable",
-        "text": "Ekaitz is in his first year at secondary school. On Mondays, he has Maths first, then Geography and English. At eleven o'clock there is a break, and he plays basketball with his friends. After the break he has Science, his favourite subject, because they do experiments in the lab. He doesn't like History very much, because there are a lot of dates to learn. On Friday he has a Maths exam, so he is a bit nervous.",
+        "title": "A new start",
+        "text": "Ekaitz started secondary school in September, and everything is new. The building is much bigger than his old primary school, and he has a different teacher for every subject. On Mondays his first lesson is Maths, then Geography and English. At eleven there is a break, and he usually plays basketball with his new friends in the yard. After the break he has Science, which is his favourite subject because they do experiments in the lab. Last week they made a small volcano! He isn't very keen on History, because he finds the dates hard to remember. On Friday he has his first Maths exam, so he is studying a little every evening.",
         "questions": [
           {
-            "q": "What is his first lesson on Mondays?",
-            "answer": "Maths",
-            "options": ["Maths", "Science", "History"]
+            "q": "What is different about Ekaitz's new school?",
+            "answer": "It's bigger and there are more teachers.",
+            "options": [
+              "It's bigger and there are more teachers.",
+              "It's closer to his house.",
+              "There is no break."
+            ]
           },
           {
-            "q": "What does he do at break?",
-            "answer": "He plays basketball.",
-            "options": ["He plays basketball.", "He reads a book.", "He does his homework."]
+            "q": "What does Ekaitz usually do at eleven o'clock?",
+            "answer": "He plays a sport with friends.",
+            "options": [
+              "He plays a sport with friends.",
+              "He has a Science lesson.",
+              "He studies for his exam."
+            ]
           },
           {
-            "q": "Why does he like Science?",
-            "answer": "They do experiments.",
-            "options": ["They do experiments.", "The teacher is funny.", "It's easy."]
+            "q": "Why does he enjoy Science?",
+            "answer": "They do practical activities.",
+            "options": ["They do practical activities.", "The teacher is his friend.", "There are no exams."]
           },
           {
-            "q": "What happens on Friday?",
-            "answer": "He has a Maths exam.",
-            "options": ["He has a Maths exam.", "He has a party.", "He doesn't go to school."]
+            "q": "What is his problem with History?",
+            "answer": "Remembering the dates is difficult.",
+            "options": [
+              "Remembering the dates is difficult.",
+              "The lessons are too long.",
+              "He doesn't like the teacher."
+            ]
+          },
+          {
+            "q": "What is the best title for the story?",
+            "answer": "A new start",
+            "options": ["A new start", "My favourite volcano", "A bad day at school"]
           }
         ]
       }
@@ -319,28 +336,45 @@
         "We are going fishing on Sunday."
       ],
       "story": {
-        "title": "Different hobbies",
-        "text": "Naia and her brother Aitor like different things. Naia loves sport: she goes swimming on Tuesdays and rides her bike at the weekend. Aitor prefers staying at home. He plays video games, reads comics and plays the guitar. But on Sundays they both do the same thing: they go fishing with their grandfather at the river. They never catch a big fish, but they always have fun.",
+        "title": "Different hobbies, one Sunday",
+        "text": "Naia and her brother Aitor like very different things. Naia is crazy about sport. She goes swimming twice a week and, at the weekend, she rides her bike to the beach with her friends. Aitor prefers staying at home. He spends hours playing video games, reading comics and practising the guitar, because he wants to be in a band one day. Their parents often say that Aitor should go outside more. But there is one thing that brother and sister always do together: on Sunday mornings they go fishing at the river with their grandfather. They never catch a big fish, but Grandpa tells great stories and they always come home happy.",
         "questions": [
           {
-            "q": "When does Naia go swimming?",
-            "answer": "on Tuesdays",
-            "options": ["on Tuesdays", "at the weekend", "every day"]
+            "q": "How often does Naia go swimming?",
+            "answer": "two times a week",
+            "options": ["two times a week", "every day", "once a month"]
           },
           {
-            "q": "What instrument does Aitor play?",
-            "answer": "the guitar",
-            "options": ["the guitar", "the piano", "the drums"]
+            "q": "Why does Aitor practise the guitar?",
+            "answer": "He'd like to play in a band.",
+            "options": [
+              "He'd like to play in a band.",
+              "His parents make him.",
+              "He has a concert on Sunday."
+            ]
           },
           {
-            "q": "What do they do on Sundays?",
-            "answer": "They go fishing.",
-            "options": ["They go fishing.", "They go shopping.", "They watch TV."]
+            "q": "What do their parents think?",
+            "answer": "Aitor should spend more time outside.",
+            "options": [
+              "Aitor should spend more time outside.",
+              "Naia does too much sport.",
+              "They should go fishing more."
+            ]
           },
           {
-            "q": "Who do they go with?",
-            "answer": "their grandfather",
-            "options": ["their grandfather", "their mum", "their friends"]
+            "q": "Why do they enjoy fishing?",
+            "answer": "Their grandfather tells good stories.",
+            "options": [
+              "Their grandfather tells good stories.",
+              "They catch big fish.",
+              "They can swim in the river."
+            ]
+          },
+          {
+            "q": "What is the best title for the story?",
+            "answer": "Different hobbies, one Sunday",
+            "options": ["Different hobbies, one Sunday", "The best swimmer in town", "A band in the garage"]
           }
         ]
       }
@@ -488,28 +522,33 @@
       ],
       "withClue": true,
       "story": {
-        "title": "The school concert",
-        "text": "Today is the school concert and Amaia is very nervous. She has to sing alone in front of everybody! Before the concert she is worried, because she can't remember the first line. Her friend Jon helps her. When she starts to sing, she isn't scared any more. At the end, everybody claps and Amaia is so happy. Her parents are very proud of her. After the concert she is tired, but excited about next year.",
+        "title": "Amaia's big moment",
+        "text": "Today was the school concert, and Amaia had to sing a song alone in front of the whole school. In the morning she felt so nervous that she couldn't eat her breakfast. Before the concert she was worried, because she couldn't remember the first line of the song. Her friend Jon wrote it on her hand with a pen, and she laughed. When the music started, she wasn't scared any more. At the end, everybody clapped and some people even stood up. Amaia felt so happy! Her parents were in the front row and they were very proud of her. In the evening she was tired, but she was already excited about next year's concert.",
         "questions": [
           {
-            "q": "Why is Amaia nervous?",
-            "answer": "She has to sing alone.",
-            "options": ["She has to sing alone.", "She has an exam.", "She is ill."]
+            "q": "How did Amaia feel in the morning?",
+            "answer": "too nervous to eat",
+            "options": ["too nervous to eat", "very hungry", "bored"]
           },
           {
-            "q": "Who helps her?",
-            "answer": "her friend Jon",
-            "options": ["her friend Jon", "her teacher", "her mum"]
+            "q": "How did Jon help her?",
+            "answer": "He wrote the words on her hand.",
+            "options": ["He wrote the words on her hand.", "He sang with her.", "He played the piano."]
           },
           {
-            "q": "How do her parents feel?",
-            "answer": "proud",
-            "options": ["proud", "angry", "bored"]
+            "q": "What did the audience do at the end?",
+            "answer": "They clapped, and some stood up.",
+            "options": ["They clapped, and some stood up.", "They left early.", "They sang the song too."]
           },
           {
-            "q": "How does she feel after the concert?",
-            "answer": "tired but excited",
-            "options": ["tired but excited", "sad", "confused"]
+            "q": "Where were her parents?",
+            "answer": "in the first row",
+            "options": ["in the first row", "at home", "behind the stage"]
+          },
+          {
+            "q": "What is the best title for the story?",
+            "answer": "Amaia's big moment",
+            "options": ["Amaia's big moment", "A bad breakfast", "Jon's new pen"]
           }
         ]
       }
@@ -658,27 +697,32 @@
       "wordsOnly": false,
       "story": {
         "title": "A weekend in the mountains",
-        "text": "Last weekend, Unai and his family went to the mountains. On Saturday morning, they walked for three hours and they saw some horses near a lake. At lunchtime, they ate sandwiches and drank hot chocolate. In the afternoon it rained, so they played cards in their cabin. On Sunday, Unai's dad made pancakes for breakfast. They didn't want to go home!",
+        "text": "Last weekend, Unai and his family went to the mountains. They stayed in a small wooden cabin near a lake. On Saturday morning they walked for three hours and saw some wild horses drinking from the lake. At lunchtime they were very hungry, so they ate sandwiches and drank hot chocolate from a flask. In the afternoon the weather changed and it rained a lot, so they stayed inside and played cards. Unai won every game! On Sunday his dad made pancakes for breakfast, and after that they cleaned the cabin and drove home. Unai slept in the car all the way. He didn't want the weekend to finish.",
         "questions": [
           {
-            "q": "Where did Unai's family go?",
-            "answer": "to the mountains",
-            "options": ["to the mountains", "to the beach", "to the city"]
+            "q": "Where did they sleep?",
+            "answer": "in a cabin made of wood",
+            "options": ["in a cabin made of wood", "in a tent", "in a hotel"]
           },
           {
-            "q": "What did they see near the lake?",
-            "answer": "some horses",
-            "options": ["some horses", "some cows", "a bear"]
+            "q": "What were the horses doing?",
+            "answer": "having a drink",
+            "options": ["having a drink", "eating sandwiches", "running in the rain"]
           },
           {
-            "q": "What did they do when it rained?",
-            "answer": "They played cards.",
-            "options": ["They played cards.", "They swam.", "They went home."]
+            "q": "Why did they play cards?",
+            "answer": "Because of the bad weather.",
+            "options": ["Because of the bad weather.", "Because they were tired.", "Because Unai was ill."]
           },
           {
-            "q": "Who made pancakes?",
-            "answer": "Unai's dad",
-            "options": ["Unai's dad", "Unai's mum", "Unai"]
+            "q": "What did Unai do on the way home?",
+            "answer": "He slept.",
+            "options": ["He slept.", "He played cards.", "He made pancakes."]
+          },
+          {
+            "q": "What is the best title for the story?",
+            "answer": "A weekend in the mountains",
+            "options": ["A weekend in the mountains", "Unai's new horse", "Pancakes for dinner"]
           }
         ]
       }
@@ -827,27 +871,36 @@
       "wordsOnly": false,
       "story": {
         "title": "The Animal Olympics",
-        "text": "In the Animal Olympics, the cheetah won the running race. It is faster than all the other animals. The elephant won the weightlifting, because it is the strongest. The giraffe was the best at basketball: it is taller than everybody! The tortoise was the slowest in the race, but it was the happiest animal at the party, because it finished. 'The most important thing is to try,' said the tortoise.",
+        "text": "Every four years, the animals have their own Olympic Games. This year, the cheetah won the running race easily, because it is faster than all the other animals. The elephant won the weightlifting: it lifted a tree! It is the strongest animal in the forest. The giraffe was the best basketball player, because it is taller than everybody and it can put the ball in the basket without jumping. The tortoise was the slowest runner. It finished the race two hours after the cheetah, but everybody waited and clapped. At the party that night, the tortoise was the happiest animal of all. 'The most important thing isn't winning,' it said. 'It's finishing!'",
         "questions": [
           {
-            "q": "Who won the running race?",
-            "answer": "the cheetah",
-            "options": ["the cheetah", "the giraffe", "the tortoise"]
+            "q": "Why did the cheetah win easily?",
+            "answer": "Nobody runs as fast as it does.",
+            "options": ["Nobody runs as fast as it does.", "The others were tired.", "It started first."]
           },
           {
-            "q": "Why did the elephant win the weightlifting?",
-            "answer": "It is the strongest.",
-            "options": ["It is the strongest.", "It is the fastest.", "It is the tallest."]
+            "q": "What did the elephant lift?",
+            "answer": "a tree",
+            "options": ["a tree", "a car", "the giraffe"]
           },
           {
-            "q": "Which sport was the giraffe best at?",
-            "answer": "basketball",
-            "options": ["basketball", "swimming", "running"]
+            "q": "Why is the giraffe good at basketball?",
+            "answer": "It doesn't need to jump.",
+            "options": ["It doesn't need to jump.", "It practises a lot.", "It is very fast."]
           },
           {
-            "q": "Why was the tortoise happy?",
-            "answer": "It finished the race.",
-            "options": ["It finished the race.", "It won the race.", "It ate a cake."]
+            "q": "What did the others do when the tortoise finished?",
+            "answer": "They had waited for it and they clapped.",
+            "options": [
+              "They had waited for it and they clapped.",
+              "They were already at the party.",
+              "They laughed at it."
+            ]
+          },
+          {
+            "q": "What is the best title for the story?",
+            "answer": "The Animal Olympics",
+            "options": ["The Animal Olympics", "A party in the forest", "How to lift a tree"]
           }
         ]
       }
@@ -994,28 +1047,37 @@
       "color": "#8a4f7d",
       "wordsOnly": false,
       "story": {
-        "title": "Laura's holiday plans",
-        "text": "Next July, Laura and her family are going to travel to Ireland. They are going to fly from Bilbao airport. In Dublin, they are going to stay in a hotel for three nights. Then they are going to rent a car and go camping near the sea. Laura is going to take her camera, because she wants to take photos of the green fields. 'I think it will rain a lot,' says her brother. 'Don't forget your umbrella!'",
+        "title": "Laura's trip to Ireland",
+        "text": "Next July, Laura and her family are going to travel to Ireland for two weeks. It will be their first holiday abroad, and Laura is really excited. They are going to fly from Bilbao airport to Dublin. In Dublin they are going to stay in a hotel for three nights and visit the city. Then they are going to rent a car and drive to the west coast, where they will go camping near the sea. Laura is going to take her camera, because she wants to take photos of the green fields and the cliffs. Her brother is less excited. 'I think it will rain every day,' he says. 'Don't forget your umbrella!'",
         "questions": [
           {
-            "q": "When are they going to travel?",
-            "answer": "next July",
-            "options": ["next July", "next week", "at Christmas"]
+            "q": "How long is their holiday?",
+            "answer": "two weeks",
+            "options": ["two weeks", "three nights", "one month"]
           },
           {
-            "q": "Where are they going to stay in Dublin?",
-            "answer": "in a hotel",
-            "options": ["in a hotel", "in a tent", "with friends"]
+            "q": "Have they been to another country before?",
+            "answer": "No, this is their first time.",
+            "options": [
+              "No, this is their first time.",
+              "Yes, many times.",
+              "Yes, they went to Dublin last year."
+            ]
           },
           {
-            "q": "Why is Laura going to take her camera?",
-            "answer": "to take photos of the fields",
-            "options": ["to take photos of the fields", "to make a film", "to sell it"]
+            "q": "How are they going to travel to the coast?",
+            "answer": "by car",
+            "options": ["by car", "by plane", "by train"]
           },
           {
-            "q": "What does her brother think?",
-            "answer": "It will rain a lot.",
-            "options": ["It will rain a lot.", "It will be very hot.", "The plane will be late."]
+            "q": "What does Laura's brother think about the weather?",
+            "answer": "It's going to be wet.",
+            "options": ["It's going to be wet.", "It's going to be sunny.", "It will be windy but dry."]
+          },
+          {
+            "q": "What is the best title for the story?",
+            "answer": "Laura's trip to Ireland",
+            "options": ["Laura's trip to Ireland", "A rainy day in Bilbao", "How to take good photos"]
           }
         ]
       }

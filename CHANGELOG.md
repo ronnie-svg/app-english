@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.8.0 — 2026-12-21 (perfil y Story time por niveles)
+
+- **Editar el jugador:** botón ✏️ junto al nombre y en Settings. Se puede cambiar el dibujo (ahora 24), el color de fondo, el apodo y el nivel sin perder puntos ni racha.
+- **Story time sube de dificultad con el nivel:** A2 con historias más largas (≈110 palabras), 5 preguntas con las respuestas dichas de otra forma y una de "mejor título"; nuevas historias B1 (≈150 palabras, 4 opciones, hay que entender, no copiar).
+- Las pantallas de inicio y de edición empiezan siempre arriba.
+
 ## 1.7.1 — 2026-12-19 (sonido)
 
 - El sonido se activa con el primer toque y, en iPhone (Safari 17+), suena aunque el interruptor de silencio esté puesto.

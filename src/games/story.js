@@ -1,5 +1,7 @@
 // Story time: read (or listen to) a short story, then answer questions about it.
 // The story stays on screen, so children can look back for the answer — that is reading, not memory.
+// Difficulty grows with the level (see docs/CONTENT.md): A1 short and literal; A2 longer, answers
+// in other words and a "best title" question (so the title is hidden); B1 longer, four options.
 
 import { $, $$, esc, shuffle } from "../core/utils.js";
 import { gameById } from "../core/catalog.js";
@@ -13,6 +15,7 @@ import { createTracker } from "./tracker.js";
 
 export function playStory(world) {
   const { title, text, questions } = world.story;
+  const askTitle = questions.some((q) => /best title/i.test(q.q));
   const tracker = createTracker(world);
   let i = 0;
   let ok = 0;
@@ -21,7 +24,7 @@ export function playStory(world) {
   gameShell(
     world,
     gameById("story"),
-    `<article class="panel story"><div class="row" style="justify-content:space-between"><h2>${esc(title)}</h2>
+    `<article class="panel story"><div class="row" style="justify-content:space-between"><h2>${askTitle ? "Read the story" : esc(title)}</h2>
       ${canSay() ? `<button class="speak" id="sp">${SPEAKER_ICON}Listen</button>` : ""}</div>
       <p class="storytext">${esc(text)}</p></article>
      <div class="panel" id="qa" aria-live="polite"></div>`,

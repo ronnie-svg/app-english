@@ -100,6 +100,33 @@ describe("games per world", () => {
   });
 });
 
+describe("stories get harder with the level", () => {
+  const words = (s) => s.text.split(/\s+/).length;
+  const literal = (s) =>
+    s.questions.filter((q) => s.text.toLowerCase().includes(q.answer.toLowerCase().replace(/[.!]$/, "")))
+      .length;
+  const RULES = {
+    A1: { min: 50, max: 90, questions: [3, 4], options: 3, maxLiteral: 4 },
+    A2: { min: 95, max: 145, questions: [5, 5], options: 3, maxLiteral: 3 },
+    B1: { min: 140, max: 230, questions: [5, 5], options: 4, maxLiteral: 1 },
+  };
+  for (const w of allWorlds().filter((x) => x.story)) {
+    const r = RULES[cefrOf(w)];
+    it(`${w.id} (${cefrOf(w)}) follows the rules of its level`, () => {
+      expect(r, "no story rules for this level").toBeTruthy();
+      expect(words(w.story)).toBeGreaterThanOrEqual(r.min);
+      expect(words(w.story)).toBeLessThanOrEqual(r.max);
+      expect(w.story.questions.length).toBeGreaterThanOrEqual(r.questions[0]);
+      expect(w.story.questions.length).toBeLessThanOrEqual(r.questions[1]);
+      w.story.questions.forEach((q) => expect(q.options.length).toBe(r.options));
+      expect(literal(w.story)).toBeLessThanOrEqual(r.maxLiteral);
+    });
+  }
+  it("has stories at B1 too", () => {
+    expect(allWorlds().filter((x) => x.story && cefrOf(x) === "B1").length).toBeGreaterThanOrEqual(4);
+  });
+});
+
 describe("stories", () => {
   for (const w of allWorlds().filter((x) => x.story))
     it(`${w.id} has a good story`, () => {

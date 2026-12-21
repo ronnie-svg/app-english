@@ -7,9 +7,8 @@ import { liveStreak } from "../../core/progress.js";
 import { importCode } from "../../core/profileCode.js";
 import { band, flame } from "../components.js";
 import { renderHome } from "./home.js";
-import { renderCreate } from "./create.js";
 import { renderFamilies } from "./families.js";
-import { emo } from "../icons.js";
+import { avatar, renderCreate } from "./create.js";
 
 export function renderWho() {
   const profiles = Object.entries(store.data.profiles);
@@ -21,7 +20,7 @@ export function renderWho() {
     ) +
     `<div class="wrap"><div class="grid">${profiles
       .map(
-        ([id, p]) => `<button class="card" data-p="${id}"><span class="avac">${emo(p.ava)}</span>
+        ([id, p]) => `<button class="card" data-p="${id}">${avatar(p)}
         <span class="big" style="font-size:26px">${esc(p.nick)}</span>
         <span class="row" style="gap:8px"><span class="pill">${(LEVELS[p.level] || LEVELS[DEFAULT_LEVEL]).short}</span><span class="pill fire">${liveStreak(p)}-day streak</span></span></button>`,
       )

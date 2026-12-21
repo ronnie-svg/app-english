@@ -1,29 +1,42 @@
-// Screen: create a player (avatar + nickname + CEFR level). No personal data.
+// Screen: create or edit a player (picture, colour, nickname, CEFR level). No personal data.
 
-import { $, $$, cleanNick, newId } from "../../core/utils.js";
+import { $, $$, cleanNick, esc, newId } from "../../core/utils.js";
 import { store, save } from "../../core/store.js";
 import { LEVELS, DEFAULT_LEVEL } from "../../core/content.js";
-import { AVATARS } from "../../core/catalog.js";
+import { AVATARS, AVATAR_COLORS } from "../../core/catalog.js";
 import { newProfile } from "../../core/progress.js";
 import { band } from "../components.js";
 import { renderHome } from "./home.js";
 import { renderWho } from "./who.js";
 import { emo } from "../icons.js";
 
-export function renderCreate() {
-  let ava = AVATARS[Math.floor(Math.random() * AVATARS.length)];
-  let level = DEFAULT_LEVEL;
+/** The avatar circle, with the player's colour. */
+export const avatar = (p, size = "") =>
+  `<span class="avac${size ? " " + size : ""}" style="background:${p.color || "#fff"}">${emo(p.ava)}</span>`;
+
+/** @param {object} [editing] the profile to edit; without it, a new player is created. */
+export function renderCreate(editing) {
+  let ava = editing ? editing.ava : AVATARS[Math.floor(Math.random() * AVATARS.length)];
+  let color = editing ? editing.color || "" : AVATAR_COLORS[Math.floor(Math.random() * AVATAR_COLORS.length)];
+  let level = editing ? editing.level : DEFAULT_LEVEL;
+
+  window.scrollTo(0, 0);
   $("#app").innerHTML =
     band(
-      `<h1 style="margin-top:18px">Create your player</h1><p>Choose a picture and a nickname. That's all!</p>`,
+      editing
+        ? `<h1 style="margin-top:18px">Edit your player</h1><p>Change your picture, colour, nickname or level. Your points and streak stay the same.</p>`
+        : `<h1 style="margin-top:18px">Create your player</h1><p>Choose a picture and a nickname. That's all!</p>`,
       "Back",
     ) +
     `<div class="wrap">
-    <h2 class="h3" style="margin-top:22px">1. Your picture</h2>
-    <div class="avas">${AVATARS.map((a) => `<button data-a="${a}" class="${a === ava ? "sel" : ""}" aria-label="Avatar ${a}">${emo(a)}</button>`).join("")}</div>
-    <h2 class="h3">2. Your nickname</h2><p class="note">Make up a nickname. Don't use your real name.</p>
-    <input class="txt" id="nick" maxlength="12" placeholder="For example: Thunder" autocomplete="off">
-    <h2 class="h3" style="margin-top:22px">3. Choose your level</h2>
+    <p class="row" style="margin-top:18px"><span id="preview"></span><span class="note">This is how you look.</span></p>
+    <h2 class="h3">1. Your picture</h2>
+    <div class="avas">${AVATARS.map((a) => `<button data-a="${a}" class="${a === ava ? "sel" : ""}" aria-label="Avatar ${a}" aria-pressed="${a === ava}">${emo(a)}</button>`).join("")}</div>
+    <h2 class="h3">2. Your colour</h2>
+    <div class="cols">${AVATAR_COLORS.map((c, i) => `<button data-c="${c}" class="${c === color ? "sel" : ""}" style="background:${c}" aria-label="Colour ${i + 1}" aria-pressed="${c === color}"></button>`).join("")}</div>
+    <h2 class="h3">3. Your nickname</h2><p class="note">Make up a nickname. Don't use your real name.</p>
+    <input class="txt" id="nick" maxlength="12" placeholder="For example: Thunder" autocomplete="off" value="${editing ? esc(editing.nick) : ""}">
+    <h2 class="h3" style="margin-top:22px">4. ${editing ? "Your level" : "Choose your level"}</h2>
     <p class="note">Levels follow the CEFR (Common European Framework): A1 = beginner → C2 = near-native. Not sure? Start with the level of your school year. You can change it later.</p>
     <div class="grid">${Object.values(LEVELS)
       .map(
@@ -34,13 +47,30 @@ export function renderCreate() {
         <span class="note">Books like: ${l.books}</span></button>`,
       )
       .join("")}</div>
-    <p class="row"><button class="btn tom" id="go" disabled>Let's play!</button><span class="msg bad" id="err"></span></p></div>`;
+    <p class="row"><button class="btn tom" id="go"${editing ? "" : " disabled"}>${editing ? "Save changes" : "Let's play!"}</button><span class="msg bad" id="err"></span></p></div>`;
 
-  $("#back").onclick = renderWho;
+  const preview = () => ($("#preview").innerHTML = avatar({ ava, color }));
+  preview();
+
+  $("#back").onclick = () => (editing ? renderHome() : renderWho());
   $$("[data-a]").forEach((b) => {
     b.onclick = () => {
       ava = b.dataset.a;
-      $$("[data-a]").forEach((x) => x.classList.toggle("sel", x === b));
+      $$("[data-a]").forEach((x) => {
+        x.classList.toggle("sel", x === b);
+        x.setAttribute("aria-pressed", x === b);
+      });
+      preview();
+    };
+  });
+  $$("[data-c]").forEach((b) => {
+    b.onclick = () => {
+      color = b.dataset.c;
+      $$("[data-c]").forEach((x) => {
+        x.classList.toggle("sel", x === b);
+        x.setAttribute("aria-pressed", x === b);
+      });
+      preview();
     };
   });
   $$("[data-l]").forEach((b) => {
@@ -51,16 +81,27 @@ export function renderCreate() {
   });
   $("#nick").oninput = (e) => {
     $("#go").disabled = !cleanNick(e.target.value);
+    $("#err").textContent = "";
   };
   $("#go").onclick = () => {
     const nick = cleanNick($("#nick").value);
     if (!nick) return;
-    if (Object.values(store.data.profiles).some((p) => p.nick.toLowerCase() === nick.toLowerCase())) {
+    const taken = Object.values(store.data.profiles).some(
+      (p) => p.nick.toLowerCase() === nick.toLowerCase() && (!editing || p.id !== editing.id),
+    );
+    if (taken) {
       $("#err").textContent = "That nickname is already on this device.";
       return;
     }
+    if (editing) {
+      Object.assign(editing, { nick, ava, level });
+      if (color) editing.color = color;
+      save();
+      renderHome();
+      return;
+    }
     const id = newId();
-    store.data.profiles[id] = newProfile({ id, nick, ava, level });
+    store.data.profiles[id] = { ...newProfile({ id, nick, ava, level }), ...(color ? { color } : {}) };
     save();
     store.currentId = id;
     renderHome();

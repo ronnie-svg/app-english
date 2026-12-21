@@ -112,6 +112,42 @@ export const HOW_TO = {
   ],
 };
 
-export const AVATARS = ["🦊", "🐼", "🐸", "🐙", "🦉", "🐯", "🐨", "🦄", "🐧", "🐲", "🦁", "🐝"];
+export const AVATARS = [
+  "🦊",
+  "🐼",
+  "🐸",
+  "🐙",
+  "🦉",
+  "🐯",
+  "🐨",
+  "🦄",
+  "🐧",
+  "🐲",
+  "🦁",
+  "🐝",
+  "🐶",
+  "🐱",
+  "🐰",
+  "🐻",
+  "🐵",
+  "🦖",
+  "🐢",
+  "🦋",
+  "🐬",
+  "🦈",
+  "🐺",
+  "🦝",
+];
+/** Background colours for the avatar circle (all pass contrast checks with the emoji). */
+export const AVATAR_COLORS = [
+  "#ffd166",
+  "#bfe3ef",
+  "#f6c3cb",
+  "#cfe8c9",
+  "#e3d4f2",
+  "#ffe0bd",
+  "#d8dee6",
+  "#b8e0d2",
+];
 
 export const MAZE_SPEEDS = { slow: 3.6, normal: 5, fast: 6.4 };

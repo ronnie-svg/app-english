@@ -150,3 +150,19 @@ test("main screens have no accessibility violations", async ({ page }) => {
   await gotIt(page);
   expect(await axe(page)).toEqual([]);
 });
+
+test("a player can change picture, colour, nickname and level and keep their points", async ({ page }) => {
+  const errors = watchErrors(page);
+  await createPlayer(page);
+  await page.click("#edit");
+  await expect(page.locator("#nick")).not.toHaveValue("");
+  await page.click('[data-a="🦖"]');
+  await page.click('[data-c="#bfe3ef"]');
+  await page.fill("#nick", "Dino");
+  await page.click('[data-l="a2"]');
+  await page.click("#go");
+  await expect(page.locator("h1")).toContainText("Hi, Dino!");
+  const p = await page.evaluate(() => Object.values(JSON.parse(localStorage["txinparta-v2"]).profiles)[0]);
+  expect([p.ava, p.color, p.level]).toEqual(["🦖", "#bfe3ef", "a2"]);
+  expect(errors).toEqual([]);
+});

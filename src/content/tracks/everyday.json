@@ -157,28 +157,37 @@
         "There is no milk in the fridge."
       ],
       "story": {
-        "title": "A bad Saturday",
-        "text": "On Saturday morning, nothing worked in Gorka's house. First, the light bulb in the kitchen broke. Then Gorka wanted a cup of tea, but the kettle wasn't working: the plug was broken. His mum got the ladder to change the bulb, and Gorka cleaned the floor with a broom. Finally, his dad couldn't find his keys. They were in the laundry basket, inside his jeans!",
+        "title": "A Saturday full of problems",
+        "text": "Last Saturday, nothing worked in Gorka's house. First, the light bulb in the kitchen broke while his mum was cooking. Then Gorka wanted to make a cup of tea, but the kettle didn't work because the plug was broken. His mum got the ladder from the garage to change the bulb, and Gorka swept the kitchen floor with a broom, because there was glass everywhere. At lunchtime his dad wanted to go to the supermarket, but he couldn't find his keys. They looked under the sofa, in the bathroom and even in the bin. In the end, Gorka found them in the laundry basket, inside his dad's jeans! Everybody laughed.",
         "questions": [
           {
-            "q": "What broke first?",
-            "answer": "the light bulb in the kitchen",
-            "options": ["the light bulb in the kitchen", "the kettle", "the tap"]
+            "q": "What was Gorka's mum doing when the bulb broke?",
+            "answer": "making food",
+            "options": ["making food", "washing clothes", "sleeping"]
           },
           {
-            "q": "Why wasn't the kettle working?",
-            "answer": "The plug was broken.",
-            "options": ["The plug was broken.", "There was no water.", "Gorka dropped it."]
+            "q": "Why did Gorka sweep the floor?",
+            "answer": "There was broken glass on it.",
+            "options": [
+              "There was broken glass on it.",
+              "It was his job on Saturdays.",
+              "The dog made it dirty."
+            ]
           },
           {
-            "q": "What did Gorka clean the floor with?",
-            "answer": "a broom",
-            "options": ["a broom", "a sponge", "a bucket"]
+            "q": "Where was the ladder?",
+            "answer": "in the garage",
+            "options": ["in the garage", "in the kitchen", "under the sofa"]
           },
           {
-            "q": "Where were Dad's keys?",
-            "answer": "in his jeans, in the laundry basket",
-            "options": ["in his jeans, in the laundry basket", "under the sofa", "in the bin"]
+            "q": "Who found the keys?",
+            "answer": "Gorka",
+            "options": ["Gorka", "his dad", "his mum"]
+          },
+          {
+            "q": "What is the best title for the story?",
+            "answer": "A Saturday full of problems",
+            "options": ["A Saturday full of problems", "How to make tea", "Dad's new jeans"]
           }
         ]
       }
@@ -321,32 +330,41 @@
         "Can you take out the rubbish?"
       ],
       "story": {
-        "title": "Everybody helps",
-        "text": "In Maite's house, everybody helps. Before dinner, Maite sets the table and her brother puts the glasses on it. After dinner, Dad clears the table and Mum does the washing-up. On Saturdays, Maite makes her bed and tidies up her bedroom. She picks up her clothes from the floor and hangs up her coat. Her brother's job is to take out the rubbish. And the dog's job? Sleeping!",
+        "title": "Jobs at home",
+        "text": "In Maite's house, everybody helps with the housework. Before dinner, Maite sets the table and her little brother puts out the glasses and the napkins. After dinner, Dad clears the table and Mum does the washing-up, while the children dry the plates. On Saturday mornings, Maite has to make her bed and tidy up her bedroom. It always takes a long time, because she leaves her clothes on the floor all week! Her brother's job is to take out the rubbish and feed the cat. Last Saturday he forgot, and the cat woke everybody up at six o'clock in the morning. Now he never forgets.",
         "questions": [
           {
-            "q": "Who sets the table?",
-            "answer": "Maite",
-            "options": ["Maite", "Dad", "Mum"]
+            "q": "Who dries the plates?",
+            "answer": "the two children",
+            "options": ["the two children", "Mum", "Dad"]
           },
           {
-            "q": "Who does the washing-up?",
-            "answer": "Mum",
-            "options": ["Mum", "Maite", "her brother"]
-          },
-          {
-            "q": "What does Maite do on Saturdays?",
-            "answer": "She makes her bed and tidies her bedroom.",
+            "q": "Why does tidying take Maite a long time?",
+            "answer": "She doesn't pick up her clothes during the week.",
             "options": [
-              "She makes her bed and tidies her bedroom.",
-              "She takes out the rubbish.",
-              "She cooks dinner."
+              "She doesn't pick up her clothes during the week.",
+              "Her bedroom is very big.",
+              "She does it with the cat."
             ]
           },
           {
-            "q": "What is the dog's job?",
-            "answer": "sleeping",
-            "options": ["sleeping", "picking up clothes", "helping Dad"]
+            "q": "What are her brother's jobs?",
+            "answer": "the rubbish and the cat's food",
+            "options": ["the rubbish and the cat's food", "the beds and the bedroom", "cooking dinner"]
+          },
+          {
+            "q": "What happened last Saturday?",
+            "answer": "The cat woke the family up very early.",
+            "options": [
+              "The cat woke the family up very early.",
+              "Maite forgot to tidy up.",
+              "Dad didn't do the washing-up."
+            ]
+          },
+          {
+            "q": "What is the best title for the story?",
+            "answer": "Jobs at home",
+            "options": ["Jobs at home", "A lazy cat", "Dinner at six o'clock"]
           }
         ]
       }
@@ -493,7 +511,53 @@
         "There's no need to be nervous.",
         "He was furious about the broken window."
       ],
-      "withClue": true
+      "withClue": true,
+      "story": {
+        "title": "The last shot",
+        "text": "Leire had been looking forward to the basketball final for weeks. On the morning of the match she was so nervous that she could hardly eat her breakfast. When the game started, though, her nerves disappeared. With ten seconds left, her team was losing by one point, and the coach called her name. Leire was terrified, but she took the shot... and missed. The other team celebrated, and Leire felt awful. She was embarrassed, and even a bit furious with herself. In the changing room, however, nobody blamed her. Her captain reminded her that she had scored twelve points in the game. 'Without you, we wouldn't even have been in the final,' she said. Leire felt relieved. On the way home she was still disappointed, but by the evening she was cheerful again, and already thinking about the next season of training.",
+        "questions": [
+          {
+            "q": "How did Leire feel on the morning of the match?",
+            "answer": "so nervous she couldn't eat much",
+            "options": ["so nervous she couldn't eat much", "calm and hungry", "bored", "tired but happy"]
+          },
+          {
+            "q": "What happened at the end of the game?",
+            "answer": "Leire missed the last shot.",
+            "options": [
+              "Leire missed the last shot.",
+              "Leire scored the winning basket.",
+              "The coach was angry with her.",
+              "The match was cancelled."
+            ]
+          },
+          {
+            "q": "How did her teammates react?",
+            "answer": "They didn't say it was her fault.",
+            "options": [
+              "They didn't say it was her fault.",
+              "They were angry with her.",
+              "They didn't speak to her.",
+              "They went home without her."
+            ]
+          },
+          {
+            "q": "Why did Leire feel relieved?",
+            "answer": "Her captain said she had helped the team a lot.",
+            "options": [
+              "Her captain said she had helped the team a lot.",
+              "The other team was disqualified.",
+              "Her coach gave her a prize.",
+              "Her parents didn't see the match."
+            ]
+          },
+          {
+            "q": "How did she feel by the evening?",
+            "answer": "happy again",
+            "options": ["happy again", "still furious", "terrified", "embarrassed"]
+          }
+        ]
+      }
     },
     {
       "id": "evweather",
@@ -801,28 +865,37 @@
         "No worries, it happens to everyone."
       ],
       "story": {
-        "title": "Late for the train",
-        "text": "Iker and his mum are late for the train. 'Hurry up!' says Mum. They run to the station. 'Watch out!' shouts Iker, because there is a man with a big suitcase. 'Excuse me, which platform is the train to Donostia?' asks Mum. 'Platform two,' says a woman. They get on the train just in time. 'I'm starving!' says Iker. 'Just a minute,' says Mum, and she gives him a sandwich.",
+        "title": "Just in time",
+        "text": "Iker and his mum were late for the train to Donostia. 'Hurry up!' said Mum, and they ran all the way to the station. 'Watch out!' shouted Iker, because a man with a huge suitcase was in front of them. They nearly crashed into him! At the station, Mum asked a woman, 'Excuse me, which platform is the train to Donostia?' 'Platform two,' she said, 'but be quick!' They got on the train just one minute before it left. Iker sat down and said, 'I'm starving!' 'Just a minute,' said Mum. She looked in her bag, but the sandwiches weren't there. They were still on the kitchen table at home!",
         "questions": [
           {
-            "q": "Why are they running?",
-            "answer": "They are late for the train.",
-            "options": ["They are late for the train.", "It is raining.", "They are playing a game."]
+            "q": "How did they get to the station?",
+            "answer": "on foot, very fast",
+            "options": ["on foot, very fast", "by bus", "by car"]
           },
           {
-            "q": "Why does Iker shout 'Watch out!'?",
-            "answer": "There is a man with a big suitcase.",
-            "options": ["There is a man with a big suitcase.", "A dog is coming.", "The train is leaving."]
+            "q": "Why did Iker shout 'Watch out!'?",
+            "answer": "They almost hit a man with a big bag.",
+            "options": [
+              "They almost hit a man with a big bag.",
+              "The train was leaving.",
+              "Mum dropped her bag."
+            ]
           },
           {
-            "q": "Which platform is the train on?",
-            "answer": "two",
-            "options": ["two", "one", "three"]
+            "q": "How much time did they have before the train left?",
+            "answer": "only one minute",
+            "options": ["only one minute", "ten minutes", "an hour"]
           },
           {
-            "q": "What does Mum give Iker?",
-            "answer": "a sandwich",
-            "options": ["a sandwich", "some water", "a ticket"]
+            "q": "What was the problem with the sandwiches?",
+            "answer": "They forgot them at home.",
+            "options": ["They forgot them at home.", "Iker didn't like them.", "A woman ate them."]
+          },
+          {
+            "q": "What is the best title for the story?",
+            "answer": "Just in time",
+            "options": ["Just in time", "A day on the beach", "The lost suitcase"]
           }
         ]
       }

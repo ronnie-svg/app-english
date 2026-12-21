@@ -4,7 +4,7 @@
 // Unknown fields are dropped and every value is forced to the expected type,
 // so nothing unexpected can end up in the HTML.
 
-import { AVATARS, GAMES } from "./catalog.js";
+import { AVATARS, AVATAR_COLORS, GAMES } from "./catalog.js";
 import { LEVELS, DEFAULT_LEVEL, worldById } from "./content.js";
 import { cleanNick, newId } from "./utils.js";
 import { REVIEW_ID, lookup } from "./practice.js";
@@ -97,6 +97,7 @@ export function sanitizeProfile(raw, fallbackId) {
     id,
     nick,
     ava: AVATARS.includes(raw.ava) ? raw.ava : AVATARS[0],
+    ...(AVATAR_COLORS.includes(raw.color) ? { color: raw.color } : {}),
     level: LEVELS[raw.level] ? raw.level : DEFAULT_LEVEL,
     xp: int(raw.xp),
     streak: int(raw.streak, 10000),

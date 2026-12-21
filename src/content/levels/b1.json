@@ -149,7 +149,63 @@
         "It's the best trip I've ever had.",
         "We are going to visit Scotland in summer.",
         "Can you tell me where the station is?"
-      ]
+      ],
+      "story": {
+        "title": "Lost in Lisbon",
+        "text": "When Mikel's family arrived in Lisbon last summer, they had planned everything: the hotel, the museums, even the restaurants. What they hadn't planned was getting lost on the very first day. They had taken a tram up to an old neighbourhood full of narrow streets, and after an hour of wandering around, nobody could remember the way back. Mikel's phone had run out of battery, and his parents had left the map at the hotel. Instead of panicking, Mikel decided it was a good chance to practise his English. He asked an elderly man who was sitting outside a café for directions. The man didn't only explain the way; he walked with them to the right tram stop and recommended a small restaurant that wasn't in any guidebook. That evening they had the best fish of the whole trip. 'Sometimes,' Mikel's dad said, 'the best part of a journey is the part you didn't plan.' Since then, Mikel always leaves one day of every holiday completely free.",
+        "questions": [
+          {
+            "q": "Why couldn't the family find their way back?",
+            "answer": "They had no phone battery and no map with them.",
+            "options": [
+              "They had no phone battery and no map with them.",
+              "The trams had stopped working.",
+              "The old man gave them the wrong directions.",
+              "Nobody in the street spoke English."
+            ]
+          },
+          {
+            "q": "Why did Mikel talk to the old man?",
+            "answer": "He saw it as a chance to use his English.",
+            "options": [
+              "He saw it as a chance to use his English.",
+              "His parents told him to.",
+              "The man worked at their hotel.",
+              "He wanted to buy a map."
+            ]
+          },
+          {
+            "q": "What was special about the restaurant?",
+            "answer": "Tourists didn't usually know about it.",
+            "options": [
+              "Tourists didn't usually know about it.",
+              "It was in every guidebook.",
+              "It was next to their hotel.",
+              "It was the most expensive in Lisbon."
+            ]
+          },
+          {
+            "q": "What did Mikel's dad mean?",
+            "answer": "Unexpected moments can be the best ones.",
+            "options": [
+              "Unexpected moments can be the best ones.",
+              "You should always plan every detail.",
+              "Lisbon is better than other cities.",
+              "Getting lost can be dangerous."
+            ]
+          },
+          {
+            "q": "How has the trip changed Mikel?",
+            "answer": "He now keeps some holiday time unplanned.",
+            "options": [
+              "He now keeps some holiday time unplanned.",
+              "He never travels without a map.",
+              "He always charges his phone twice.",
+              "He wants to live in Lisbon."
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "b1tech",
@@ -291,7 +347,63 @@
         "I have already sent the email.",
         "You shouldn't share your password.",
         "My phone stopped working yesterday."
-      ]
+      ],
+      "story": {
+        "title": "A week without screens",
+        "text": "Last month, Nerea's class did an experiment: one week without smartphones or social media. At first, most students thought it would be impossible. Nerea used to check her phone about eighty times a day, usually without even realising it. On the first evening she felt anxious and kept reaching for her pocket. By Wednesday, however, things had started to change. She read a whole novel, went cycling with her neighbour and, for the first time in months, fell asleep without watching videos in bed. Her sleep improved so much that she stopped feeling tired in the mornings. Not everything was easy, though. She missed a friend's birthday invitation because it was sent in a group chat, and she felt left out. At the end of the week, the class discussed the results. Most students decided to keep using their phones, but with some new rules, like no screens during meals or after ten o'clock at night.",
+        "questions": [
+          {
+            "q": "How did Nerea feel at the beginning of the week?",
+            "answer": "uncomfortable without her phone",
+            "options": [
+              "uncomfortable without her phone",
+              "relaxed and happy",
+              "bored with her novel",
+              "angry with her teacher"
+            ]
+          },
+          {
+            "q": "What was the biggest benefit for her?",
+            "answer": "She slept better.",
+            "options": [
+              "She slept better.",
+              "She made new friends online.",
+              "She got better marks.",
+              "She went to a birthday party."
+            ]
+          },
+          {
+            "q": "What was the problem with the group chat?",
+            "answer": "She didn't find out about a party.",
+            "options": [
+              "She didn't find out about a party.",
+              "Her friends were angry with her.",
+              "Her phone stopped working.",
+              "She sent a message by mistake."
+            ]
+          },
+          {
+            "q": "What did most students decide?",
+            "answer": "to use their phones with some limits",
+            "options": [
+              "to use their phones with some limits",
+              "to stop using phones completely",
+              "to use their phones more often",
+              "to buy new phones"
+            ]
+          },
+          {
+            "q": "What is the best title for the story?",
+            "answer": "A week without screens",
+            "options": [
+              "A week without screens",
+              "How to make better videos",
+              "The best new phones",
+              "Nerea's birthday party"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "b1planet",
@@ -421,7 +533,63 @@
         "The river was polluted by a factory.",
         "We should ban plastic bags.",
         "Renewable energy will help the planet."
-      ]
+      ],
+      "story": {
+        "title": "What the sea leaves behind",
+        "text": "Every September, after the summer tourists have left, Jon's town organises a beach clean-up. This year more than two hundred volunteers came, far more than the organisers had expected. Jon, who is fourteen, went with his cousin. They were given gloves and big bags, and they were asked to separate plastic, glass and metal. Jon had imagined they would find a few bottles and cans. Instead, they collected hundreds of tiny pieces of plastic, some old fishing nets and even a shopping trolley. A scientist from the local university explained that small pieces of plastic are especially dangerous, because fish and birds eat them by mistake. Jon was shocked. When he got home, he made a list of single-use plastics his family could avoid, like bottled water and plastic bags, and his parents agreed to try. Next year, Jon wants to bring his whole class to the clean-up.",
+        "questions": [
+          {
+            "q": "What surprised the organisers?",
+            "answer": "how many people came to help",
+            "options": [
+              "how many people came to help",
+              "the good weather",
+              "how clean the beach was",
+              "the tourists who stayed"
+            ]
+          },
+          {
+            "q": "What did Jon expect to find?",
+            "answer": "only a few bottles and cans",
+            "options": [
+              "only a few bottles and cans",
+              "a shopping trolley",
+              "nothing at all",
+              "lots of fishing nets"
+            ]
+          },
+          {
+            "q": "According to the scientist, why are small pieces of plastic so dangerous?",
+            "answer": "Animals swallow them.",
+            "options": [
+              "Animals swallow them.",
+              "They cut people's feet.",
+              "They are hard to see in the water.",
+              "They make the sand dirty."
+            ]
+          },
+          {
+            "q": "What did Jon do when he got home?",
+            "answer": "He planned how his family could use less plastic.",
+            "options": [
+              "He planned how his family could use less plastic.",
+              "He wrote to the university.",
+              "He bought some new bags.",
+              "He went back to the beach."
+            ]
+          },
+          {
+            "q": "How did the clean-up change Jon?",
+            "answer": "It made him want to do more.",
+            "options": [
+              "It made him want to do more.",
+              "It made him bored of the beach.",
+              "It made him angry with his cousin.",
+              "It made him want to be a scientist."
+            ]
+          }
+        ]
+      }
     }
   ]
 }

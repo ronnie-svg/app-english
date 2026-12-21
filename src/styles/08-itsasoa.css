@@ -191,3 +191,35 @@ svg.uic {
   font-size: 20px;
   color: var(--soft);
 }
+
+/* Profile editor: avatar colours and the edit button. */
+.cols {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 12px 0 18px;
+}
+.cols button {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 2px solid var(--line, #c9d6e2);
+  cursor: pointer;
+}
+.cols button.sel {
+  box-shadow:
+    0 0 0 3px var(--bg),
+    0 0 0 6px var(--tom);
+}
+.iconb.edit {
+  width: 40px;
+  height: 40px;
+  vertical-align: middle;
+  display: inline-grid;
+  place-items: center;
+  background: #ffd166;
+  color: #10243a;
+  border: 0;
+  box-shadow: 0 3px 0 rgba(0, 0, 0, 0.25);
+  cursor: pointer;
+}

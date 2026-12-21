@@ -428,28 +428,41 @@
         "Builders wear helmets at work."
       ],
       "story": {
-        "title": "A family of jobs",
-        "text": "In Ander's family, everybody has a different job. His mum is a doctor at the hospital and she sometimes works at night. His dad is a chef in a restaurant, so he cooks amazing food. His aunt is a pilot: she flies to London and Paris every week. His uncle is a farmer and he has got cows and sheep. Ander doesn't know what he wants to be. Maybe a scientist, because he loves experiments!",
+        "title": "A family of different jobs",
+        "text": "In Ander's family, everybody has a different job. His mum is a doctor at the hospital. Sometimes she works at night, so she sleeps in the morning and the house has to be quiet. His dad is a chef in a restaurant in the old town. He cooks amazing food, but at home he never wants to cook! His aunt is a pilot. She flies to London, Paris and Rome every week, and she always brings Ander a small present. His uncle is a farmer with cows and sheep, and in summer Ander helps him on the farm. Ander doesn't know what he wants to be. Maybe a scientist, because he loves doing experiments in the kitchen.",
         "questions": [
           {
-            "q": "Where does Ander's mum work?",
-            "answer": "at the hospital",
-            "options": ["at the hospital", "in a restaurant", "at a school"]
+            "q": "Why does the house have to be quiet some mornings?",
+            "answer": "His mum is sleeping after a night at work.",
+            "options": [
+              "His mum is sleeping after a night at work.",
+              "Ander is studying.",
+              "The baby is sleeping."
+            ]
           },
           {
-            "q": "What is his dad's job?",
-            "answer": "chef",
-            "options": ["chef", "pilot", "farmer"]
+            "q": "What is funny about Ander's dad?",
+            "answer": "He's a chef but he doesn't cook at home.",
+            "options": [
+              "He's a chef but he doesn't cook at home.",
+              "He can't cook at all.",
+              "He works at the hospital."
+            ]
           },
           {
-            "q": "Who flies to London every week?",
-            "answer": "his aunt",
-            "options": ["his aunt", "his uncle", "his mum"]
+            "q": "What does his aunt do after her trips?",
+            "answer": "She gives Ander a little gift.",
+            "options": ["She gives Ander a little gift.", "She sleeps all day.", "She cooks dinner."]
           },
           {
-            "q": "What might Ander be?",
-            "answer": "a scientist",
-            "options": ["a scientist", "a teacher", "a firefighter"]
+            "q": "When does Ander help his uncle?",
+            "answer": "in summer",
+            "options": ["in summer", "every weekend", "at night"]
+          },
+          {
+            "q": "What is the best title for the story?",
+            "answer": "A family of different jobs",
+            "options": ["A family of different jobs", "Dinner at the restaurant", "Flying to Rome"]
           }
         ]
       }
@@ -603,28 +616,33 @@
         "Tennis is faster than golf."
       ],
       "story": {
-        "title": "Sports Day",
-        "text": "At Sports Day, Iratxe tried lots of sports. In the morning she played volleyball with her team and they won. Then she played table tennis against her best friend, but she lost. After lunch, she went climbing on the climbing wall. It was difficult, but she got to the top! At the end of the day, the head teacher gave her a gold medal for climbing. Iratxe was very proud.",
+        "title": "Iratxe's Sports Day",
+        "text": "Last Friday was Sports Day at Iratxe's school, and she tried lots of different sports. In the morning she played volleyball with her team. It was a difficult match, but they won in the end. Then she played table tennis against her best friend, Leire. Iratxe lost, but she didn't mind, because Leire is really good. After lunch, it was time for the climbing wall. Iratxe was a bit scared at first, because the wall was very high. But she didn't give up, and she got to the top! At the end of the day, the head teacher gave her a gold medal for climbing. Iratxe was very proud, and now she wants to join a climbing club.",
         "questions": [
           {
-            "q": "Which game did her team win?",
-            "answer": "volleyball",
-            "options": ["volleyball", "basketball", "football"]
+            "q": "Was the volleyball match easy?",
+            "answer": "No, but her team won.",
+            "options": ["No, but her team won.", "Yes, very easy.", "No, and they lost."]
           },
           {
-            "q": "Who did she play table tennis against?",
-            "answer": "her best friend",
-            "options": ["her best friend", "her brother", "her teacher"]
+            "q": "How did Iratxe feel when she lost at table tennis?",
+            "answer": "It wasn't a problem for her.",
+            "options": ["It wasn't a problem for her.", "She was very angry.", "She cried."]
           },
           {
-            "q": "What did she do after lunch?",
-            "answer": "climbing",
-            "options": ["climbing", "swimming", "cycling"]
+            "q": "Why was she scared of the climbing wall?",
+            "answer": "It was very tall.",
+            "options": ["It was very tall.", "She was tired.", "It was raining."]
           },
           {
-            "q": "What did she get at the end of the day?",
-            "answer": "a gold medal",
-            "options": ["a gold medal", "a trophy", "a new ball"]
+            "q": "What does she want to do now?",
+            "answer": "join a climbing club",
+            "options": ["join a climbing club", "play table tennis every day", "be a teacher"]
+          },
+          {
+            "q": "What is the best title for the story?",
+            "answer": "Iratxe's Sports Day",
+            "options": ["Iratxe's Sports Day", "The best volleyball team", "Leire wins again"]
           }
         ]
       }
@@ -913,28 +931,33 @@
         "Ballet dancers dance on tiptoe."
       ],
       "story": {
-        "title": "The school show",
-        "text": "Every year, Uxue's school has a big show in the theatre. This year, Uxue is going to play the violin and her friend Mikel is going to play the drums. Some students are going to dance ballet and others are going to sing. The art class made the posters with paint and paintbrushes. The best singer is Ainhoa: when she takes the microphone, everybody is quiet.",
+        "title": "Getting ready for the show",
+        "text": "Every year, Uxue's school puts on a big show in the town theatre, and this year it's going to be on the last day of term. Uxue is going to play the violin, and her friend Mikel is going to play the drums. They practise together every Thursday after school. Some students are going to dance ballet, and others are going to sing in the choir. The art class made the posters with paint and paintbrushes, and they put them in all the shops in town. The best singer is Ainhoa. When she takes the microphone, everybody is quiet. Uxue is a bit nervous about the show, but she can't wait!",
         "questions": [
           {
-            "q": "Where is the show?",
-            "answer": "in the theatre",
-            "options": ["in the theatre", "in the park", "in the classroom"]
+            "q": "When is the show?",
+            "answer": "on the last day of term",
+            "options": ["on the last day of term", "every Thursday", "next year"]
           },
           {
-            "q": "What instrument is Uxue going to play?",
-            "answer": "the violin",
-            "options": ["the violin", "the drums", "the piano"]
+            "q": "How often do Uxue and Mikel practise?",
+            "answer": "once a week",
+            "options": ["once a week", "every morning", "at the weekend only"]
           },
           {
-            "q": "Who made the posters?",
-            "answer": "the art class",
-            "options": ["the art class", "Uxue", "the teachers"]
+            "q": "Where can people see the posters?",
+            "answer": "in the town's shops",
+            "options": ["in the town's shops", "only at school", "in the theatre"]
           },
           {
-            "q": "Who is the best singer?",
-            "answer": "Ainhoa",
-            "options": ["Ainhoa", "Mikel", "Uxue"]
+            "q": "How does Uxue feel?",
+            "answer": "a bit nervous but excited",
+            "options": ["a bit nervous but excited", "bored", "angry"]
+          },
+          {
+            "q": "What is the best title for the story?",
+            "answer": "Getting ready for the show",
+            "options": ["Getting ready for the show", "Ainhoa's new microphone", "A day at the art class"]
           }
         ]
       }
@@ -1224,27 +1247,32 @@
       ],
       "story": {
         "title": "A night with the telescope",
-        "text": "Last Friday, Oier's dad bought a telescope. At night they went into the garden to look at the sky. First they looked at the Moon. They could see its big grey craters! Then Oier's dad found a planet: Jupiter, the biggest planet. Suddenly, Oier saw a shooting star and made a wish. He wants to be an astronaut and travel in a rocket one day.",
+        "text": "Last Friday, Oier's dad came home with a big box. Inside, there was a telescope! That night the sky was clear, so they took it into the garden. First they looked at the Moon. They could see its grey craters very clearly, and Oier said it looked like cheese. Then his dad found a bright planet: Jupiter, the biggest planet in our solar system. They could even see four of its moons, like tiny points of light. Suddenly Oier saw a shooting star and made a wish. He didn't tell anyone what it was, but his dad thinks he knows: Oier wants to be an astronaut and travel in a rocket one day.",
         "questions": [
           {
-            "q": "What did Oier's dad buy?",
-            "answer": "a telescope",
-            "options": ["a telescope", "a rocket", "a camera"]
+            "q": "Why could they use the telescope that night?",
+            "answer": "There were no clouds.",
+            "options": ["There were no clouds.", "It was Oier's birthday.", "The Moon was very big."]
           },
           {
-            "q": "What did they look at first?",
-            "answer": "the Moon",
-            "options": ["the Moon", "Jupiter", "the Sun"]
+            "q": "What did Oier think the Moon looked like?",
+            "answer": "cheese",
+            "options": ["cheese", "a ball", "a face"]
           },
           {
-            "q": "Which planet did they find?",
-            "answer": "Jupiter",
-            "options": ["Jupiter", "Mars", "Earth"]
+            "q": "What could they see near Jupiter?",
+            "answer": "some of its moons",
+            "options": ["some of its moons", "a rocket", "Mars"]
           },
           {
-            "q": "What does Oier want to be?",
-            "answer": "an astronaut",
-            "options": ["an astronaut", "a pilot", "a scientist"]
+            "q": "What did Oier do when he saw the shooting star?",
+            "answer": "He made a wish.",
+            "options": ["He made a wish.", "He took a photo.", "He called his mum."]
+          },
+          {
+            "q": "What is the best title for the story?",
+            "answer": "A night with the telescope",
+            "options": ["A night with the telescope", "Oier's trip to Jupiter", "Cheese for dinner"]
           }
         ]
       }

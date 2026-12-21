@@ -81,9 +81,16 @@ Un mundo tiene el juego Story time si tiene `story`:
 }
 ```
 
-- Entre 50 y 120 palabras, usando las palabras y la gramática del mundo, al nivel del mundo.
-- 3–4 preguntas; la respuesta debe estar en `options` (el juego las mezcla).
-- Las preguntas se contestan **leyendo** el texto, no con conocimientos de fuera.
+- Las preguntas se contestan **leyendo** el texto, no con conocimientos de fuera. La respuesta debe estar en `options` (el juego las mezcla).
+- La dificultad sube con el nivel (lo comprueba `tests/newgames.test.js`):
+
+| Nivel | Palabras | Preguntas                   | Opciones | Respuestas copiadas del texto            | Como en                         |
+| ----- | -------- | --------------------------- | -------- | ---------------------------------------- | ------------------------------- |
+| A1    | 50–90    | 3–4                         | 3        | se permite                               | Movers, lectura parte 5         |
+| A2    | 95–145   | 5 (la última: "best title") | 3        | máximo 3; el resto con otras palabras    | Flyers parte 3 y 5, Key parte 3 |
+| B1    | 140–230  | 5                           | 4        | máximo 1: hay que entender, no localizar | B1 Preliminary, lectura parte 5 |
+
+- Si hay pregunta de título, el juego oculta el título de la historia.
 
 ## Qué juegos tiene cada mundo
 

@@ -26,6 +26,7 @@ import { play } from "../../games/registry.js";
 import { renderWho } from "./who.js";
 import { renderWorld } from "./world.js";
 import { renderFamilies } from "./families.js";
+import { avatar, renderCreate } from "./create.js";
 import { emo, ui } from "../icons.js";
 
 const WEEKDAYS = ["M", "T", "W", "T", "F", "S", "S"];
@@ -45,7 +46,7 @@ const header = (p) => {
   const playedToday = p.last === ymd();
   const r = rankOf(p.xp);
   return band(
-    `<div><h1><span class="avac sm">${emo(p.ava)}</span> Hi, ${esc(p.nick)}!</h1>
+    `<div><h1>${avatar(p, "sm")} Hi, ${esc(p.nick)}! <button class="iconb edit" id="edit" aria-label="Edit your player">${ui("pencil-simple-line")}</button></h1>
     <p style="margin:6px 0 0"><span class="streakN">${n}</span> <b>${n === 1 ? "day in a row" : "days in a row"}</b></p>
     <p style="margin:4px 0 0">${playedToday ? "You played today! Come back tomorrow to keep your streak." : n > 0 ? "Play a game today so you don't lose your streak." : "Play a game to light your spark."}</p>
     <div class="week">${lastSevenDays()
@@ -195,9 +196,11 @@ const settings = (p) =>
     .join("")}</select></label></p>
   <p class="note">To play with this profile on another device, copy your code and paste it there in "Do you have a profile on another device?".</p>
   <p class="row"><button class="btn ghost" id="cp">Copy my code</button><span class="msg" id="cpMsg"></span></p>
+  <p class="row"><button class="btn ghost" id="edit2">${ui("pencil-simple-line")} Edit player (picture, colour, nickname, level)</button></p>
   <p><button class="link" id="del">Delete this player</button></p><div id="delBox"></div></details>`;
 
 export function renderHome() {
+  window.scrollTo(0, 0);
   const p = me();
   if (!p) return renderWho();
   const before = p.mis;
@@ -243,6 +246,7 @@ export function renderHome() {
       play(nx.g, worldById(nx.u));
     };
 
+  $("#edit").onclick = $("#edit2").onclick = () => renderCreate(p);
   $("#snd").onchange = (e) => {
     store.data.sound = e.target.checked;
     save();
